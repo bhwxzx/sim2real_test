@@ -1,0 +1,7 @@
+1795421526.4134331 [INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-11-23-16-12-06-411279-nvidia-desktop-5207
+1795421526.4137270 [INFO] [launch]: Default logging verbosity is set to INFO
+1795421526.5263851 [INFO] [ahrs_driver_node-1]: process started with pid [5226]
+1795421526.5267332 [INFO] [rl_real_LW-2]: process started with pid [5228]
+1795421585.3599961 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1795421585.4790466 [INFO] [ahrs_driver_node-1]: process has finished cleanly [pid 5226]
+1795421585.6349571 [INFO] [rl_real_LW-2]: process has finished cleanly [pid 5228]

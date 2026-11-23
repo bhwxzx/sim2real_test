@@ -1,0 +1,98 @@
+{
+  "experiment_id": "20261123-161150-leg-to-wheel-unsupported-pre-jump",
+  "mode": "leg",
+  "scenario": "leg_to_wheel",
+  "outcome": "transition_success_with_pre_jump_oscillation",
+  "archived_at": "2026-11-23",
+  "original_message_count": 2910,
+  "raw_metadata_present": true,
+  "test_time_source_commit": null,
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "confirmed_date": "2026-11-23",
+    "no_rope": true,
+    "no_human_support": true,
+    "observations": "全程速度输入为零，足切轮约 3.40 秒，双轮接管后持续约 4.36 秒。现场观察到主跳前连续小跳，遥测可分辨五次踝关节摆动；实际离地次数与跳高未知。"
+  },
+  "files": [
+    {
+      "path": "raw/lw_real_20261123-161150/lw_real_20261123-161150_0.db3",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261123-161150/lw_real_20261123-161150_0.db3",
+      "bytes": 4059136,
+      "sha256": "e26fc64c263709857a1afe9ef49c3121a564fc566a4c799f9814afbfaabebd90"
+    },
+    {
+      "path": "raw/lw_real_20261123-161150/metadata.yaml",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261123-161150/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "6c8698f22b7726b6255c5599bba1403b50eb15952b1e3d6f7b8c9bf032e74a34"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/assessment.md",
+      "bytes": 6011,
+      "sha256": "f59ab86f3fef0f523f53742e31fbd516edc8f91e7ae27850919d42b7d5464ad7"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/decoded.npz",
+      "bytes": 329447,
+      "sha256": "78286d06de9f9a20066de6f8f368b3ea800339f8fd5c9e523f8e1d5c66fa0288"
+    },
+    {
+      "path": "analysis/launch.log",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/launch.log",
+      "bytes": 616,
+      "sha256": "a19b9b06505f72d6428c1dad282832e74dbac86bc1aa5e4522ebebb9f7b733fb"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/metrics.json",
+      "bytes": 11753,
+      "sha256": "cf6e99424e8d61e3019a6852db55c285cf85d5ec22fbce49d16c800a76b71db7"
+    },
+    {
+      "path": "analysis/pre_jump.png",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/pre_jump.png",
+      "bytes": 190274,
+      "sha256": "d9751c62c47f53c5ed4746e879b06afcada873f4da71112eb62776477b2f9b4a"
+    },
+    {
+      "path": "analysis/source.json",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/source.json",
+      "bytes": 380,
+      "sha256": "8633e49bd40ea032b7540f921a22303f471e874f4a833e2ca2f0a02a1eea148a"
+    },
+    {
+      "path": "analysis/transition.png",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-to-wheel-20261123-161150-readonly/transition.png",
+      "bytes": 320461,
+      "sha256": "7a3be82dce248346326e732f825ebc55f5f08fc611e86acda3f78fef16494a45"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1805,
+      "sha256": "1bcafde94fdafe9565f05bb51f89f9d9c40851b44a405e0608f0f995c8640b0e"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 3477556,
+      "sha256": "d3ed51503497542fa5b0d8a498b85c6bd2dbc88a8e9687987702c541171c9e76"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 893,
+      "sha256": "4d6b7698d63aea2998c46c1821a51a45843a417d6fd16548c363a3becf304931"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 830,
+      "sha256": "26fdb82acc87fd35bc7db2d9ce3dea3987c53c1ff28426715842ad0d12ec040e"
+    }
+  ],
+  "assessment": "analysis/assessment.md"
+}

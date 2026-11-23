@@ -1,0 +1,12 @@
+{
+  "bag": "/home/nvidia/debug_bags/lw_real_20261123-161150/lw_real_20261123-161150_0.db3",
+  "sha256": "e26fc64c263709857a1afe9ef49c3121a564fc566a4c799f9814afbfaabebd90",
+  "samples": 2910,
+  "duration_s": 58.186922548,
+  "max_gap_ms": 20.217778,
+  "median_gap_ms": 20.001271,
+  "header_monotonic": true,
+  "metadata_matches": true,
+  "sqlite_integrity": "ok",
+  "finite": true
+}

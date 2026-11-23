@@ -912,8 +912,72 @@
         "documentation": "experiments/wheel/20261112-162712-bidirectional-transition-success/exports/README.md",
         "validation": "experiments/wheel/20261112-162712-bidirectional-transition-success/exports/validation.json"
       }
+    },
+    {
+      "id": "20261123-161150-leg-to-wheel-unsupported-pre-jump",
+      "mode": "leg",
+      "scenario": "leg_to_wheel",
+      "outcome": "transition_success_with_pre_jump_oscillation",
+      "path": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump",
+      "readme": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/README.md",
+      "manifest": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/manifest.json",
+      "assessment": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/analysis/assessment.md",
+      "message_count": 2910,
+      "archived_file_count": 9,
+      "archived_bytes": 4919101,
+      "archive_date": "2026-11-23",
+      "raw_metadata_present": true,
+      "test_time_source_commit": null,
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "confirmed_date": "2026-11-23",
+        "no_rope": true,
+        "no_human_support": true,
+        "observations": "全程速度输入为零，足切轮约 3.40 秒，双轮接管后持续约 4.36 秒。现场观察到主跳前连续小跳，遥测可分辨五次踝关节摆动；实际离地次数与跳高未知。"
+      },
+      "full_csv": {
+        "path": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/exports/joint_states.csv",
+        "bytes": 3477556,
+        "sha256": "d3ed51503497542fa5b0d8a498b85c6bd2dbc88a8e9687987702c541171c9e76",
+        "rows": 2910,
+        "columns": 85,
+        "documentation": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/exports/README.md",
+        "validation": "experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/exports/validation.json"
+      }
+    },
+    {
+      "id": "20261123-162458-biped-walking-left-lean",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "walking_with_left_lean",
+      "path": "experiments/leg/20261123-162458-biped-walking-left-lean",
+      "readme": "experiments/leg/20261123-162458-biped-walking-left-lean/README.md",
+      "manifest": "experiments/leg/20261123-162458-biped-walking-left-lean/manifest.json",
+      "assessment": "experiments/leg/20261123-162458-biped-walking-left-lean/analysis/assessment.md",
+      "message_count": 4716,
+      "archived_file_count": 8,
+      "archived_bytes": 7813158,
+      "archive_date": "2026-11-23",
+      "raw_metadata_present": true,
+      "test_time_source_commit": null,
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "confirmed_date": "2026-11-23",
+        "no_rope": true,
+        "no_human_support": true,
+        "observations": "四段正向输入期间均出现机器人自身左倾，平均横滚 −3.13°，最大左倾 11.22°。左髋部分时刻内收；左右小腿构型与跟踪差异对机身左倾的贡献见专题分析，足底受力及起因仍待验证。"
+      },
+      "full_csv": {
+        "path": "experiments/leg/20261123-162458-biped-walking-left-lean/exports/joint_states.csv",
+        "bytes": 5799522,
+        "sha256": "0cf13f3cd9de71ec057d2bdf1dedad73ee8ec2983d316971ae5c2a202998816c",
+        "rows": 4716,
+        "columns": 85,
+        "documentation": "experiments/leg/20261123-162458-biped-walking-left-lean/exports/README.md",
+        "validation": "experiments/leg/20261123-162458-biped-walking-left-lean/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-11-12",
+  "updated_at": "2026-11-23",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }
