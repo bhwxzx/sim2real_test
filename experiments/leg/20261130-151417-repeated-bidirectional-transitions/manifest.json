@@ -1,0 +1,94 @@
+{
+  "experiment_id": "20261130-151417-repeated-bidirectional-transitions",
+  "mode": "leg",
+  "scenario": "bidirectional_transitions",
+  "outcome": "eleven_roundtrips_success",
+  "archived_at": "2026-11-30",
+  "original_message_count": 9840,
+  "raw_metadata_present": true,
+  "reference_tag": "lw-release-20261130-02",
+  "reference_tag_commit": "53c9a90b1904f42e400a2cf046f1cc9cbff445ba",
+  "test_time_source_commit": null,
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "no_rope": true,
+    "no_human_support": true,
+    "confirmed_date": "2026-11-30",
+    "operator_reported_release": "20261130-02",
+    "marker": "context/operator-marker.txt"
+  },
+  "summary": {
+    "leg_to_wheel": 11,
+    "wheel_to_leg": 11,
+    "end_posture": "足"
+  },
+  "files": [
+    {
+      "path": "raw/lw_real_20261130-151417/lw_real_20261130-151417_0.db3",
+      "bytes": 13668352,
+      "sha256": "8dff23527c1e8da7fbe68b24523bc0ed7669ae9aa13717f05ce40dec08d9a03b",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261130-151417/lw_real_20261130-151417_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261130-151417/metadata.yaml",
+      "bytes": 1025,
+      "sha256": "62f60a3e33fc19d1366c73b55414cef53e27f71647f6fe2fff3f2fdb0719a0dd",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261130-151417/metadata.yaml"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 1972,
+      "sha256": "1155ec118c66c0ecf19f25198b0041d4b00bfcac0c4b5d9c2a78442c9da33ede",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/transitions-20261130-151417-readonly/assessment.md"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 1726712,
+      "sha256": "cba90cdff8ac5a1248f7af42ee588df9130c19f95c519b0c3f5d95fa3834d46b",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/transitions-20261130-151417-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 2843,
+      "sha256": "c10f5c48db14d727718fb5019785c150c9e1a84f19af188d31bdc8f990c29fc6",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/transitions-20261130-151417-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 187534,
+      "sha256": "bd0d9b85924104045ff0c46c18f053df4e32551d31c0fc13a572313a6862a1b8",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/transitions-20261130-151417-readonly/overview.png"
+    },
+    {
+      "path": "context/operator-marker.txt",
+      "bytes": 579,
+      "sha256": "d49446bb9f35c75b37f0b6745f8f6379564af842f1f6dc158ce9a24736c07b60",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261130-151417-repeated-bidirectional-transition-success.md"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1805,
+      "sha256": "a977e01a3c73118b0af6953fd88bb8e5aaafcef2f855d68599971e936a3e637c"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 12324217,
+      "sha256": "413d9592984d90f2f1281b246ad5903c2c73c0ec7e6d51312ad944f581880794"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 899,
+      "sha256": "4f7ed7d68ec6cad06c29ee58d5e3dd6d369c5d56cf5e4e612048fb1da6392c94"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 725,
+      "sha256": "5e4553b97a1d66ca4424e16d2ec176c9515955f98c8b49f52fed8917d6bee58b"
+    }
+  ],
+  "assessment": "analysis/assessment.md"
+}

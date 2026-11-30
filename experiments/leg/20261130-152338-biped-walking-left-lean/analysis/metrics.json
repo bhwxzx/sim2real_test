@@ -1,0 +1,83 @@
+{
+  "source": "/home/nvidia/debug_bags/lw_real_20261130-152338/lw_real_20261130-152338_0.db3",
+  "sha256": "cd14f1a6faa9961f16584358eda6eff498dad69cf0d8af3763f32325e9a2dfbb",
+  "samples": 4815,
+  "release": "lw-release-20261130-02",
+  "release_commit": "53c9a90b1904f42e400a2cf046f1cc9cbff445ba",
+  "release_evidence": "operator-confirmed; Git tag used for reference geometry",
+  "forward_walking": [
+    {
+      "start": 42.524253175,
+      "last": 45.504552422,
+      "frames": 150,
+      "roll_mean_deg": 0.2591305715515855,
+      "roll_min_deg": -6.411855059264429,
+      "left_higher_p95_mm": 75.49338452925032,
+      "right_higher_p95_mm": 55.669666932710946,
+      "left_target_higher_p95_mm": 82.56420088070847,
+      "left_hip_actual_mean_deg": 3.1134457462251772,
+      "left_hip_target_mean_deg": -5.606768527523353,
+      "shank_abs_error_RL_deg": [
+        13.873712969442217,
+        17.177833418424495
+      ],
+      "shank_abs_feedback_RL_Nm": [
+        19.673423360188803,
+        25.458689676920574
+      ]
+    },
+    {
+      "start": 53.905303772,
+      "last": 56.065509729,
+      "frames": 109,
+      "roll_mean_deg": -0.5472891652482056,
+      "roll_min_deg": -8.27929538394612,
+      "left_higher_p95_mm": 34.74460976023826,
+      "right_higher_p95_mm": 72.39829620290804,
+      "left_target_higher_p95_mm": 72.18792648523643,
+      "left_hip_actual_mean_deg": 3.5409259695020863,
+      "left_hip_target_mean_deg": -3.446939447115789,
+      "shank_abs_error_RL_deg": [
+        13.48966521853306,
+        18.258287425460818
+      ],
+      "shank_abs_feedback_RL_Nm": [
+        19.505102175091384,
+        27.485297806766056
+      ]
+    },
+    {
+      "start": 67.206477427,
+      "last": 70.96676436,
+      "frames": 189,
+      "roll_mean_deg": -2.7494423529906724,
+      "roll_min_deg": -14.685079093585138,
+      "left_higher_p95_mm": 31.490910312832714,
+      "right_higher_p95_mm": 71.5914332303093,
+      "left_target_higher_p95_mm": 98.78295827421671,
+      "left_hip_actual_mean_deg": 4.240421107720506,
+      "left_hip_target_mean_deg": -5.371707103681189,
+      "shank_abs_error_RL_deg": [
+        12.29453699141193,
+        21.779209254222927
+      ],
+      "shank_abs_feedback_RL_Nm": [
+        17.541846058356068,
+        32.530831715417285
+      ]
+    }
+  ],
+  "max_left_lean": {
+    "time_s": 70.786784272,
+    "roll_deg": -14.685079093585138,
+    "hip_left_deg": 0.841479305745571,
+    "measured_dz_mm": -9.703355303160038,
+    "dz_zero_roll_mm": 85.88715691040977
+  },
+  "following_hip_peak": {
+    "time_s": 71.246801347,
+    "left_hip_deg": 36.031160324784864,
+    "target_deg": 9.336662835958684,
+    "left_ankle_body_y_mm": -100.50569218217011
+  }
+}

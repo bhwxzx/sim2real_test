@@ -1,0 +1,29 @@
+{
+  "rows": 3276,
+  "columns": 85,
+  "numeric_channels": 78,
+  "numeric_values_compared": 255528,
+  "float64_bitwise_roundtrip_vs_existing_npz": true,
+  "negative_zero_values_preserved": 466,
+  "timestamps_exact_vs_bag": true,
+  "frame_ids_exact_vs_bag_header": true,
+  "metadata_message_count_matches": true,
+  "numeric_payload_redecoded": false,
+  "inputs": {
+    "bag": {
+      "path": "raw/lw_real_20261130-150656/lw_real_20261130-150656_0.db3",
+      "bytes": 4571136,
+      "sha256": "21f3aec574dcea3acda5fd003b7f0c22443d348e707e89a1b5a7426522df5986"
+    },
+    "npz": {
+      "path": "analysis/decoded.npz",
+      "bytes": 327616,
+      "sha256": "85bafe2f9a5d20fe099424180474f1c6fb3270561bf5c7662d847c8cbe5cd22b"
+    }
+  },
+  "output": {
+    "path": "exports/joint_states.csv",
+    "bytes": 3963379,
+    "sha256": "9b66620c0a2e61f6d34256842b2f63a50cf06f52735cf7d2b316278513e37f53"
+  }
+}

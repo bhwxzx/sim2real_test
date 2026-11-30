@@ -115,3 +115,10 @@ sha256sum -c SHA256SUMS
 
 - [无支撑足切轮与主跳前连续小跳](experiments/leg/20261123-161150-leg-to-wheel-unsupported-pre-jump/README.md)。全程速度输入为零，足切轮约 3.40 秒，双轮接管后持续约 4.36 秒。现场观察到主跳前连续小跳，遥测可分辨五次踝关节摆动；实际离地次数与跳高未知。
 - [无支撑双足行走与机身左倾](experiments/leg/20261123-162458-biped-walking-left-lean/README.md)。四段正向输入期间均出现机器人自身左倾，平均横滚 −3.13°，最大左倾 11.22°。左髋部分时刻内收；左右小腿构型与跟踪差异对机身左倾的贡献见专题分析，足底受力及起因仍待验证。
+
+## 2026-11-30 无支撑实物测试
+
+- [01 版无支撑足切轮](experiments/leg/20261130-144856-leg-to-wheel-release-01/README.md)。成功完成足切轮，随后记录到约 9.08 秒可辨认的双轮姿态。
+- [02 版无支撑足切轮](experiments/leg/20261130-150656-leg-to-wheel-release-02/README.md)。成功完成足切轮，随后记录到约 7.70 秒可辨认的双轮姿态。
+- [02 版连续双向切换](experiments/leg/20261130-151417-repeated-bidirectional-transitions/README.md)。现场确认重复测试 11 次，遥测辨认 11 次足切轮和 11 次轮切足，最后回到足式。
+- [02 版双足行走与左偏](experiments/leg/20261130-152338-biped-walking-left-lean/README.md)。后两段左脚相对抬升约 35、32 mm，右脚均约 72 mm；末段最大左倾 14.69°，约 0.46 秒后左髋内收达 36.0°。

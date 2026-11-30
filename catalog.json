@@ -976,8 +976,159 @@
         "documentation": "experiments/leg/20261123-162458-biped-walking-left-lean/exports/README.md",
         "validation": "experiments/leg/20261123-162458-biped-walking-left-lean/exports/validation.json"
       }
+    },
+    {
+      "id": "20261130-144856-leg-to-wheel-release-01",
+      "mode": "leg",
+      "scenario": "leg_to_wheel",
+      "outcome": "transition_success",
+      "path": "experiments/leg/20261130-144856-leg-to-wheel-release-01",
+      "readme": "experiments/leg/20261130-144856-leg-to-wheel-release-01/README.md",
+      "manifest": "experiments/leg/20261130-144856-leg-to-wheel-release-01/manifest.json",
+      "assessment": "experiments/leg/20261130-144856-leg-to-wheel-release-01/analysis/assessment.md",
+      "message_count": 3837,
+      "archived_file_count": 7,
+      "archived_bytes": 5853585,
+      "archive_date": "2026-11-30",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-11-30",
+        "operator_reported_release": "20261130-01",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "leg_to_wheel": 1,
+        "wheel_to_leg": 0,
+        "end_posture": "轮"
+      },
+      "reference_tag": "lw-release-20261130-01",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "full_csv": {
+        "path": "experiments/leg/20261130-144856-leg-to-wheel-release-01/exports/joint_states.csv",
+        "bytes": 4639030,
+        "sha256": "f06553a7b59eca06d3357ddc17054385c47684d8051de5a48f0f6b47df05351b",
+        "rows": 3837,
+        "columns": 85,
+        "documentation": "experiments/leg/20261130-144856-leg-to-wheel-release-01/exports/README.md",
+        "validation": "experiments/leg/20261130-144856-leg-to-wheel-release-01/exports/validation.json"
+      }
+    },
+    {
+      "id": "20261130-150656-leg-to-wheel-release-02",
+      "mode": "leg",
+      "scenario": "leg_to_wheel",
+      "outcome": "transition_success",
+      "path": "experiments/leg/20261130-150656-leg-to-wheel-release-02",
+      "readme": "experiments/leg/20261130-150656-leg-to-wheel-release-02/README.md",
+      "manifest": "experiments/leg/20261130-150656-leg-to-wheel-release-02/manifest.json",
+      "assessment": "experiments/leg/20261130-150656-leg-to-wheel-release-02/analysis/assessment.md",
+      "message_count": 3276,
+      "archived_file_count": 7,
+      "archived_bytes": 5006713,
+      "archive_date": "2026-11-30",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-11-30",
+        "operator_reported_release": "20261130-02",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "leg_to_wheel": 1,
+        "wheel_to_leg": 0,
+        "end_posture": "轮"
+      },
+      "reference_tag": "lw-release-20261130-02",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "full_csv": {
+        "path": "experiments/leg/20261130-150656-leg-to-wheel-release-02/exports/joint_states.csv",
+        "bytes": 3963379,
+        "sha256": "9b66620c0a2e61f6d34256842b2f63a50cf06f52735cf7d2b316278513e37f53",
+        "rows": 3276,
+        "columns": 85,
+        "documentation": "experiments/leg/20261130-150656-leg-to-wheel-release-02/exports/README.md",
+        "validation": "experiments/leg/20261130-150656-leg-to-wheel-release-02/exports/validation.json"
+      }
+    },
+    {
+      "id": "20261130-151417-repeated-bidirectional-transitions",
+      "mode": "leg",
+      "scenario": "bidirectional_transitions",
+      "outcome": "eleven_roundtrips_success",
+      "path": "experiments/leg/20261130-151417-repeated-bidirectional-transitions",
+      "readme": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/README.md",
+      "manifest": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/manifest.json",
+      "assessment": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/analysis/assessment.md",
+      "message_count": 9840,
+      "archived_file_count": 7,
+      "archived_bytes": 15589017,
+      "archive_date": "2026-11-30",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-11-30",
+        "operator_reported_release": "20261130-02",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "leg_to_wheel": 11,
+        "wheel_to_leg": 11,
+        "end_posture": "足"
+      },
+      "reference_tag": "lw-release-20261130-02",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "full_csv": {
+        "path": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/exports/joint_states.csv",
+        "bytes": 12324217,
+        "sha256": "413d9592984d90f2f1281b246ad5903c2c73c0ec7e6d51312ad944f581880794",
+        "rows": 9840,
+        "columns": 85,
+        "documentation": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/exports/README.md",
+        "validation": "experiments/leg/20261130-151417-repeated-bidirectional-transitions/exports/validation.json"
+      }
+    },
+    {
+      "id": "20261130-152338-biped-walking-left-lean",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "walking_with_left_lean",
+      "path": "experiments/leg/20261130-152338-biped-walking-left-lean",
+      "readme": "experiments/leg/20261130-152338-biped-walking-left-lean/README.md",
+      "manifest": "experiments/leg/20261130-152338-biped-walking-left-lean/manifest.json",
+      "assessment": "experiments/leg/20261130-152338-biped-walking-left-lean/analysis/assessment.md",
+      "message_count": 4815,
+      "archived_file_count": 7,
+      "archived_bytes": 7689666,
+      "archive_date": "2026-11-30",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-11-30",
+        "operator_reported_release": "20261130-02",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "max_left_lean_deg": -14.685079093585138,
+        "left_hip_peak_deg_after_command": 36.031160324784864
+      },
+      "reference_tag": "lw-release-20261130-02",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "full_csv": {
+        "path": "experiments/leg/20261130-152338-biped-walking-left-lean/exports/joint_states.csv",
+        "bytes": 5917049,
+        "sha256": "e0141af52ab5e3c7ce60a762fc4d9b07c09ebe1ac6f5b3d5c65b6d1de3d426e1",
+        "rows": 4815,
+        "columns": 85,
+        "documentation": "experiments/leg/20261130-152338-biped-walking-left-lean/exports/README.md",
+        "validation": "experiments/leg/20261130-152338-biped-walking-left-lean/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }
