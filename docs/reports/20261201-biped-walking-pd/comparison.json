@@ -1,0 +1,36 @@
+{
+  "previous_forward_reference": {
+    "bag": "lw_real_20261130-152338",
+    "reported_release": "20261130-02",
+    "frames": 448,
+    "body_gyro_x_rms_rad_s": 0.53739815464847,
+    "ankle_feedback_abs_step_p95_RL_Nm": [
+      3.4270084381103474,
+      3.798973846435543
+    ],
+    "shank_feedback_abs_mean_RL_Nm": [
+      18.733211040496826,
+      28.935330595288956
+    ],
+    "peak_lean_frame": {
+      "time": "15:25:04.875",
+      "roll_deg": -14.685079093585138,
+      "left_shank_nominal_Nm": 147.5987606048584,
+      "left_shank_feedback_Nm": 141.78265380859375
+    }
+  },
+  "reported_release": "20261201-01",
+  "tag_commit": "903ed484571196b53bf325407e92062573c232b2",
+  "model_reference_sha256": "0efde9335702b76b1ab5973852bbe3125ddc3ac4e14e0fde7e8b50e4aafb0a78",
+  "disk_deployment_model_matches": true,
+  "test_process_model_hash_recorded": false,
+  "trial_metrics": [
+    "../../../experiments/leg/20261201-164235-biped-walking-loose-power-cable/analysis/metrics.json",
+    "../../../experiments/leg/20261201-165540-biped-walking-left-fall-getdown/analysis/metrics.json"
+  ],
+  "operator_feedback": [
+    "两轮均无吊绳、无人扶持，现场有抖动和左倾倒",
+    "第一轮左小腿动作异常导致电源线松动",
+    "第二轮出现倾倒时主动按 GetDown"
+  ]
+}

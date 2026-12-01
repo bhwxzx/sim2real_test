@@ -1127,8 +1127,100 @@
         "documentation": "experiments/leg/20261130-152338-biped-walking-left-lean/exports/README.md",
         "validation": "experiments/leg/20261130-152338-biped-walking-left-lean/exports/validation.json"
       }
+    },
+    {
+      "id": "20261201-164235-biped-walking-loose-power-cable",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_fall_with_left_shank_feedback_freeze_and_loose_power_cable",
+      "path": "experiments/leg/20261201-164235-biped-walking-loose-power-cable",
+      "readme": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/README.md",
+      "manifest": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/manifest.json",
+      "assessment": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/analysis/assessment.md",
+      "message_count": 2781,
+      "archived_file_count": 7,
+      "archived_bytes": 4555193,
+      "archive_date": "2026-12-01",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-12-01",
+        "operator_reported_release": "20261201-01",
+        "operator_observation": "两轮均出现抖动与向左倾倒。",
+        "operator_event": "第一轮左小腿动作异常后电源线松动",
+        "record_source": "operator statements reproduced in the existing assessment and cross-trial comparison"
+      },
+      "summary": {
+        "first_left_shank_feedback_freeze_local": "16:43:31.155",
+        "first_left_shank_feedback_freeze_frames": 53,
+        "first_left_shank_feedback_freeze_interval_s": 1.04,
+        "terminal_min_roll_deg": -96.7864258148825
+      },
+      "reference_tag": "lw-release-20261201-01",
+      "reference_tag_commit": "903ed484571196b53bf325407e92062573c232b2",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 0,
+      "raw_metadata_status": "present_but_empty",
+      "full_csv": {
+        "path": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/exports/joint_states.csv",
+        "bytes": 3404294,
+        "sha256": "2a5f958143d39e5bfb3d62ffdb0b63a5224aa133b8c20a50759d6afd3fc13352",
+        "rows": 2781,
+        "columns": 85,
+        "documentation": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/exports/README.md",
+        "validation": "experiments/leg/20261201-164235-biped-walking-loose-power-cable/exports/validation.json"
+      },
+      "shared_report": "docs/reports/20261201-biped-walking-pd/README.md",
+      "left_hip_support_report": "docs/reports/20261201-biped-walking-pd/left-hip-support.md"
+    },
+    {
+      "id": "20261201-165540-biped-walking-left-fall-getdown",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_fall_with_operator_getdown",
+      "path": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown",
+      "readme": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/README.md",
+      "manifest": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/manifest.json",
+      "assessment": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/analysis/assessment.md",
+      "message_count": 3408,
+      "archived_file_count": 7,
+      "archived_bytes": 5637787,
+      "archive_date": "2026-12-01",
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-12-01",
+        "operator_reported_release": "20261201-01",
+        "operator_observation": "两轮均出现抖动与向左倾倒。",
+        "operator_event": "第二轮倾倒时操作者按下 GetDown",
+        "record_source": "operator statements reproduced in the existing assessment and cross-trial comparison"
+      },
+      "summary": {
+        "final_stick_release_to_getdown_min_roll_deg": -20.117520445923187,
+        "final_stick_release_to_getdown_min_roll_local": "16:56:35.540",
+        "left_shank_distinct_feedback_triplets_from_last_release_until_before_getdown": 22,
+        "operator_pressed_getdown_during_fall": true
+      },
+      "reference_tag": "lw-release-20261201-01",
+      "reference_tag_commit": "903ed484571196b53bf325407e92062573c232b2",
+      "test_time_binary_independently_verified": false,
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "full_csv": {
+        "path": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/exports/joint_states.csv",
+        "bytes": 4108829,
+        "sha256": "4b2c67ddd48fdef89ce1654849bf7b9a959bd4f94b92476eec8933dea3849ac7",
+        "rows": 3408,
+        "columns": 85,
+        "documentation": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/exports/README.md",
+        "validation": "experiments/leg/20261201-165540-biped-walking-left-fall-getdown/exports/validation.json"
+      },
+      "shared_report": "docs/reports/20261201-biped-walking-pd/README.md",
+      "left_hip_support_report": "docs/reports/20261201-biped-walking-pd/left-hip-support.md"
     }
   ],
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }

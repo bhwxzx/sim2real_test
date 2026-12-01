@@ -1,0 +1,619 @@
+{
+  "release": "20261201-01",
+  "operator_conditions": "两轮均无吊绳、无人扶持；现场均观察到抖动与向左倾倒。",
+  "active": {
+    "first_index": 1607,
+    "last_index": 2259,
+    "frames": 653,
+    "first_s": 32.139545026,
+    "last_s": 45.179391885,
+    "first_beijing": "16:43:18.635",
+    "last_beijing": "16:43:31.675"
+  },
+  "fixed_stance": {
+    "frames": 99,
+    "roll_min_mean_max_deg": [
+      0.99889,
+      1.04316,
+      1.09543
+    ],
+    "hip_speed_rms_RL_rad_s": [
+      0.01182,
+      0.01047
+    ],
+    "body_gyro_x_rms_rad_s": 0.010035632096254899,
+    "ankle_target_one_sample_abs_step_p95_RL_deg": [
+      0.0,
+      0.0
+    ],
+    "left_hip_actual_min_mean_max_deg": [
+      1.49718,
+      1.49718,
+      1.49718
+    ],
+    "left_hip_target_mean_deg": 0.0,
+    "shank_abs_reported_torque_mean_RL_Nm": [
+      19.56611,
+      17.77334
+    ],
+    "shank_abs_angle_offset_mean_RL_deg": [
+      6.9441,
+      6.44052
+    ]
+  },
+  "forward": {
+    "frames": 178,
+    "roll_min_mean_max_deg": [
+      -8.94613,
+      -1.34159,
+      3.16421
+    ],
+    "hip_speed_rms_RL_rad_s": [
+      1.23526,
+      1.04769
+    ],
+    "body_gyro_x_rms_rad_s": 0.6548787529107164,
+    "ankle_target_one_sample_abs_step_p95_RL_deg": [
+      17.76985,
+      17.83675
+    ],
+    "left_hip_actual_min_mean_max_deg": [
+      -4.66644,
+      3.54844,
+      13.80266
+    ],
+    "left_hip_target_mean_deg": -3.8835169135496317,
+    "shank_abs_reported_torque_mean_RL_Nm": [
+      17.71577,
+      28.12254
+    ],
+    "shank_abs_angle_offset_mean_RL_deg": [
+      12.31346,
+      18.81974
+    ]
+  },
+  "forward_inputs": [
+    {
+      "first_index": 1687,
+      "last_index": 1864,
+      "frames": 178,
+      "first_s": 33.739501674,
+      "last_s": 37.279497668000005,
+      "first_beijing": "16:43:20.235",
+      "last_beijing": "16:43:23.775",
+      "input_minmax": [
+        0.03248,
+        0.32836
+      ],
+      "roll_minmax_deg": [
+        -8.94613,
+        3.16421
+      ],
+      "gyro_x_dominant_2to15_hz": 8.398948156047611,
+      "sole_relative_height_p95_LR_mm": [
+        37.58122,
+        58.72514
+      ],
+      "first_zero": {
+        "index": 1865,
+        "t_s": 37.299463991,
+        "beijing": "16:43:23.795",
+        "roll_deg": -2.5114822251740514,
+        "pitch_deg": 1.630507544479739,
+        "cmd_forward_lateral_yaw": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hip_actual_RL_deg": [
+          -7.46414,
+          14.37094
+        ],
+        "hip_target_RL_deg": [
+          -15.85069,
+          -1.67298
+        ],
+        "shank_actual_RL_deg": [
+          -101.71124,
+          107.43778
+        ],
+        "shank_target_RL_deg": [
+          -109.16067,
+          149.9521
+        ],
+        "shank_torque_RL_Nm": [
+          -3.27228,
+          66.0806
+        ]
+      },
+      "following_0p6s_until_exit_min_roll": {
+        "index": 1883,
+        "t_s": 37.659501435,
+        "beijing": "16:43:24.155",
+        "roll_deg": -15.045015668699897,
+        "pitch_deg": 2.7221028261363673,
+        "cmd_forward_lateral_yaw": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hip_actual_RL_deg": [
+          -15.83533,
+          4.66644
+        ],
+        "hip_target_RL_deg": [
+          5.73737,
+          0.51199
+        ],
+        "shank_actual_RL_deg": [
+          -121.55737,
+          105.92968
+        ],
+        "shank_target_RL_deg": [
+          -141.53616,
+          101.82943
+        ],
+        "shank_torque_RL_Nm": [
+          -20.46397,
+          -1.22101
+        ]
+      },
+      "following_min_roll_sole_diff_measured_and_level_mm": [
+        -39.24307,
+        32.15142
+      ],
+      "following_0p6s_until_exit_peak_abs_left_shank_offset": {
+        "index": 1878,
+        "t_s": 37.559504113,
+        "beijing": "16:43:24.055",
+        "roll_deg": -11.559016918135276,
+        "pitch_deg": 1.8460399114631048,
+        "cmd_forward_lateral_yaw": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hip_actual_RL_deg": [
+          1.97808,
+          4.75387
+        ],
+        "hip_target_RL_deg": [
+          -4.54221,
+          -3.33053
+        ],
+        "shank_actual_RL_deg": [
+          -115.45927,
+          91.21991
+        ],
+        "shank_target_RL_deg": [
+          -106.04471,
+          193.30097
+        ],
+        "shank_torque_RL_Nm": [
+          11.28206,
+          153.89499
+        ]
+      },
+      "seconds_from_zero_to_offset_peak": 0.2600401219999995,
+      "pd_at_peak_abs_left_shank_offset": {
+        "time": "16:43:24.055",
+        "bag_t_s": 37.559504113,
+        "roll_deg": -11.559016918135276,
+        "left_shank_offset_deg": 102.08105669328913,
+        "left_shank_dq_rad_s": -0.1892547607421875,
+        "P_RL_Nm": [
+          14.78835,
+          160.34855
+        ],
+        "D_RL_Nm": [
+          -8.58974,
+          0.56776
+        ],
+        "nominal_RL_Nm": [
+          6.19861,
+          160.91631
+        ],
+        "feedback_RL_Nm": [
+          11.28206,
+          153.89499
+        ]
+      }
+    }
+  ],
+  "yaw_inputs": [
+    {
+      "first_index": 2127,
+      "last_index": 2198,
+      "frames": 72,
+      "first_s": 42.539423204,
+      "last_s": 43.95940233,
+      "first_beijing": "16:43:29.035",
+      "last_beijing": "16:43:30.455",
+      "input_minmax": [
+        -0.27062,
+        -0.02886
+      ],
+      "roll_minmax_deg": [
+        -0.57377,
+        5.29456
+      ],
+      "gyro_x_dominant_2to15_hz": 6.445704398827237,
+      "sole_relative_height_p95_LR_mm": [
+        56.36122,
+        46.73128
+      ]
+    }
+  ],
+  "first_sample_after_dynamic_targets": {
+    "index": 2260,
+    "t_s": 45.199415665000004,
+    "beijing": "16:43:31.695",
+    "roll_deg": -79.00199695679164,
+    "pitch_deg": 8.619818743413651,
+    "cmd_forward_lateral_yaw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -11.20167,
+      19.61658
+    ],
+    "hip_target_RL_deg": [
+      -11.20167,
+      19.61658
+    ],
+    "shank_actual_RL_deg": [
+      -121.60108,
+      122.91248
+    ],
+    "shank_target_RL_deg": [
+      -121.60108,
+      122.91248
+    ],
+    "shank_torque_RL_Nm": [
+      -67.64346,
+      16.26373
+    ]
+  },
+  "release_observation": "第一轮左小腿动作异常后电源线松动",
+  "policy_last_sample": {
+    "index": 2259,
+    "t_s": 45.179391885,
+    "beijing": "16:43:31.675",
+    "roll_deg": -69.86093869015474,
+    "pitch_deg": 7.082164684458473,
+    "cmd_forward_lateral_yaw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -1.47532,
+      16.64408
+    ],
+    "hip_target_RL_deg": [
+      -21.38586,
+      22.14826
+    ],
+    "shank_actual_RL_deg": [
+      -116.63958,
+      122.91248
+    ],
+    "shank_target_RL_deg": [
+      -134.83946,
+      133.32301
+    ],
+    "shank_torque_RL_Nm": [
+      -17.9243,
+      16.26373
+    ]
+  },
+  "left_shank_identical_triplets": [
+    {
+      "first_index": 2233,
+      "last_index": 2285,
+      "frames": 53,
+      "first_s": 44.659403179,
+      "last_s": 45.699360932000005,
+      "first_beijing": "16:43:31.155",
+      "last_beijing": "16:43:32.195",
+      "position_deg_velocity_rad_s_torque_Nm": [
+        122.91248,
+        0.07936,
+        16.26373
+      ]
+    },
+    {
+      "first_index": 2289,
+      "last_index": 2780,
+      "frames": 492,
+      "first_s": 45.779364033,
+      "last_s": 55.599286455000005,
+      "first_beijing": "16:43:32.275",
+      "last_beijing": "16:43:42.095",
+      "position_deg_velocity_rad_s_torque_Nm": [
+        40.70853,
+        0.1282,
+        -1.7094
+      ]
+    }
+  ],
+  "unique_feedback_triplets_active_portion_of_first_freeze_RL": [
+    27,
+    27,
+    27,
+    27,
+    27,
+    1,
+    27,
+    27,
+    24,
+    26
+  ],
+  "freeze_onset": {
+    "index": 2233,
+    "t_s": 44.659403179,
+    "beijing": "16:43:31.155",
+    "roll_deg": 1.7274149847826892,
+    "pitch_deg": -2.775773721693259,
+    "cmd_forward_lateral_yaw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      1.34418,
+      3.57361
+    ],
+    "hip_target_RL_deg": [
+      9.94785,
+      -4.73219
+    ],
+    "shank_actual_RL_deg": [
+      -126.956,
+      122.91248
+    ],
+    "shank_target_RL_deg": [
+      -135.30067,
+      137.46425
+    ],
+    "shank_torque_RL_Nm": [
+      -16.06837,
+      16.26373
+    ]
+  },
+  "first_terminal_roll_below_minus10": {
+    "index": 2245,
+    "t_s": 44.899398919,
+    "beijing": "16:43:31.395",
+    "roll_deg": -13.343216975586444,
+    "pitch_deg": 4.96542098664656,
+    "cmd_forward_lateral_yaw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -18.02104,
+      8.38212
+    ],
+    "hip_target_RL_deg": [
+      -36.69125,
+      27.48318
+    ],
+    "shank_actual_RL_deg": [
+      -106.19196,
+      122.91248
+    ],
+    "shank_target_RL_deg": [
+      -115.27963,
+      192.11661
+    ],
+    "shank_torque_RL_Nm": [
+      -18.4127,
+      16.26373
+    ]
+  },
+  "fall_min_roll": {
+    "index": 2263,
+    "t_s": 45.259378657000006,
+    "beijing": "16:43:31.755",
+    "roll_deg": -96.7864258148825,
+    "pitch_deg": 16.028724256275165,
+    "cmd_forward_lateral_yaw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -23.44159,
+      16.8845
+    ],
+    "hip_target_RL_deg": [
+      -23.44159,
+      16.8845
+    ],
+    "shank_actual_RL_deg": [
+      -126.32216,
+      122.91248
+    ],
+    "shank_target_RL_deg": [
+      -126.32216,
+      122.91248
+    ],
+    "shank_torque_RL_Nm": [
+      0.43956,
+      16.26373
+    ]
+  },
+  "position_pd": {
+    "kp": [
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      28.0,
+      28.0
+    ],
+    "kd": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      1.4,
+      1.4
+    ],
+    "nominal_minus_debug_effort_max_abs_Nm": 7.62939453125e-06,
+    "units": "rad, rad/s, Nm",
+    "scope": "Leg Loco; exclude stale left shank channel and post-policy phases from physical torque interpretation",
+    "alignment": {
+      "frames": 174,
+      "convention": "nominal[i] compared to feedback[i+lag]; trim two rows at both ends of each forward bout",
+      "lags": {
+        "-2": {
+          "r": [
+            0.20552,
+            0.45372,
+            -0.03335,
+            0.01859,
+            0.67375,
+            0.65363,
+            0.29828,
+            0.57706
+          ],
+          "rmse_Nm": [
+            11.30943,
+            11.67951,
+            13.91423,
+            16.34544,
+            13.32802,
+            16.39316,
+            6.20545,
+            6.37193
+          ]
+        },
+        "-1": {
+          "r": [
+            0.45007,
+            0.66039,
+            0.42317,
+            0.54181,
+            0.84851,
+            0.86352,
+            0.5948,
+            0.79505
+          ],
+          "rmse_Nm": [
+            9.42747,
+            9.23362,
+            10.41082,
+            11.19342,
+            9.08865,
+            10.33137,
+            4.64636,
+            4.44844
+          ]
+        },
+        "0": {
+          "r": [
+            0.8552,
+            0.94461,
+            0.92904,
+            0.97476,
+            0.98732,
+            0.99532,
+            0.87134,
+            0.96209
+          ],
+          "rmse_Nm": [
+            4.90033,
+            3.81857,
+            3.82882,
+            2.82983,
+            2.64648,
+            1.93931,
+            2.61383,
+            1.92299
+          ]
+        },
+        "1": {
+          "r": [
+            0.89951,
+            0.90688,
+            0.81955,
+            0.77944,
+            0.93912,
+            0.91899,
+            0.91407,
+            0.9451
+          ],
+          "rmse_Nm": [
+            4.11294,
+            4.90453,
+            5.90391,
+            7.80998,
+            5.76753,
+            8.05222,
+            2.15027,
+            2.30511
+          ]
+        },
+        "2": {
+          "r": [
+            0.58244,
+            0.63576,
+            0.28978,
+            0.23269,
+            0.78226,
+            0.72532,
+            0.76092,
+            0.80838
+          ],
+          "rmse_Nm": [
+            8.2512,
+            9.61601,
+            11.53026,
+            14.4889,
+            10.90765,
+            14.95695,
+            3.53685,
+            4.28793
+          ]
+        }
+      }
+    },
+    "forward_shank_mean_abs_RL_Nm": {
+      "P": [
+        19.34193,
+        29.56199
+      ],
+      "D": [
+        3.66074,
+        2.83101
+      ],
+      "nominal": [
+        17.77251,
+        28.3954
+      ],
+      "reported": [
+        17.71577,
+        28.12254
+      ]
+    },
+    "forward_p95_absolute_feedback_torque_step_Nm": [
+      11.15508,
+      12.1514,
+      13.12821,
+      17.54334,
+      14.39805,
+      19.24298,
+      5.44821,
+      6.85402
+    ]
+  }
+}

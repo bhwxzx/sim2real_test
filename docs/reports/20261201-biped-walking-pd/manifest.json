@@ -1,0 +1,93 @@
+{
+  "archive_date": "2026-12-01",
+  "experiments": {
+    "20261201-164235-biped-walking-loose-power-cable": "../../../experiments/leg/20261201-164235-biped-walking-loose-power-cable/manifest.json",
+    "20261201-165540-biped-walking-left-fall-getdown": "../../../experiments/leg/20261201-165540-biped-walking-left-fall-getdown/manifest.json"
+  },
+  "operator_reported_release": "20261201-01",
+  "reference_tag": "lw-release-20261201-01",
+  "reference_source_commit": "903ed484571196b53bf325407e92062573c232b2",
+  "test_process_model_hash_recorded": false,
+  "copied_analysis_files": [
+    {
+      "path": "left-hip-support.json",
+      "bytes": 15294,
+      "sha256": "3597419bf2755c7b243f8b94f1eebcfbf435e5123a554d7ae7dfe867ae3972b0",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/left-hip-support.json"
+    },
+    {
+      "path": "left-hip-support.md",
+      "bytes": 6210,
+      "sha256": "067caceeffbabe98a0312017fc59add531c49a843aab4eb20cba277c8fe13360",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/left-hip-support.md"
+    },
+    {
+      "path": "left-hip-support.png",
+      "bytes": 403557,
+      "sha256": "2c6f2933161803e05d4ab443f5da6522f06a9dbc644eb6fbeec060394f473f2b",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/left-hip-support.png"
+    },
+    {
+      "path": "report-revisions/assessment-original.txt",
+      "bytes": 7274,
+      "sha256": "8b22ade2b5203522f6db73b6894806c7d88ebbee48a60d7fe5525306e569d418",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/assessment.md"
+    },
+    {
+      "path": "report-revisions/comparison-original.json",
+      "bytes": 1215,
+      "sha256": "86f3c46c8eed62e9f5d38c4c072e1be9e1d12bb8afaf28058885e4f6f8fdeb42",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/comparison.json"
+    },
+    {
+      "path": "stop-comparison.png",
+      "bytes": 268558,
+      "sha256": "e5c50e0a18a6d1702b328e73c7c82a76207adfb0da0a0b0114df542bb4b233eb",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-comparison-readonly/stop-comparison.png"
+    }
+  ],
+  "copied_context_files": [
+    {
+      "path": "context-reference/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/903ed4845711/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml",
+      "reference_git_path": "policy/LW/robot_lab/leg_loco/config.yaml",
+      "matches_tag_bytes": true
+    },
+    {
+      "path": "context-reference/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1505336,
+      "sha256": "0efde9335702b76b1ab5973852bbe3125ddc3ac4e14e0fde7e8b50e4aafb0a78",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/903ed4845711/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "reference_git_path": "policy/LW/robot_lab/leg_loco/policy.onnx",
+      "matches_tag_bytes": true
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 1582,
+      "sha256": "086c5a76ef83ef9d4354b99614c46ec51400b47729eb00df00f2a6245c6c1d8d"
+    },
+    {
+      "path": "assessment.md",
+      "bytes": 7410,
+      "sha256": "b693db10baefd6ce1cb04cd7996a2e81c24bc750b6897e47cb65615ea5093cbb",
+      "based_on": "report-revisions/assessment-original.txt",
+      "archive_edits": [
+        "updated archive links",
+        "corrected second-run frame count for indices 1982 through 2003 to 22"
+      ]
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 1299,
+      "sha256": "ad4a498589ee94def250f5f330c1534cb782b83269bfa61e863e6e177513ed3b",
+      "based_on": "report-revisions/comparison-original.json",
+      "archive_edits": [
+        "updated trial_metrics links"
+      ]
+    }
+  ]
+}

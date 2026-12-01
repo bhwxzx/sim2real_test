@@ -1,0 +1,40 @@
+{
+  "rows": 2781,
+  "columns": 85,
+  "numeric_channels": 78,
+  "numeric_values_compared": 216918,
+  "float64_bitwise_roundtrip_vs_existing_npz": true,
+  "negative_zero_values_preserved": 500,
+  "timestamps_exact_vs_bag": true,
+  "frame_ids_exact_vs_bag_header": true,
+  "sqlite_quick_check": "ok",
+  "bag_start_ns": 1796114566496192482,
+  "bag_end_ns": 1796114622095478937,
+  "bag_duration_ns": 55599286455,
+  "metadata_status": "present_but_empty",
+  "metadata_message_count_matches": null,
+  "metadata_start_and_duration_match": null,
+  "numeric_payload_redecoded": false,
+  "inputs": {
+    "bag": {
+      "path": "raw/lw_real_20261201-164235/lw_real_20261201-164235_0.db3",
+      "bytes": 3878912,
+      "sha256": "2b714eaec4c7d09e3468925e1fe540876f8e8d641ecea868b0c77838aa808343"
+    },
+    "metadata": {
+      "path": "raw/lw_real_20261201-164235/metadata.yaml",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "npz": {
+      "path": "analysis/decoded.npz",
+      "bytes": 328335,
+      "sha256": "a9f7eaaf9c954b1f375399d955f89d556c85bc7f8b4d0930c54c5a3bed622705"
+    }
+  },
+  "output": {
+    "path": "exports/joint_states.csv",
+    "bytes": 3404294,
+    "sha256": "2a5f958143d39e5bfb3d62ffdb0b63a5224aa133b8c20a50759d6afd3fc13352"
+  }
+}

@@ -122,3 +122,12 @@ sha256sum -c SHA256SUMS
 - [02 版无支撑足切轮](experiments/leg/20261130-150656-leg-to-wheel-release-02/README.md)。成功完成足切轮，随后记录到约 7.70 秒可辨认的双轮姿态。
 - [02 版连续双向切换](experiments/leg/20261130-151417-repeated-bidirectional-transitions/README.md)。现场确认重复测试 11 次，遥测辨认 11 次足切轮和 11 次轮切足，最后回到足式。
 - [02 版双足行走与左偏](experiments/leg/20261130-152338-biped-walking-left-lean/README.md)。后两段左脚相对抬升约 35、32 mm，右脚均约 72 mm；末段最大左倾 14.69°，约 0.46 秒后左髋内收达 36.0°。
+
+## 2026-12-01 无支撑双足行走实机测试
+
+两轮均使用 20261201-01 release，无吊绳、无人扶持，共 6,189 条消息。
+
+- 第一轮行走中抖动并向左倾倒。现场确认左小腿动作异常后电源线松动，对应反馈连续冻结 1.04 秒。[16:42 场次与原始 bag](experiments/leg/20261201-164235-biped-walking-loose-power-cable/README.md)
+- 第二轮收步时机身已向左倾倒，操作者主动按下 GetDown，切换前记录到横滚 −20.12°。[16:55 场次与原始 bag](experiments/leg/20261201-165540-biped-walking-left-fall-getdown/README.md)
+
+[两轮位置 PD 对照](docs/reports/20261201-biped-walking-pd/assessment.md) · [疑似左支撑期的左髋内收与外展力矩](docs/reports/20261201-biped-walking-pd/left-hip-support.md)

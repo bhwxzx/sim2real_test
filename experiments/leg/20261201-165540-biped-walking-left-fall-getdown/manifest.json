@@ -1,0 +1,115 @@
+{
+  "experiment_id": "20261201-165540-biped-walking-left-fall-getdown",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "left_fall_with_operator_getdown",
+  "archived_at": "2026-12-01",
+  "original_message_count": 3408,
+  "bag_start_ns": 1796115355521058816,
+  "bag_end_ns": 1796115423690192826,
+  "bag_duration_ns": 68169134010,
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "reference_tag": "lw-release-20261201-01",
+  "reference_tag_commit": "903ed484571196b53bf325407e92062573c232b2",
+  "test_time_source_commit": null,
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "no_rope": true,
+    "no_human_support": true,
+    "confirmed_date": "2026-12-01",
+    "operator_reported_release": "20261201-01",
+    "operator_observation": "两轮均出现抖动与向左倾倒。",
+    "operator_event": "第二轮倾倒时操作者按下 GetDown",
+    "record_source": "operator statements reproduced in the existing assessment and cross-trial comparison"
+  },
+  "summary": {
+    "final_stick_release_to_getdown_min_roll_deg": -20.117520445923187,
+    "final_stick_release_to_getdown_min_roll_local": "16:56:35.540",
+    "left_shank_distinct_feedback_triplets_from_last_release_until_before_getdown": 22,
+    "operator_pressed_getdown_during_fall": true
+  },
+  "files": [
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 416972,
+      "sha256": "61c4a2b109569a5a48f8cd678b793ac574b046b0c8d38b4a3e1054292abf12b9",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-165540-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 17103,
+      "sha256": "4fe541d832f3933eafcff004ac853b9c35de70249d0e21060938406fb882d07f",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-165540-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 447044,
+      "sha256": "3aa480073609f6ef31d3439e2592f9be71673cf6073922beaf455151a2432ede",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-165540-readonly/overview.png"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 597,
+      "sha256": "198fb987c716a979d1056dce031078f2613c79c2922a5fb0c6bbc540e02ac792",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-165540-readonly/source.json"
+    },
+    {
+      "path": "context/assessment-original.txt",
+      "bytes": 3688,
+      "sha256": "ed0676c96bd51482e3df23550b5001f4b7675e2c3a7cca1ac7b254d7746dfb61",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261201-165540-readonly/assessment.md"
+    },
+    {
+      "path": "raw/lw_real_20261201-165540/lw_real_20261201-165540_0.db3",
+      "bytes": 4751360,
+      "sha256": "9d9547765ad81e58648518acdb5e7f90e53c9e5f9e0d35e47cc8421f317184fe",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261201-165540/lw_real_20261201-165540_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261201-165540/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "871efadb17fdd49ca7ca11e0b0c7793aa0470aac4e7d779e7ebc306d86b99d95",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261201-165540/metadata.yaml"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 4108829,
+      "sha256": "4b2c67ddd48fdef89ce1654849bf7b9a959bd4f94b92476eec8933dea3849ac7"
+    },
+    {
+      "path": "exports/README.md",
+      "bytes": 1721,
+      "sha256": "1eea90a446e24bc3d0fda43641a5f13d197ef3eccf8ca200af636a75b163d3ec"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1301,
+      "sha256": "7d7262b1156f1f2858a4c713707289097410907040e815c1ef9a44062da282b9"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 1446,
+      "sha256": "069bfda08746dc54001b161b1f144f3cfdfc0be2381617cbaf0cc9e721884fb5"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 3695,
+      "sha256": "9e647cd558e0dc15dc427acf04c669f019e53f97c73e611a340119b77704fec0",
+      "based_on": "context/assessment-original.txt",
+      "archive_edits": [
+        "updated cross-trial links",
+        "corrected 23 to 22 frames based on metrics and inclusive indices 1982 through 2003"
+      ]
+    }
+  ],
+  "assessment": "analysis/assessment.md",
+  "shared_report": "../../../docs/reports/20261201-biped-walking-pd/README.md",
+  "left_hip_support_report": "../../../docs/reports/20261201-biped-walking-pd/left-hip-support.md",
+  "hardware_firmware_version": null
+}
