@@ -1219,8 +1219,109 @@
       },
       "shared_report": "docs/reports/20261201-biped-walking-pd/README.md",
       "left_hip_support_report": "docs/reports/20261201-biped-walking-pd/left-hip-support.md"
+    },
+    {
+      "id": "20261202-170832-biped-walking-post-stop-hip-oscillation",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "post_stop_hip_oscillation",
+      "reference_tag": "lw-release-20261202-01",
+      "reference_tag_commit": "851c989ca0db091bc40b641de7814a28a5a3f254",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-12-02",
+        "operator_reported_release": "20261202-01",
+        "operator_observation": "双髋抖动、零速度指令时难以保持静止、依旧有左倾。"
+      },
+      "summary": {
+        "zero_command_window": "after_forward_stop",
+        "zero_command_window_duration_s": 9.305012947000002,
+        "hip_speed_rms_RL_rad_s": [
+          0.98871,
+          0.94142
+        ],
+        "hip_speed_peak_RL_Hz": [
+          7.5,
+          7.5
+        ],
+        "gait_min_roll_deg": -6.082424936491184
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation",
+      "readme": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/README.md",
+      "manifest": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/manifest.json",
+      "assessment": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/analysis/assessment.md",
+      "message_count": 4129,
+      "archived_file_count": 7,
+      "archived_bytes": 6778702,
+      "archive_date": "2026-12-02",
+      "full_csv": {
+        "path": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/exports/joint_states.csv",
+        "bytes": 5017063,
+        "sha256": "18fefd5c36c5c699fc0219228682af4d301bf083146f402e480e032d3b4c55ae",
+        "rows": 4129,
+        "columns": 85,
+        "documentation": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/exports/README.md",
+        "validation": "experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/exports/validation.json"
+      },
+      "shared_report": "docs/reports/20261202-biped-walking-hip-oscillation/assessment.md"
+    },
+    {
+      "id": "20261202-171332-biped-walking-zero-command-hip-oscillation",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "zero_command_hip_oscillation_and_operator_getdown",
+      "reference_tag": "lw-release-20261202-01",
+      "reference_tag_commit": "851c989ca0db091bc40b641de7814a28a5a3f254",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "no_rope": true,
+        "no_human_support": true,
+        "confirmed_date": "2026-12-02",
+        "operator_reported_release": "20261202-01",
+        "operator_observation": "双髋抖动、零速度指令时难以保持静止、依旧有左倾。",
+        "operator_event": "看到机器人即将倾倒，主动按下 GetDown。"
+      },
+      "summary": {
+        "zero_command_window": "before_first_forward",
+        "zero_command_window_duration_s": 9.478674737000002,
+        "hip_speed_rms_RL_rad_s": [
+          1.17276,
+          1.01058
+        ],
+        "hip_speed_peak_RL_Hz": [
+          5.0,
+          5.0
+        ],
+        "gait_min_roll_deg": -4.418406674923735
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation",
+      "readme": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/README.md",
+      "manifest": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/manifest.json",
+      "assessment": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/analysis/assessment.md",
+      "message_count": 2873,
+      "archived_file_count": 7,
+      "archived_bytes": 5057588,
+      "archive_date": "2026-12-02",
+      "full_csv": {
+        "path": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/exports/joint_states.csv",
+        "bytes": 3485191,
+        "sha256": "99e13dcba1902816ac2b8f26b1ec76a0217bdf92fc6c03cd31acded42d6fae92",
+        "rows": 2873,
+        "columns": 85,
+        "documentation": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/exports/README.md",
+        "validation": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/exports/validation.json"
+      },
+      "shared_report": "docs/reports/20261202-biped-walking-hip-oscillation/assessment.md"
     }
   ],
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }

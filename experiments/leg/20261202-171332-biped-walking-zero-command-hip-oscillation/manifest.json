@@ -1,0 +1,119 @@
+{
+  "experiment_id": "20261202-171332-biped-walking-zero-command-hip-oscillation",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "zero_command_hip_oscillation_and_operator_getdown",
+  "reference_tag": "lw-release-20261202-01",
+  "reference_tag_commit": "851c989ca0db091bc40b641de7814a28a5a3f254",
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "no_rope": true,
+    "no_human_support": true,
+    "confirmed_date": "2026-12-02",
+    "operator_reported_release": "20261202-01",
+    "operator_observation": "双髋抖动、零速度指令时难以保持静止、依旧有左倾。",
+    "operator_event": "看到机器人即将倾倒，主动按下 GetDown。"
+  },
+  "summary": {
+    "zero_command_window": "before_first_forward",
+    "zero_command_window_duration_s": 9.478674737000002,
+    "hip_speed_rms_RL_rad_s": [
+      1.17276,
+      1.01058
+    ],
+    "hip_speed_peak_RL_Hz": [
+      5.0,
+      5.0
+    ],
+    "gait_min_roll_deg": -4.418406674923735
+  },
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "archived_at": "2026-12-02",
+  "original_message_count": 2873,
+  "bag_start_ns": 1796202825000908925,
+  "bag_end_ns": 1796202882432399405,
+  "bag_duration_ns": 57431490480,
+  "test_time_source_commit": null,
+  "hardware_firmware_version": null,
+  "files": [
+    {
+      "path": "raw/lw_real_20261202-171332/lw_real_20261202-171332_0.db3",
+      "bytes": 4009984,
+      "sha256": "f6edd106d32ede9d96112618517463ac62293dee067ca00168f6f161a6e1850b",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261202-171332/lw_real_20261202-171332_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261202-171332/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "c83b3deee8d44f5f174685328c21526b73db7f170c99e43d2c0505a270b38b38",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261202-171332/metadata.yaml"
+    },
+    {
+      "path": "context/assessment-original.txt",
+      "bytes": 2678,
+      "sha256": "e992b8095f1b089376399215ca0f0806fca1ee6d62bc2e98331fa0e0ad0581a5",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-171332-readonly/assessment.md"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 395452,
+      "sha256": "ef52a88e982693ffeca8c736d221a8f585012e3ce643d9ab1982c48aea40c8fc",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-171332-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 13937,
+      "sha256": "0027056753ff32e39e4f7082689251e86b4703bf9e3cc2d64ad8bdcd87ded679",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-171332-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 633616,
+      "sha256": "9933d32f5533bb2662ff238ac5d7159bd8ad55f9f76c1d2e89b0ae3049dc3101",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-171332-readonly/overview.png"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 898,
+      "sha256": "6ca0c3b0c44b8eea3296aa77ddf60a99a5651b9d6c262bc48f19a78c30c136ef",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-171332-readonly/source.json"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1721,
+      "sha256": "ce7a31a9a7e49ce464b1625253e547defbfb446f48a35ad45cee7859c36cf85d"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 3485191,
+      "sha256": "99e13dcba1902816ac2b8f26b1ec76a0217bdf92fc6c03cd31acded42d6fae92"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1158,
+      "sha256": "b153dc28f12bf9214fe02643a1bcd065bcf8b411051b48c08ef188def0e515e7"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 1050,
+      "sha256": "27c03b71082d5ad433dd3435be8555404e2001ccd71a04e8066dd405cf62dddd"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 2698,
+      "sha256": "e4249d2c3df8fee7285492838b1fb824b271223ed89bfef28946365f1b5ebe2c",
+      "based_on": "context/assessment-original.txt",
+      "archive_edits": [
+        "updated cross-trial link"
+      ]
+    }
+  ],
+  "assessment": "analysis/assessment.md",
+  "shared_report": "../../../docs/reports/20261202-biped-walking-hip-oscillation/assessment.md"
+}

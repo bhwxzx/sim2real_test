@@ -1,0 +1,47 @@
+{
+  "archive_date": "2026-12-02",
+  "reference_tag": "lw-release-20261202-01",
+  "reference_source_commit": "851c989ca0db091bc40b641de7814a28a5a3f254",
+  "test_process_model_hash_recorded": false,
+  "experiments": {
+    "20261202-170832-biped-walking-post-stop-hip-oscillation": "../../../experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/manifest.json",
+    "20261202-171332-biped-walking-zero-command-hip-oscillation": "../../../experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/manifest.json"
+  },
+  "copied_analysis_files": [
+    {
+      "path": "report-revisions/assessment-original.txt",
+      "bytes": 4535,
+      "sha256": "d5861ed4f66220680e93ce9508234a23f6a5049b7c95fc458dd2cf1e9b342e59",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261202-comparison-readonly/assessment.md"
+    }
+  ],
+  "copied_context_files": [
+    {
+      "path": "context-reference/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/851c989ca0db/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml",
+      "reference_git_path": "policy/LW/robot_lab/leg_loco/config.yaml",
+      "matches_tag_bytes": true
+    },
+    {
+      "path": "context-reference/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1505336,
+      "sha256": "e80f5ff94e9560288c1cf492bee028faa20d68869a24afb81aa1fed0ce654d13",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/851c989ca0db/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "reference_git_path": "policy/LW/robot_lab/leg_loco/policy.onnx",
+      "matches_tag_bytes": true
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "assessment.md",
+      "bytes": 4638,
+      "sha256": "17de83dbd22e530081ea62eaacd08db72d0f5759a0d773a316efa58509d7b813",
+      "based_on": "report-revisions/assessment-original.txt",
+      "archive_edits": [
+        "updated links to archived trial reports"
+      ]
+    }
+  ]
+}

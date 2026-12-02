@@ -131,3 +131,12 @@ sha256sum -c SHA256SUMS
 - 第二轮收步时机身已向左倾倒，操作者主动按下 GetDown，切换前记录到横滚 −20.12°。[16:55 场次与原始 bag](experiments/leg/20261201-165540-biped-walking-left-fall-getdown/README.md)
 
 [两轮位置 PD 对照](docs/reports/20261201-biped-walking-pd/assessment.md) · [疑似左支撑期的左髋内收与外展力矩](docs/reports/20261201-biped-walking-pd/left-hip-support.md)
+
+## 2026-12-02 无支撑双足行走实机测试
+
+两轮均使用 20261202-01 release，共 7,002 条消息。
+
+- 首次给速前双髋较安静。前进回零后，双髋目标、实测髋速度及机身横滚角速度出现约 7.5 Hz 的振荡，持续约 9.3 秒。[17:08 场次与数据](experiments/leg/20261202-170832-biped-walking-post-stop-hip-oscillation/README.md)
+- 首次给速前已有约 5 Hz 的双髋振荡。操作者确认，机器人即将倾倒时主动按下 GetDown，随后出现大幅翻转。[17:13 场次与数据](experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/README.md)
+
+[双髋振荡、位置 PD 与左倾对照报告](docs/reports/20261202-biped-walking-hip-oscillation/assessment.md)

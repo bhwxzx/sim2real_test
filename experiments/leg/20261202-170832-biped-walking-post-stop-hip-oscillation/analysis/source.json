@@ -1,0 +1,30 @@
+{
+  "bag": "/home/nvidia/debug_bags/lw_real_20261202-170832/lw_real_20261202-170832_0.db3",
+  "sha256": "ec50a45f421a23bc2621bc2b0fecb29fa2c217b46ba7d992787761ccf879ea88",
+  "metadata_sha256": "e67783841f12e0f6aac1ec139858195e2597a466b14caf46232a6d93a4df4c2c",
+  "topics": [
+    [
+      "/LW_joint_states",
+      "sensor_msgs/msg/JointState",
+      "cdr"
+    ]
+  ],
+  "count": 4129,
+  "start": "17:08:43.428",
+  "end": "17:10:06.009",
+  "start_ns": 1796202523428517847,
+  "end_ns": 1796202606009316421,
+  "duration_s": 82.580798574,
+  "median_gap_ms": 20.010142,
+  "max_gap_ms": 26.937375,
+  "median_header_gap_ms": 20.011565,
+  "max_header_gap_ms": 20.526039,
+  "header_monotone": true,
+  "frame_ids": [
+    ""
+  ],
+  "decoded_fields_finite": true,
+  "metadata_matches": true,
+  "sqlite_quick_check": "ok",
+  "decoded_sha256": "8db23f728d9899bb87ad8e4571920a3e3f16b31b1350c78dc11399a5907edace"
+}

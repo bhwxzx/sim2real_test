@@ -1,0 +1,508 @@
+{
+  "release": "lw-release-20261202-01",
+  "tag_commit": "851c989ca0db091bc40b641de7814a28a5a3f254",
+  "no_rope": true,
+  "no_human_support": true,
+  "operator_observations": "双髋抖动、零指令难以静止、左倾",
+  "operator_getdown_because_about_to_fall": null,
+  "intervals": {
+    "fixed_baseline": {
+      "first": 2000,
+      "last": 2149,
+      "frames": 150,
+      "start": "17:09:23.454",
+      "end": "17:09:26.436",
+      "duration_first_to_last_s": 2.9817308109999985,
+      "peak_forward_input": 0.0,
+      "roll_min_mean_max_deg": [
+        0.23266,
+        0.31597,
+        0.3944
+      ],
+      "hip_speed_rms_RL_rad_s": [
+        0.01194,
+        0.01004
+      ],
+      "gyro_x_rms_rad_s": 0.008828164288748818,
+      "hip_target_p95_minus_p05_RL_deg": [
+        0.0,
+        0.0
+      ],
+      "hip_actual_p95_minus_p05_RL_deg": [
+        0.0,
+        0.02186
+      ],
+      "feedback_p05_p95_RL_Nm": [
+        [
+          5.32356,
+          -5.51892
+        ],
+        [
+          5.42125,
+          -5.42125
+        ]
+      ],
+      "nominal_p05_p95_RL_Nm": [
+        [
+          3.08884,
+          -3.02248
+        ],
+        [
+          3.1621,
+          -2.91488
+        ]
+      ],
+      "hip_target_peak_RL_Hz": [
+        null,
+        null
+      ],
+      "hip_speed_peak_RL_Hz": [
+        5.0,
+        14.0
+      ],
+      "gyro_x_peak_Hz": 9.5,
+      "pd_vs_feedback_rmse_RL_Nm_for_lag_0_1_2": [
+        [
+          2.20288,
+          2.53644
+        ],
+        [
+          2.20357,
+          2.53642
+        ],
+        [
+          2.20288,
+          2.53639
+        ]
+      ]
+    },
+    "initial_zero": {
+      "first": 2150,
+      "last": 2329,
+      "frames": 180,
+      "start": "17:09:26.456",
+      "end": "17:09:30.038",
+      "duration_first_to_last_s": 3.5819598870000036,
+      "peak_forward_input": 0.0,
+      "roll_min_mean_max_deg": [
+        0.26615,
+        0.61267,
+        0.87708
+      ],
+      "hip_speed_rms_RL_rad_s": [
+        0.0386,
+        0.03639
+      ],
+      "gyro_x_rms_rad_s": 0.017357991476502466,
+      "hip_target_p95_minus_p05_RL_deg": [
+        2.03543,
+        1.41447
+      ],
+      "hip_actual_p95_minus_p05_RL_deg": [
+        0.52674,
+        0.35298
+      ],
+      "feedback_p05_p95_RL_Nm": [
+        [
+          13.76312,
+          -16.65445
+        ],
+        [
+          16.84982,
+          -14.15872
+        ]
+      ],
+      "nominal_p05_p95_RL_Nm": [
+        [
+          14.3464,
+          -16.45945
+        ],
+        [
+          17.00978,
+          -14.38428
+        ]
+      ],
+      "hip_target_peak_RL_Hz": [
+        1.0,
+        1.0
+      ],
+      "hip_speed_peak_RL_Hz": [
+        9.5,
+        22.0
+      ],
+      "gyro_x_peak_Hz": 12.0,
+      "pd_vs_feedback_rmse_RL_Nm_for_lag_0_1_2": [
+        [
+          0.49299,
+          0.42713
+        ],
+        [
+          0.22842,
+          0.20398
+        ],
+        [
+          0.27791,
+          0.32905
+        ]
+      ]
+    },
+    "forward_1": {
+      "first": 2330,
+      "last": 2720,
+      "frames": 391,
+      "start": "17:09:30.058",
+      "end": "17:09:37.862",
+      "duration_first_to_last_s": 7.804351774000004,
+      "peak_forward_input": 0.3499893248081207,
+      "roll_min_mean_max_deg": [
+        -6.08242,
+        0.21718,
+        11.61166
+      ],
+      "hip_speed_rms_RL_rad_s": [
+        1.17506,
+        1.10784
+      ],
+      "gyro_x_rms_rad_s": 0.6689930282381634,
+      "hip_target_p95_minus_p05_RL_deg": [
+        23.20034,
+        23.24546
+      ],
+      "hip_actual_p95_minus_p05_RL_deg": [
+        10.11977,
+        10.8629
+      ],
+      "feedback_p05_p95_RL_Nm": [
+        [
+          -2.49084,
+          -30.37851
+        ],
+        [
+          30.03664,
+          4.93284
+        ]
+      ],
+      "nominal_p05_p95_RL_Nm": [
+        [
+          -6.36695,
+          -31.05562
+        ],
+        [
+          30.67958,
+          7.94902
+        ]
+      ],
+      "hip_target_peak_RL_Hz": [
+        1.5,
+        1.0
+      ],
+      "hip_speed_peak_RL_Hz": [
+        8.0,
+        10.0
+      ],
+      "gyro_x_peak_Hz": 6.0,
+      "pd_vs_feedback_rmse_RL_Nm_for_lag_0_1_2": [
+        [
+          9.5923,
+          9.55346
+        ],
+        [
+          4.6993,
+          4.40043
+        ],
+        [
+          5.8994,
+          6.33017
+        ]
+      ]
+    },
+    "stop_zero": {
+      "first": 2721,
+      "last": 3186,
+      "frames": 466,
+      "start": "17:09:37.882",
+      "end": "17:09:47.187",
+      "duration_first_to_last_s": 9.305012947000002,
+      "peak_forward_input": 0.0,
+      "roll_min_mean_max_deg": [
+        -3.84205,
+        2.39368,
+        4.91571
+      ],
+      "hip_speed_rms_RL_rad_s": [
+        0.98871,
+        0.94142
+      ],
+      "gyro_x_rms_rad_s": 0.28541526046525634,
+      "hip_target_p95_minus_p05_RL_deg": [
+        12.53073,
+        11.98812
+      ],
+      "hip_actual_p95_minus_p05_RL_deg": [
+        5.32219,
+        5.36039
+      ],
+      "feedback_p05_p95_RL_Nm": [
+        [
+          -2.88156,
+          -10.79366
+        ],
+        [
+          9.18193,
+          2.1978
+        ]
+      ],
+      "nominal_p05_p95_RL_Nm": [
+        [
+          -5.52677,
+          -10.98925
+        ],
+        [
+          10.98262,
+          4.3133
+        ]
+      ],
+      "hip_target_peak_RL_Hz": [
+        7.5,
+        7.5
+      ],
+      "hip_speed_peak_RL_Hz": [
+        7.5,
+        7.5
+      ],
+      "gyro_x_peak_Hz": 7.5,
+      "pd_vs_feedback_rmse_RL_Nm_for_lag_0_1_2": [
+        [
+          6.48077,
+          6.06278
+        ],
+        [
+          3.12401,
+          3.16428
+        ],
+        [
+          3.45994,
+          2.73325
+        ]
+      ]
+    }
+  },
+  "entry": {
+    "index": 2150,
+    "time": "17:09:26.456",
+    "t_s": 43.027710166,
+    "roll_deg": 0.40012571989841345,
+    "pitch_deg": 3.585788990429613,
+    "cmd": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -1.97808,
+      1.89065
+    ],
+    "hip_target_RL_deg": [
+      2.2574,
+      -2.12851
+    ],
+    "hip_P_RL_Nm": [
+      6.65307,
+      -6.31329
+    ],
+    "hip_D_RL_Nm": [
+      -0.01832,
+      0.05494
+    ],
+    "hip_nominal_RL_Nm": [
+      6.63475,
+      -6.25835
+    ],
+    "hip_feedback_RL_Nm": [
+      5.32356,
+      -5.51892
+    ]
+  },
+  "first_getdown_target": {
+    "index": 3187,
+    "time": "17:09:47.207",
+    "t_s": 63.779096151,
+    "roll_deg": 1.7974148078769714,
+    "pitch_deg": -4.445122052939412,
+    "cmd": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -4.79758,
+      0.33878
+    ],
+    "hip_target_RL_deg": [
+      -4.78958,
+      0.33821
+    ],
+    "hip_P_RL_Nm": [
+      0.01256,
+      -0.00089
+    ],
+    "hip_D_RL_Nm": [
+      4.56044,
+      -2.94872
+    ],
+    "hip_nominal_RL_Nm": [
+      4.573,
+      -2.94961
+    ],
+    "hip_feedback_RL_Nm": [
+      -2.39316,
+      4.6398
+    ]
+  },
+  "getdown_target_reached": {
+    "index": 3337,
+    "time": "17:09:50.209",
+    "t_s": 66.780689738,
+    "roll_deg": -1.1801736583920341,
+    "pitch_deg": -17.817642440215874,
+    "cmd": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -3.28947,
+      2.48078
+    ],
+    "hip_target_RL_deg": [
+      0.0,
+      0.0
+    ],
+    "hip_P_RL_Nm": [
+      5.16709,
+      -3.8968
+    ],
+    "hip_D_RL_Nm": [
+      0.05494,
+      0.05494
+    ],
+    "hip_nominal_RL_Nm": [
+      5.22204,
+      -3.84186
+    ],
+    "hip_feedback_RL_Nm": [
+      8.93773,
+      -7.0818
+    ]
+  },
+  "gait_min_roll": {
+    "index": 2509,
+    "time": "17:09:33.640",
+    "t_s": 50.21168127,
+    "roll_deg": -6.082424936491184,
+    "pitch_deg": 6.668879319214292,
+    "cmd": [
+      0.22011,
+      -0.0,
+      -0.0
+    ],
+    "hip_actual_RL_deg": [
+      -5.10357,
+      -0.71034
+    ],
+    "hip_target_RL_deg": [
+      3.73193,
+      -1.71658
+    ],
+    "hip_P_RL_Nm": [
+      13.87878,
+      -1.5806
+    ],
+    "hip_D_RL_Nm": [
+      -1.44689,
+      0.34799
+    ],
+    "hip_nominal_RL_Nm": [
+      12.43189,
+      -1.23262
+    ],
+    "hip_feedback_RL_Nm": [
+      15.77533,
+      2.97925
+    ]
+  },
+  "gait_max_roll": {
+    "index": 2408,
+    "time": "17:09:31.619",
+    "t_s": 48.190567875,
+    "roll_deg": 11.611658197302928,
+    "pitch_deg": 7.539529654213532,
+    "cmd": [
+      0.23815,
+      -0.0,
+      -0.0
+    ],
+    "hip_actual_RL_deg": [
+      1.43161,
+      7.28929
+    ],
+    "hip_target_RL_deg": [
+      12.35855,
+      -6.29676
+    ],
+    "hip_P_RL_Nm": [
+      17.16399,
+      -21.34092
+    ],
+    "hip_D_RL_Nm": [
+      -2.61905,
+      1.26374
+    ],
+    "hip_nominal_RL_Nm": [
+      14.54494,
+      -20.07718
+    ],
+    "hip_feedback_RL_Nm": [
+      -0.14651,
+      -15.87302
+    ]
+  },
+  "post_exit_max_roll": {
+    "index": 3259,
+    "time": "17:09:48.648",
+    "t_s": 65.219830971,
+    "roll_deg": 3.9286105044720547,
+    "pitch_deg": -13.855694280670312,
+    "cmd": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hip_actual_RL_deg": [
+      -5.69375,
+      2.59006
+    ],
+    "hip_target_RL_deg": [
+      -2.48675,
+      0.1756
+    ],
+    "hip_P_RL_Nm": [
+      5.03756,
+      -3.79263
+    ],
+    "hip_D_RL_Nm": [
+      0.01832,
+      -0.01832
+    ],
+    "hip_nominal_RL_Nm": [
+      5.05587,
+      -3.81095
+    ],
+    "hip_feedback_RL_Nm": [
+      8.64468,
+      -6.98413
+    ]
+  },
+  "gait_mean_roll_deg": 1.2638863874205104,
+  "max_pd_vs_debug_Nm": 2.9206275939941406e-06
+}
