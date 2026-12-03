@@ -1320,8 +1320,56 @@
         "validation": "experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/exports/validation.json"
       },
       "shared_report": "docs/reports/20261202-biped-walking-hip-oscillation/assessment.md"
+    },
+    {
+      "id": "20261203-154017-biped-walking-hip-oscillation-foot-adduction",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "walking_with_body_oscillation_and_intermittent_foot_adduction",
+      "reference_tag": "lw-release-20261203-01",
+      "reference_tag_commit": "6bc7033d2b29288b3bb0e10adc2be10bd62d7b55",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "偶尔脚内收，无明显倾倒，机身比较抖动。",
+        "getdown_trigger_confirmed": false,
+        "operator_reported_release": "20261203-01",
+        "confirmed_date": "2026-12-03"
+      },
+      "summary": {
+        "walking_frames": 1912,
+        "walking_roll_min_mean_max_deg": [
+          -9.688074,
+          -0.11958,
+          7.47926
+        ],
+        "first_stop_quiet_s": 6.238854728,
+        "max_left_hip_adduction_deg": 13.19068,
+        "second_forward_heading_change_deg": 31.46833936353624
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction",
+      "readme": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/README.md",
+      "assessment": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/analysis/assessment.md",
+      "manifest": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/manifest.json",
+      "message_count": 4419,
+      "archived_file_count": 10,
+      "archived_bytes": 9704593,
+      "archive_date": "2026-12-03",
+      "full_csv": {
+        "path": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/exports/joint_states.csv",
+        "bytes": 5366479,
+        "sha256": "6303ff20074de1359d9242d22f458f7c6fd471de950bce8da8f0236256b70a97",
+        "rows": 4419,
+        "columns": 85,
+        "documentation": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/exports/README.md",
+        "validation": "experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }

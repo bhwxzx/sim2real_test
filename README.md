@@ -140,3 +140,7 @@ sha256sum -c SHA256SUMS
 - 首次给速前已有约 5 Hz 的双髋振荡。操作者确认，机器人即将倾倒时主动按下 GetDown，随后出现大幅翻转。[17:13 场次与数据](experiments/leg/20261202-171332-biped-walking-zero-command-hip-oscillation/README.md)
 
 [双髋振荡、位置 PD 与左倾对照报告](docs/reports/20261202-biped-walking-hip-oscillation/assessment.md)
+
+## 2026-12-03 无支撑双足行走实机测试
+
+20261203-01 完成两段前进。现场无明显倾倒，机身抖动并偶有脚内收。首次松杆短时安静后再次起振。[15:40 原始数据、报告与波形](experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/README.md)
