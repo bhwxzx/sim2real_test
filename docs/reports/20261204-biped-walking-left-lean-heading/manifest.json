@@ -1,0 +1,68 @@
+{
+  "archive_date": "2026-12-04",
+  "experiments": {
+    "20261204-163043-biped-walking-left-lean-heading": "../../../experiments/leg/20261204-163043-biped-walking-left-lean-heading/manifest.json",
+    "20261204-164111-biped-walking-left-lean-heading": "../../../experiments/leg/20261204-164111-biped-walking-left-lean-heading/manifest.json",
+    "20261204-164414-biped-walking-left-lean-heading": "../../../experiments/leg/20261204-164414-biped-walking-left-lean-heading/manifest.json"
+  },
+  "test_process_model_hash_recorded": false,
+  "copied_analysis_files": [
+    {
+      "path": "report-revisions/assessment-original.txt",
+      "bytes": 6053,
+      "sha256": "9001665065513e83b1aad866f3b32b7311527f3eee9503a3849d36798029fa6c",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-comparison-readonly/assessment.md"
+    },
+    {
+      "path": "comparison.png",
+      "bytes": 425241,
+      "sha256": "51fd704acace2712d417f01ceef4114b0e7c90764a76618c13c10629a0b062ab",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-comparison-readonly/comparison.png"
+    }
+  ],
+  "copied_context_files": [
+    {
+      "path": "context-reference/lw-release-20261204-02/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/4c4852f8d9ea/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml",
+      "reference_tag": "lw-release-20261204-02",
+      "tag_commit": "4c4852f8d9ea9c66b56ac8b37fd8e2f897364bad"
+    },
+    {
+      "path": "context-reference/lw-release-20261204-02/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1757881,
+      "sha256": "577955f4247c0bf813e64a3f9e072d8bedffe693c4352ae04bf0c2184ae82ad7",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/4c4852f8d9ea/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "reference_tag": "lw-release-20261204-02",
+      "tag_commit": "4c4852f8d9ea9c66b56ac8b37fd8e2f897364bad"
+    },
+    {
+      "path": "context-reference/lw-release-20261204-01/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/2f73273ca383/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml",
+      "reference_tag": "lw-release-20261204-01",
+      "tag_commit": "2f73273ca383a8bad4ee593137329ec86e78a01f"
+    },
+    {
+      "path": "context-reference/lw-release-20261204-01/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1757881,
+      "sha256": "83a8dec7dcc0ef9eab5f9db698fe36d70622da46bad0b4bff3403d257179b724",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/2f73273ca383/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "reference_tag": "lw-release-20261204-01",
+      "tag_commit": "2f73273ca383a8bad4ee593137329ec86e78a01f"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "assessment.md",
+      "bytes": 6179,
+      "sha256": "cc0d8403eb05df7ff16b286f9358b7022f0e5e73736299327066646c8a131e56",
+      "based_on": "report-revisions/assessment-original.txt",
+      "archive_edits": [
+        "updated links to three archived trial reports"
+      ]
+    }
+  ]
+}

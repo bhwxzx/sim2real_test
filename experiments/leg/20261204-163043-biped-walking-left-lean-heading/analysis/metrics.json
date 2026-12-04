@@ -1,0 +1,674 @@
+{
+  "release": "lw-release-20261204-02",
+  "tag_commit": "4c4852f8d9ea9c66b56ac8b37fd8e2f897364bad",
+  "tag_reference_sha256": {
+    "policy/LW/robot_lab/leg_loco/config.yaml": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+    "policy/LW/robot_lab/leg_loco/policy.onnx": "577955f4247c0bf813e64a3f9e072d8bedffe693c4352ae04bf0c2184ae82ad7"
+  },
+  "disk_reference_available": true,
+  "operator_conditions": {
+    "rope_provided_support": false,
+    "human_support": false,
+    "observed_heading": "朝机器人自身左侧转"
+  },
+  "fixed_last_3s": {
+    "kind": "fixed",
+    "first": 1475,
+    "last": 1624,
+    "first_beijing": "16:31:29.592",
+    "last_beijing": "16:31:32.575",
+    "seconds": 2.9830399960000022,
+    "frames": 150,
+    "cmd_minmax": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "roll_min_mean_max_deg": [
+      0.16885,
+      0.23628,
+      0.28916
+    ],
+    "yaw_end_minus_start_deg": 0.390068704108387,
+    "heading_excursion_min_max": [
+      -0.01395,
+      0.39007
+    ],
+    "heading_last_minus_first_halfsecond_medians_deg": 0.3100326647765783,
+    "gyro_projected_yaw_change_deg": 1.0329979590974105,
+    "hip_speed_rms_RL_rad_s": [
+      0.01099,
+      0.009
+    ],
+    "gyro_rms_xyz_rad_s": [
+      0.00875,
+      0.0045,
+      0.00611
+    ],
+    "shank_mean_abs_torque_RL_Nm": [
+      17.23924,
+      19.54904
+    ],
+    "shank_mean_abs_angle_gap_RL_deg": [
+      6.11355,
+      7.07495
+    ],
+    "worst_left_roll": {
+      "index": 1476,
+      "beijing": "16:31:29.612",
+      "roll_deg": 0.1688451746379093,
+      "pitch_deg": 3.2500776125443176,
+      "yaw_since_entry_deg": -0.4114965643725128,
+      "heading_rate_deg_s": 0.41633206426581276,
+      "hip_actual_RL_deg": [
+        -1.03819,
+        1.36604
+      ],
+      "hip_target_RL_deg": [
+        0.0,
+        0.0
+      ],
+      "hip_P_RL_Nm": [
+        1.63078,
+        -2.14577
+      ],
+      "hip_D_RL_Nm": [
+        0.01832,
+        0.01832
+      ],
+      "hip_PD_RL_Nm": [
+        1.6491,
+        -2.12745
+      ],
+      "hip_feedback_RL_Nm": [
+        2.6862,
+        -3.95604
+      ],
+      "shank_PD_RL_Nm": [
+        -9.58483,
+        11.13208
+      ],
+      "shank_feedback_RL_Nm": [
+        -17.24054,
+        19.48718
+      ]
+    },
+    "yaw_at_worst_left_roll_deg": -0.013953663598591959,
+    "roll_vs_heading_rate_r": 0.08435272213918407,
+    "left_roll_time_below_minus3_s": 0.0,
+    "net_yaw_during_left_roll_below_minus3_deg": 0.0,
+    "net_yaw_at_other_rolls_deg": 0.390068704108387,
+    "first_three_frame_threshold_crossing_s": {
+      "2": {
+        "roll_below_negative": null,
+        "yaw_above_positive": null,
+        "yaw_below_negative": null
+      },
+      "3": {
+        "roll_below_negative": null,
+        "yaw_above_positive": null,
+        "yaw_below_negative": null
+      },
+      "4": {
+        "roll_below_negative": null,
+        "yaw_above_positive": null,
+        "yaw_below_negative": null
+      }
+    }
+  },
+  "walking_first": {
+    "index": 1625,
+    "beijing": "16:31:32.595",
+    "roll_deg": 0.28629512514326705,
+    "pitch_deg": 3.261035323925982,
+    "yaw_since_entry_deg": 0.0,
+    "heading_rate_deg_s": -0.012508289571849384,
+    "hip_actual_RL_deg": [
+      -1.01633,
+      1.34418
+    ],
+    "hip_target_RL_deg": [
+      2.91653,
+      -2.99445
+    ],
+    "hip_P_RL_Nm": [
+      6.17773,
+      -6.8151
+    ],
+    "hip_D_RL_Nm": [
+      -0.05494,
+      0.09158
+    ],
+    "hip_PD_RL_Nm": [
+      6.12279,
+      -6.72352
+    ],
+    "hip_feedback_RL_Nm": [
+      4.05373,
+      -5.22589
+    ],
+    "shank_PD_RL_Nm": [
+      -15.98025,
+      17.28155
+    ],
+    "shank_feedback_RL_Nm": [
+      -16.36142,
+      17.53358
+    ]
+  },
+  "walking_last": {
+    "index": 2267,
+    "beijing": "16:31:45.446",
+    "roll_deg": 2.1894696147668693,
+    "pitch_deg": -1.0348529700681313,
+    "yaw_since_entry_deg": 6.745785554125554,
+    "heading_rate_deg_s": -7.3643680905684965,
+    "hip_actual_RL_deg": [
+      -0.25135,
+      -1.36604
+    ],
+    "hip_target_RL_deg": [
+      7.66706,
+      -8.38304
+    ],
+    "hip_P_RL_Nm": [
+      12.43821,
+      -11.02228
+    ],
+    "hip_D_RL_Nm": [
+      -5.95238,
+      3.31502
+    ],
+    "hip_PD_RL_Nm": [
+      6.48583,
+      -7.70727
+    ],
+    "hip_feedback_RL_Nm": [
+      11.18437,
+      -10.5983
+    ],
+    "shank_PD_RL_Nm": [
+      -9.18748,
+      7.51946
+    ],
+    "shank_feedback_RL_Nm": [
+      -12.84494,
+      9.81685
+    ]
+  },
+  "first_getdown": {
+    "index": 2268,
+    "beijing": "16:31:45.466",
+    "roll_deg": 2.3068852840044864,
+    "pitch_deg": -1.2144879117760456,
+    "yaw_since_entry_deg": 6.534894394559807,
+    "heading_rate_deg_s": -6.203522004629598,
+    "hip_actual_RL_deg": [
+      1.06005,
+      -1.93436
+    ],
+    "hip_target_RL_deg": [
+      1.05828,
+      -1.93114
+    ],
+    "hip_P_RL_Nm": [
+      -0.00278,
+      0.00506
+    ],
+    "hip_D_RL_Nm": [
+      -2.47252,
+      0.93407
+    ],
+    "hip_PD_RL_Nm": [
+      -2.4753,
+      0.93913
+    ],
+    "hip_feedback_RL_Nm": [
+      9.23077,
+      -8.35165
+    ],
+    "shank_PD_RL_Nm": [
+      0.21811,
+      0.6376
+    ],
+    "shank_feedback_RL_Nm": [
+      -10.50061,
+      6.5934
+    ]
+  },
+  "end_getdown_interp": {
+    "index": 2418,
+    "beijing": "16:31:48.468",
+    "roll_deg": 0.9332404586784929,
+    "pitch_deg": -24.20749106088325,
+    "yaw_since_entry_deg": -13.650306950120001,
+    "heading_rate_deg_s": 1.9702617958179491,
+    "hip_actual_RL_deg": [
+      -2.74306,
+      2.39335
+    ],
+    "hip_target_RL_deg": [
+      0.0,
+      0.0
+    ],
+    "hip_P_RL_Nm": [
+      4.30879,
+      -3.75947
+    ],
+    "hip_D_RL_Nm": [
+      0.05494,
+      0.05494
+    ],
+    "hip_PD_RL_Nm": [
+      4.36373,
+      -3.70453
+    ],
+    "hip_feedback_RL_Nm": [
+      7.47253,
+      -6.88644
+    ],
+    "shank_PD_RL_Nm": [
+      -2.33401,
+      2.63611
+    ],
+    "shank_feedback_RL_Nm": [
+      -3.36996,
+      3.46764
+    ]
+  },
+  "walking_min_roll": {
+    "index": 1964,
+    "beijing": "16:31:39.381",
+    "roll_deg": -8.084447082825266,
+    "pitch_deg": 2.5759763495074726,
+    "yaw_since_entry_deg": 6.3324271685211215,
+    "heading_rate_deg_s": 14.797921235111714,
+    "hip_actual_RL_deg": [
+      3.31133,
+      8.44769
+    ],
+    "hip_target_RL_deg": [
+      0.80949,
+      -4.56451
+    ],
+    "hip_P_RL_Nm": [
+      -3.92988,
+      -20.43952
+    ],
+    "hip_D_RL_Nm": [
+      2.10623,
+      -1.19048
+    ],
+    "hip_PD_RL_Nm": [
+      -1.82365,
+      -21.62999
+    ],
+    "hip_feedback_RL_Nm": [
+      4.54213,
+      -25.34799
+    ],
+    "shank_PD_RL_Nm": [
+      -1.90696,
+      79.2572
+    ],
+    "shank_feedback_RL_Nm": [
+      0.34187,
+      66.95972
+    ]
+  },
+  "walking_mean_roll": -0.5521180108816824,
+  "segments": [
+    {
+      "kind": "zero",
+      "first": 1625,
+      "last": 1685,
+      "first_beijing": "16:31:32.595",
+      "last_beijing": "16:31:33.797",
+      "seconds": 1.201134519,
+      "frames": 61,
+      "cmd_minmax": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "roll_min_mean_max_deg": [
+        -0.09781,
+        0.2819,
+        2.34305
+      ],
+      "yaw_end_minus_start_deg": 0.16488442596365616,
+      "heading_excursion_min_max": [
+        -0.9856,
+        1.0765
+      ],
+      "heading_last_minus_first_halfsecond_medians_deg": -0.020010206221797944,
+      "gyro_projected_yaw_change_deg": 0.3511763771303269,
+      "hip_speed_rms_RL_rad_s": [
+        0.69753,
+        0.54201
+      ],
+      "gyro_rms_xyz_rad_s": [
+        0.24453,
+        0.22922,
+        0.19539
+      ],
+      "shank_mean_abs_torque_RL_Nm": [
+        16.52155,
+        18.50718
+      ],
+      "shank_mean_abs_angle_gap_RL_deg": [
+        10.4332,
+        12.11289
+      ],
+      "worst_left_roll": {
+        "index": 1642,
+        "beijing": "16:31:32.936",
+        "roll_deg": -0.0978062772723385,
+        "pitch_deg": 0.2676748876026652,
+        "yaw_since_entry_deg": 0.30125194781983566,
+        "heading_rate_deg_s": 2.640824897481418,
+        "hip_actual_RL_deg": [
+          -0.5792,
+          0.0765
+        ],
+        "hip_target_RL_deg": [
+          6.69559,
+          -7.3559
+        ],
+        "hip_P_RL_Nm": [
+          11.42721,
+          -11.67479
+        ],
+        "hip_D_RL_Nm": [
+          0.01832,
+          -0.01832
+        ],
+        "hip_PD_RL_Nm": [
+          11.44552,
+          -11.6931
+        ],
+        "hip_feedback_RL_Nm": [
+          11.47742,
+          -11.96581
+        ],
+        "shank_PD_RL_Nm": [
+          -15.64599,
+          20.41519
+        ],
+        "shank_feedback_RL_Nm": [
+          -16.55678,
+          20.56166
+        ]
+      },
+      "yaw_at_worst_left_roll_deg": 0.30125194781983566,
+      "roll_vs_heading_rate_r": 0.44413237701648606,
+      "left_roll_time_below_minus3_s": 0.0,
+      "net_yaw_during_left_roll_below_minus3_deg": 0.0,
+      "net_yaw_at_other_rolls_deg": 0.16488442596365616,
+      "first_three_frame_threshold_crossing_s": {
+        "2": {
+          "roll_below_negative": null,
+          "yaw_above_positive": null,
+          "yaw_below_negative": null
+        },
+        "3": {
+          "roll_below_negative": null,
+          "yaw_above_positive": null,
+          "yaw_below_negative": null
+        },
+        "4": {
+          "roll_below_negative": null,
+          "yaw_above_positive": null,
+          "yaw_below_negative": null
+        }
+      }
+    },
+    {
+      "kind": "forward",
+      "first": 1686,
+      "last": 1969,
+      "first_beijing": "16:31:33.817",
+      "last_beijing": "16:31:39.481",
+      "seconds": 5.664842649000001,
+      "frames": 284,
+      "cmd_minmax": [
+        [
+          0.01805,
+          0.0,
+          0.0
+        ],
+        [
+          0.34999,
+          0.0,
+          0.0
+        ]
+      ],
+      "roll_min_mean_max_deg": [
+        -8.08445,
+        -1.41816,
+        3.89486
+      ],
+      "yaw_end_minus_start_deg": 8.354951770714521,
+      "heading_excursion_min_max": [
+        -1.99324,
+        10.61489
+      ],
+      "heading_last_minus_first_halfsecond_medians_deg": 6.388935045519098,
+      "gyro_projected_yaw_change_deg": 7.798314283288074,
+      "hip_speed_rms_RL_rad_s": [
+        0.99013,
+        0.91648
+      ],
+      "gyro_rms_xyz_rad_s": [
+        0.55795,
+        0.51984,
+        0.49263
+      ],
+      "shank_mean_abs_torque_RL_Nm": [
+        19.30214,
+        29.38967
+      ],
+      "shank_mean_abs_angle_gap_RL_deg": [
+        13.84969,
+        19.79319
+      ],
+      "worst_left_roll": {
+        "index": 1964,
+        "beijing": "16:31:39.381",
+        "roll_deg": -8.084447082825266,
+        "pitch_deg": 2.5759763495074726,
+        "yaw_since_entry_deg": 6.3324271685211215,
+        "heading_rate_deg_s": 14.797921235111714,
+        "hip_actual_RL_deg": [
+          3.31133,
+          8.44769
+        ],
+        "hip_target_RL_deg": [
+          0.80949,
+          -4.56451
+        ],
+        "hip_P_RL_Nm": [
+          -3.92988,
+          -20.43952
+        ],
+        "hip_D_RL_Nm": [
+          2.10623,
+          -1.19048
+        ],
+        "hip_PD_RL_Nm": [
+          -1.82365,
+          -21.62999
+        ],
+        "hip_feedback_RL_Nm": [
+          4.54213,
+          -25.34799
+        ],
+        "shank_PD_RL_Nm": [
+          -1.90696,
+          79.2572
+        ],
+        "shank_feedback_RL_Nm": [
+          0.34187,
+          66.95972
+        ]
+      },
+      "yaw_at_worst_left_roll_deg": 5.8737994203104975,
+      "roll_vs_heading_rate_r": -0.08392774399323837,
+      "left_roll_time_below_minus3_s": 1.0406942970000017,
+      "net_yaw_during_left_roll_below_minus3_deg": 3.0724226260290592,
+      "net_yaw_at_other_rolls_deg": 5.282529144685462,
+      "first_three_frame_threshold_crossing_s": {
+        "2": {
+          "roll_below_negative": 0.24023350099999874,
+          "yaw_above_positive": 0.9008802219999978,
+          "yaw_below_negative": null
+        },
+        "3": {
+          "roll_below_negative": 1.8016096320000017,
+          "yaw_above_positive": 2.7824666209999975,
+          "yaw_below_negative": null
+        },
+        "4": {
+          "roll_below_negative": 1.821639734999998,
+          "yaw_above_positive": 2.8024794009999994,
+          "yaw_below_negative": null
+        }
+      }
+    },
+    {
+      "kind": "zero",
+      "first": 1970,
+      "last": 2267,
+      "first_beijing": "16:31:39.501",
+      "last_beijing": "16:31:45.446",
+      "seconds": 5.944431952999999,
+      "frames": 298,
+      "cmd_minmax": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "roll_min_mean_max_deg": [
+        -7.06619,
+        0.10252,
+        2.56028
+      ],
+      "yaw_end_minus_start_deg": -1.631601056956967,
+      "heading_excursion_min_max": [
+        -4.88582,
+        4.69133
+      ],
+      "heading_last_minus_first_halfsecond_medians_deg": -0.8657930553166437,
+      "gyro_projected_yaw_change_deg": 0.7109749328588206,
+      "hip_speed_rms_RL_rad_s": [
+        1.29596,
+        1.12545
+      ],
+      "gyro_rms_xyz_rad_s": [
+        0.31975,
+        0.43633,
+        0.49499
+      ],
+      "shank_mean_abs_torque_RL_Nm": [
+        11.54494,
+        20.44956
+      ],
+      "shank_mean_abs_angle_gap_RL_deg": [
+        8.12698,
+        13.44526
+      ],
+      "worst_left_roll": {
+        "index": 1972,
+        "beijing": "16:31:39.541",
+        "roll_deg": -7.066192610318537,
+        "pitch_deg": 1.5395612189050842,
+        "yaw_since_entry_deg": 4.354391405973999,
+        "heading_rate_deg_s": -103.91856769588216,
+        "hip_actual_RL_deg": [
+          -2.52449,
+          16.46923
+        ],
+        "hip_target_RL_deg": [
+          15.81963,
+          4.13912
+        ],
+        "hip_P_RL_Nm": [
+          28.81487,
+          -19.36808
+        ],
+        "hip_D_RL_Nm": [
+          -8.36996,
+          -3.24176
+        ],
+        "hip_PD_RL_Nm": [
+          20.44491,
+          -22.60984
+        ],
+        "hip_feedback_RL_Nm": [
+          31.30647,
+          -23.39438
+        ],
+        "shank_PD_RL_Nm": [
+          4.27204,
+          -35.18995
+        ],
+        "shank_feedback_RL_Nm": [
+          -0.2442,
+          -48.20512
+        ]
+      },
+      "yaw_at_worst_left_roll_deg": -4.022995205108522,
+      "roll_vs_heading_rate_r": 0.03396858643860156,
+      "left_roll_time_below_minus3_s": 0.6005381860000014,
+      "net_yaw_during_left_roll_below_minus3_deg": 0.5806985703001999,
+      "net_yaw_at_other_rolls_deg": -2.212299627257167,
+      "first_three_frame_threshold_crossing_s": {
+        "2": {
+          "roll_below_negative": 0.0,
+          "yaw_above_positive": 0.6005716929999991,
+          "yaw_below_negative": 0.04003086299999836
+        },
+        "3": {
+          "roll_below_negative": 0.0,
+          "yaw_above_positive": 0.6805369320000025,
+          "yaw_below_negative": 0.04003086299999836
+        },
+        "4": {
+          "roll_below_negative": 0.0,
+          "yaw_above_positive": 2.622075649000003,
+          "yaw_below_negative": null
+        }
+      }
+    }
+  ],
+  "pd_vs_debug_max_abs_error_Nm": 3.814697265625e-06,
+  "methods": {
+    "yaw": "unwrapped IMU yaw, positive left. Changes relative to first message of each segment; gyro check Euler yaw rate=(wy sin(roll)+wz cos(roll))/cos(pitch)",
+    "roll": "negative means left lean",
+    "timing": "three consecutive samples beyond threshold; first sample time relative to segment onset. Roll absolute; yaw relative to forward onset. Sample interval about 20 ms.",
+    "segment_bounds": "non-wheel targets leave fixed default posture to first frame on 3 s linear GetDown trajectory. Cmd segmented by exact recorded nonzero components.",
+    "net_yaw_in_roll_bin": "sum adjacent unwrapped yaw differences by midpoint roll; signed net changes",
+    "pd": "nominal walking hip and shank torque = 90*(qgoal-q)-3*dq, radians; current estimated joint torque from drive; fixed or GetDown excluded from walking comparisons"
+  }
+}

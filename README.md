@@ -144,3 +144,11 @@ sha256sum -c SHA256SUMS
 ## 2026-12-03 无支撑双足行走实机测试
 
 20261203-01 完成两段前进。现场无明显倾倒，机身抖动并偶有脚内收。首次松杆短时安静后再次起振。[15:40 原始数据、报告与波形](experiments/leg/20261203-154017-biped-walking-hip-oscillation-foot-adduction/README.md)
+
+## 2026-12-04 无支撑双足行走与航向偏差
+
+- 首次前进时转向指令为零，最大左倾 8.08°，机头净左转 8.35°。[16:30，02 版](experiments/leg/20261204-163043-biped-walking-left-lean-heading/README.md)
+- 首次前进时转向指令为零，最大左倾 5.54°，机头净左转 11.79°。后续另有一次负向转向输入，该段航向变化 −14.42°。[16:41，01 版](experiments/leg/20261204-164111-biped-walking-left-lean-heading/README.md)
+- 首次前进时转向指令为零，最大左倾 7.69°，机头净左转 15.10°。[16:44，02 版](experiments/leg/20261204-164414-biped-walking-left-lean-heading/README.md)
+
+[三轮对照报告](docs/reports/20261204-biped-walking-left-lean-heading/assessment.md) · [首次直行波形](docs/reports/20261204-biped-walking-left-lean-heading/comparison.png)

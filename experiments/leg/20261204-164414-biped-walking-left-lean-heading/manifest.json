@@ -1,0 +1,118 @@
+{
+  "experiment_id": "20261204-164414-biped-walking-left-lean-heading",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "left_lean_and_uncommanded_left_turn_during_forward",
+  "reference_tag": "lw-release-20261204-02",
+  "reference_tag_commit": "4c4852f8d9ea9c66b56ac8b37fd8e2f897364bad",
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "rope_provided_support": false,
+    "human_support": false,
+    "observed_heading": "朝机器人自身左侧转",
+    "operator_reported_release": "20261204-02",
+    "confirmed_date": "2026-12-04",
+    "marker": "context/operator-marker.txt"
+  },
+  "summary": {
+    "first_forward_peak_m_s": 0.34999,
+    "first_forward_min_roll_deg": -7.68885,
+    "first_forward_yaw_change_deg": 15.095613364451566,
+    "first_forward_gyro_yaw_change_deg": 12.289427559959178
+  },
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "archived_at": "2026-12-04",
+  "original_message_count": 2887,
+  "bag_start_ns": 1796373867322413379,
+  "bag_end_ns": 1796373925046275703,
+  "bag_duration_ns": 57723862324,
+  "test_time_source_commit": null,
+  "hardware_firmware_version": null,
+  "files": [
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 350312,
+      "sha256": "a3217b567429bdf78099a0ee0ab0b0fe1b0da1dbb7dd9526c3e54af3ab9bd856",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-164414-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 15999,
+      "sha256": "b807b3170cb6a620b2069a33831c76f555776874edf9ec1d91b29d70f8405caa",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-164414-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 361743,
+      "sha256": "51eadccf943478d3440c8e4c548c6590774645a0752bfe0c32b240c2d48d4913",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-164414-readonly/overview.png"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 850,
+      "sha256": "9828a82e2b4992389d86be80b9f51098b74a3908f589677328812998d4071811",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-164414-readonly/source.json"
+    },
+    {
+      "path": "context/assessment-original.txt",
+      "bytes": 1271,
+      "sha256": "7959a399fc97d0f422f991f7e1dcd60831516674491819059fb363e18ff79620",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261204-164414-readonly/assessment.md"
+    },
+    {
+      "path": "context/operator-marker.txt",
+      "bytes": 366,
+      "sha256": "8ba12d9b1e449fdfd9bcc70901a9451db14aa8535d23dea78811a509a7a47c07",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261204-164414-release-20261204-02.md"
+    },
+    {
+      "path": "raw/lw_real_20261204-164414/lw_real_20261204-164414_0.db3",
+      "bytes": 4030464,
+      "sha256": "cee08bd2245a195c61333db809153cc60547f3e1a5799030f7bdc550015c0966",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261204-164414/lw_real_20261204-164414_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261204-164414/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "a98a515b066de255c6ece1e4f018b2c2fec1168bf9b87df6bc87fda9c8211852",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261204-164414/metadata.yaml"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1721,
+      "sha256": "d7731054aac572d04c6c56ce4fddf883f0a076a4c16ab6d631b5d09f0df4cda4"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 3475872,
+      "sha256": "a7cbb5cb09864569616b34bbca2d7b7fd700ecb9d3692c791d72128d7d22daee"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1158,
+      "sha256": "25732c66858913e0a3fc9fbf5e96725db314b1327b61b18511e59117ddaf760b"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 1156,
+      "sha256": "474fca9aa77f7e410cb9ef16cf1d40c271a2dd1a16ebe016303bf1b00dfc296a"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 1293,
+      "sha256": "4c3e23461650fd6b08ad79d4f08b56c7e691168b71da4410ec14545d6f476342",
+      "based_on": "context/assessment-original.txt",
+      "archive_edits": [
+        "updated cross-trial link"
+      ]
+    }
+  ],
+  "assessment": "analysis/assessment.md",
+  "shared_report": "../../../docs/reports/20261204-biped-walking-left-lean-heading/assessment.md"
+}
