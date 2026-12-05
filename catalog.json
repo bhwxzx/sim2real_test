@@ -1500,8 +1500,58 @@
         "validation": "experiments/leg/20261204-164414-biped-walking-left-lean-heading/exports/validation.json"
       },
       "shared_report": "docs/reports/20261204-biped-walking-left-lean-heading/assessment.md"
+    },
+    {
+      "id": "20261205-171740-biped-walking-rapid-shuffling",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "irregular_rapid_shuffling_during_walking",
+      "reference_tag": "lw-release-20261205-01",
+      "reference_tag_commit": "e6e0f737916a3f5b5878da9e2dede933f5d1736d",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "未见明显左倾或脚内收，步态杂乱，频繁小碎步。",
+        "operator_reported_release": "20261205-01",
+        "confirmed_date": "2026-12-05"
+      },
+      "summary": {
+        "forward_duration_s": [
+          9.652,
+          6.101
+        ],
+        "forward_sole_height_alternations_10mm": [
+          12,
+          10
+        ],
+        "forward_sole_height_alternations_20mm": [
+          6,
+          7
+        ]
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1025,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling",
+      "readme": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/README.md",
+      "manifest": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/manifest.json",
+      "assessment": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/analysis/assessment.md",
+      "message_count": 8764,
+      "archived_file_count": 10,
+      "archived_bytes": 16075540,
+      "archive_date": "2026-12-05",
+      "full_csv": {
+        "path": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/exports/joint_states.csv",
+        "bytes": 10874304,
+        "sha256": "d35c71b4239cc453182dd63016730f3b98ebeb69502ff5ab682a1655eed9d4ae",
+        "rows": 8764,
+        "columns": 85,
+        "documentation": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/exports/README.md",
+        "validation": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }

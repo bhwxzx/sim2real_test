@@ -1,0 +1,644 @@
+{
+  "release": "lw-release-20261205-01",
+  "tag_commit": "e6e0f737916a3f5b5878da9e2dede933f5d1736d",
+  "deployment_hashes": {
+    "policy.onnx": "e815b945be52b558a31edd7081a3aebdf97c2bee14ee0c13391a6e90ce89dca3",
+    "config.yaml": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49"
+  },
+  "conditions": "Operator confirmed 1205-01, no rope or human support. Reported no visible left lean or inward foot placement, rapid irregular shuffling.",
+  "source": {
+    "bag": "/home/nvidia/debug_bags/lw_real_20261205-171740/lw_real_20261205-171740_0.db3",
+    "sha256": "33dbc5785ef69416bcdc96dab38480dbab966ac792f008cd25efecd86450cdac",
+    "metadata_sha256": "5f5e7400d89254281984051c223fafc0553cdfaacb449dfe2f8ac101df8f1e35",
+    "decoded_sha256": "f5405c141cb5e402b60427f5274c404fc71a830d0f4e64149a2b2947fa090d5d",
+    "count": 8764,
+    "start_ns": 1796462271344502327,
+    "end_ns": 1796462446635524852,
+    "start": "17:17:51.344",
+    "end": "17:20:46.635",
+    "duration_s": 175.291022525,
+    "metadata_matches": true,
+    "sqlite_quick_check": "ok",
+    "topics": [
+      [
+        "/LW_joint_states",
+        "sensor_msgs/msg/JointState",
+        "cdr"
+      ]
+    ],
+    "median_gap_ms": 20.000121,
+    "max_gap_ms": 25.53191,
+    "header_monotone": true
+  },
+  "walking_first": 2451,
+  "first_getdown": 7563,
+  "order": [
+    "right_hip_now",
+    "left_hip_now",
+    "right_thigh_now",
+    "left_thigh_now",
+    "right_shank_now",
+    "left_shank_now",
+    "right_foot_now",
+    "left_foot_now"
+  ],
+  "cmd_y_absmax": 0.0,
+  "cmd_yaw_absmax": 0.0,
+  "pd_debug_max_abs_error": 3.814697265625e-06,
+  "segments": {
+    "F1": {
+      "first": 2513,
+      "last": 2995,
+      "start": "17:18:41.604",
+      "end": "17:18:51.256",
+      "seconds": 9.652,
+      "peak_cmd_m_s": 0.3499893248081207,
+      "roll_min_mean_max_deg": [
+        -4.72334,
+        -0.21812,
+        4.38363
+      ],
+      "yaw_delta_deg": 12.883553511290536,
+      "gap_p5_p50_p95_mm": [
+        -17.06016,
+        9.13333,
+        40.46023
+      ],
+      "left_higher_lower_10mm_fraction": [
+        0.47412,
+        0.07867
+      ],
+      "level_left_higher_lower_10mm_fraction": [
+        0.56315,
+        0.08489
+      ],
+      "switch_count_5_10_15_20": [
+        18,
+        12,
+        10,
+        6
+      ],
+      "switch_times_10mm_from_start_s": [
+        3.0843,
+        3.20446,
+        4.6063,
+        4.84659,
+        5.26709,
+        5.48735,
+        6.08808,
+        6.28831,
+        8.49088,
+        8.591,
+        9.33177,
+        9.4119
+      ],
+      "hip_shank_ankle_target_diff_peak_Hz": [
+        7.333,
+        7.333,
+        3.667,
+        3.667,
+        6.667,
+        7.667
+      ],
+      "fore_aft_peak_Hz": 1.333,
+      "roll_rate_peak_Hz": 6.333,
+      "actual_velocity_rms_RL_rad_s": [
+        1.22951,
+        1.37078,
+        1.2551,
+        1.20973,
+        1.3553,
+        1.23819,
+        1.73495,
+        1.30849
+      ],
+      "error_p95_deg": [
+        13.28013,
+        17.56526,
+        23.73746,
+        25.36823,
+        32.50417,
+        43.60436,
+        33.8708,
+        29.6392
+      ],
+      "drive_abs_p95_Nm": [
+        18.76435,
+        24.71306,
+        30.71063,
+        35.18437,
+        46.63248,
+        65.96337,
+        14.25368,
+        13.75727
+      ],
+      "pd_abs_p95_Nm": [
+        20.6309,
+        27.60389,
+        35.06202,
+        39.63735,
+        48.99093,
+        67.86234,
+        14.54788,
+        13.82148
+      ],
+      "left_shank_example": {
+        "time": "17:18:50.775",
+        "target_deg": 153.72684908342356,
+        "actual_deg": 95.11049347545428,
+        "dq": 2.1062278747558594,
+        "P_Nm": 92.07435607910156,
+        "D_Nm": -6.318683624267578,
+        "nominal": 85.75567245483398,
+        "drive": 73.69964599609375
+      },
+      "summary": {
+        "seconds": 9.652,
+        "roll_avg": -0.22,
+        "left_hip_p95_deg": 8.65,
+        "ankle_width_p05_mm": 329.0,
+        "height_alt_hz": 1.333,
+        "height_switches_5_10_20mm": [
+          18,
+          12,
+          6
+        ],
+        "foreaft_abs_p95_mm": 154.9,
+        "shank_error_p95_deg": [
+          32.50417,
+          43.60436
+        ],
+        "shank_target_rate_peak_Hz": [
+          3.667,
+          3.667
+        ],
+        "roll_gyro_peak_Hz": 6.333
+      }
+    },
+    "B1": {
+      "first": 4293,
+      "last": 4335,
+      "start": "17:19:17.234",
+      "end": "17:19:18.075",
+      "seconds": 0.84,
+      "peak_cmd_m_s": -0.3499893248081207,
+      "roll_min_mean_max_deg": [
+        -1.52595,
+        0.73239,
+        2.04799
+      ],
+      "yaw_delta_deg": -0.34274935462057954,
+      "gap_p5_p50_p95_mm": [
+        0.77035,
+        7.43007,
+        18.73364
+      ],
+      "left_higher_lower_10mm_fraction": [
+        0.25581,
+        0.0
+      ],
+      "level_left_higher_lower_10mm_fraction": [
+        0.37209,
+        0.0
+      ],
+      "switch_count_5_10_15_20": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "switch_times_10mm_from_start_s": [],
+      "hip_shank_ankle_target_diff_peak_Hz": [
+        11.905,
+        3.571,
+        8.333,
+        3.571,
+        2.381,
+        3.571
+      ],
+      "fore_aft_peak_Hz": 2.326,
+      "roll_rate_peak_Hz": 6.977,
+      "actual_velocity_rms_RL_rad_s": [
+        0.90797,
+        1.36309,
+        1.39632,
+        1.8692,
+        1.19726,
+        1.63679,
+        2.59073,
+        2.65155
+      ],
+      "error_p95_deg": [
+        12.36463,
+        20.10729,
+        20.94381,
+        26.29782,
+        16.19399,
+        22.39681,
+        44.60476,
+        58.73443
+      ],
+      "drive_abs_p95_Nm": [
+        13.29426,
+        26.09035,
+        27.79976,
+        30.55433,
+        24.41026,
+        36.45422,
+        20.98461,
+        24.76992
+      ],
+      "pd_abs_p95_Nm": [
+        18.04886,
+        28.98128,
+        27.8513,
+        31.71853,
+        26.49769,
+        41.03993,
+        20.77061,
+        25.11201
+      ],
+      "left_shank_example": {
+        "time": "17:19:17.894",
+        "target_deg": 135.13234208698083,
+        "actual_deg": 103.04455049836781,
+        "dq": -0.5433464050292969,
+        "P_Nm": 50.403385162353516,
+        "D_Nm": 1.6300392150878906,
+        "nominal": 52.033424377441406,
+        "drive": 36.19047546386719
+      },
+      "summary": {
+        "seconds": 0.84,
+        "roll_avg": 0.73,
+        "left_hip_p95_deg": 9.13,
+        "ankle_width_p05_mm": 336.6,
+        "height_alt_hz": 1.163,
+        "height_switches_5_10_20mm": [
+          2,
+          0,
+          0
+        ],
+        "foreaft_abs_p95_mm": 179.0,
+        "shank_error_p95_deg": [
+          16.19399,
+          22.39681
+        ],
+        "shank_target_rate_peak_Hz": [
+          8.333,
+          3.571
+        ],
+        "roll_gyro_peak_Hz": 6.977
+      }
+    },
+    "B2": {
+      "first": 4376,
+      "last": 4543,
+      "start": "17:19:18.895",
+      "end": "17:19:22.236",
+      "seconds": 3.341,
+      "peak_cmd_m_s": -0.3499893248081207,
+      "roll_min_mean_max_deg": [
+        -4.48329,
+        -0.34942,
+        3.76704
+      ],
+      "yaw_delta_deg": 2.2966987639885446,
+      "gap_p5_p50_p95_mm": [
+        -6.95258,
+        11.25789,
+        23.18463
+      ],
+      "left_higher_lower_10mm_fraction": [
+        0.57143,
+        0.02976
+      ],
+      "level_left_higher_lower_10mm_fraction": [
+        0.75,
+        0.02381
+      ],
+      "switch_count_5_10_15_20": [
+        6,
+        4,
+        0,
+        0
+      ],
+      "switch_times_10mm_from_start_s": [
+        0.98044,
+        1.04042,
+        1.74069,
+        1.80073
+      ],
+      "hip_shank_ankle_target_diff_peak_Hz": [
+        6.667,
+        4.0,
+        10.333,
+        4.0,
+        3.667,
+        4.0
+      ],
+      "fore_aft_peak_Hz": 1.333,
+      "roll_rate_peak_Hz": 9.0,
+      "actual_velocity_rms_RL_rad_s": [
+        1.47948,
+        1.47845,
+        1.83041,
+        1.94785,
+        1.54391,
+        1.55037,
+        3.33575,
+        3.26837
+      ],
+      "error_p95_deg": [
+        15.50626,
+        18.13108,
+        23.55523,
+        23.55437,
+        29.22736,
+        34.57942,
+        46.13251,
+        56.50738
+      ],
+      "drive_abs_p95_Nm": [
+        17.46031,
+        21.71916,
+        30.31014,
+        27.55068,
+        36.41515,
+        46.9011,
+        19.23214,
+        22.81846
+      ],
+      "pd_abs_p95_Nm": [
+        22.0206,
+        25.85144,
+        33.43104,
+        32.22636,
+        41.53876,
+        51.36974,
+        20.5855,
+        25.09506
+      ],
+      "left_shank_example": {
+        "time": "17:19:22.056",
+        "target_deg": 135.4462849019913,
+        "actual_deg": 86.95781575758697,
+        "dq": 3.864469528198242,
+        "P_Nm": 76.16550922393799,
+        "D_Nm": -11.593408584594727,
+        "nominal": 64.57210063934326,
+        "drive": 50.647125244140625
+      },
+      "summary": {
+        "seconds": 3.341,
+        "roll_avg": -0.35,
+        "left_hip_p95_deg": 8.96,
+        "ankle_width_p05_mm": 342.3,
+        "height_alt_hz": 4.0,
+        "height_switches_5_10_20mm": [
+          6,
+          4,
+          0
+        ],
+        "foreaft_abs_p95_mm": 136.9,
+        "shank_error_p95_deg": [
+          29.22736,
+          34.57942
+        ],
+        "shank_target_rate_peak_Hz": [
+          10.333,
+          4.0
+        ],
+        "roll_gyro_peak_Hz": 9.0
+      }
+    },
+    "F2": {
+      "first": 4910,
+      "last": 5215,
+      "start": "17:19:29.578",
+      "end": "17:19:35.680",
+      "seconds": 6.101,
+      "peak_cmd_m_s": 0.3499893248081207,
+      "roll_min_mean_max_deg": [
+        -6.72386,
+        0.02057,
+        5.57991
+      ],
+      "yaw_delta_deg": 7.05542451245536,
+      "gap_p5_p50_p95_mm": [
+        -23.23036,
+        6.69103,
+        30.92393
+      ],
+      "left_higher_lower_10mm_fraction": [
+        0.41503,
+        0.10131
+      ],
+      "level_left_higher_lower_10mm_fraction": [
+        0.4281,
+        0.13399
+      ],
+      "switch_count_5_10_15_20": [
+        14,
+        10,
+        8,
+        7
+      ],
+      "switch_times_10mm_from_start_s": [
+        1.42037,
+        1.58041,
+        2.12054,
+        2.44062,
+        3.00076,
+        3.22079,
+        3.78094,
+        4.021,
+        4.66112,
+        4.78116
+      ],
+      "hip_shank_ankle_target_diff_peak_Hz": [
+        6.333,
+        5.667,
+        4.333,
+        4.0,
+        6.333,
+        6.0
+      ],
+      "fore_aft_peak_Hz": 1.333,
+      "roll_rate_peak_Hz": 6.333,
+      "actual_velocity_rms_RL_rad_s": [
+        1.06307,
+        1.10797,
+        1.0864,
+        1.15813,
+        1.24692,
+        1.02756,
+        1.30647,
+        1.24089
+      ],
+      "error_p95_deg": [
+        15.31322,
+        14.68351,
+        22.38811,
+        24.17518,
+        36.19978,
+        43.28282,
+        26.62588,
+        25.997
+      ],
+      "drive_abs_p95_Nm": [
+        20.4884,
+        21.44078,
+        32.64957,
+        35.89744,
+        51.89256,
+        64.68864,
+        12.43419,
+        12.12308
+      ],
+      "pd_abs_p95_Nm": [
+        22.58278,
+        21.9254,
+        34.42678,
+        37.90248,
+        54.65951,
+        67.70414,
+        11.89027,
+        12.22905
+      ],
+      "left_shank_example": {
+        "time": "17:19:33.159",
+        "target_deg": 152.63444228795004,
+        "actual_deg": 98.67317478804628,
+        "dq": 2.7777786254882812,
+        "P_Nm": 84.76216077804565,
+        "D_Nm": -8.333335876464844,
+        "nominal": 76.42882490158081,
+        "drive": 67.74114990234375
+      },
+      "summary": {
+        "seconds": 6.101,
+        "roll_avg": 0.02,
+        "left_hip_p95_deg": 7.68,
+        "ankle_width_p05_mm": 320.4,
+        "height_alt_hz": 1.333,
+        "height_switches_5_10_20mm": [
+          14,
+          10,
+          7
+        ],
+        "foreaft_abs_p95_mm": 133.2,
+        "shank_error_p95_deg": [
+          36.19978,
+          43.28282
+        ],
+        "shank_target_rate_peak_Hz": [
+          4.333,
+          4.0
+        ],
+        "roll_gyro_peak_Hz": 6.333
+      }
+    }
+  },
+  "rest_after_forward": {
+    "F1": {
+      "seconds": 25.938245091,
+      "first_5_one_second_bins_max_joint_rms_rad_s": [
+        1.74341456156701,
+        0.482690825846665,
+        0.02622854099244093,
+        0.016426793834905484,
+        0.01343082082020606
+      ],
+      "after_three_seconds_joint_rms_rad_s": [
+        0.01082,
+        0.01005,
+        0.01221,
+        0.01136,
+        0.01131,
+        0.01027,
+        0.00596,
+        0.00502
+      ],
+      "after_three_seconds_roll_rate_rms": 0.009918662991359456,
+      "after_three_seconds_yaw_delta_deg": 10.334413917468183,
+      "after_three_seconds_yaw_avg_deg_s": 0.45059222978589836
+    },
+    "F2": {
+      "seconds": 46.92339915299999,
+      "first_5_one_second_bins_max_joint_rms_rad_s": [
+        1.44585992761439,
+        0.4000367650881131,
+        0.017819718444649184,
+        0.014910465712000016,
+        0.015683853486130196
+      ],
+      "after_three_seconds_joint_rms_rad_s": [
+        0.0112,
+        0.01012,
+        0.01232,
+        0.01152,
+        0.01109,
+        0.01029,
+        0.00591,
+        0.00561
+      ],
+      "after_three_seconds_roll_rate_rms": 0.010075674130995277,
+      "after_three_seconds_yaw_delta_deg": 20.831715652395943,
+      "after_three_seconds_yaw_avg_deg_s": 0.4742801414737047
+    }
+  },
+  "prior_1204_02_first_forward": {
+    "leg-walking-20261204-163043-readonly": {
+      "seconds": 5.665,
+      "roll_avg": -1.42,
+      "left_hip_p95_deg": 7.07,
+      "ankle_width_p05_mm": 364.6,
+      "height_alt_hz": 1.333,
+      "height_switches_5_10_20mm": [
+        9,
+        7,
+        7
+      ],
+      "foreaft_abs_p95_mm": 130.0,
+      "shank_error_p95_deg": [
+        33.08937,
+        42.43711
+      ],
+      "shank_target_rate_peak_Hz": [
+        4.333,
+        3.667
+      ],
+      "roll_gyro_peak_Hz": 6.0
+    },
+    "leg-walking-20261204-164414-readonly": {
+      "seconds": 6.621,
+      "roll_avg": -0.36,
+      "left_hip_p95_deg": 6.73,
+      "ankle_width_p05_mm": 368.8,
+      "height_alt_hz": 1.333,
+      "height_switches_5_10_20mm": [
+        14,
+        10,
+        10
+      ],
+      "foreaft_abs_p95_mm": 124.5,
+      "shank_error_p95_deg": [
+        28.1567,
+        36.51666
+      ],
+      "shank_target_rate_peak_Hz": [
+        6.0,
+        6.0
+      ],
+      "roll_gyro_peak_Hz": 3.667
+    }
+  },
+  "methods": {
+    "time": "Bag recording timestamps. Walking inferred from default-hold exit to GetDown target interpolation.",
+    "foot": "URDF + collision mesh FK and IMU gravity. Gap = lowest point of left mesh minus right in mm. Common base translation cancels. Ankle separation is in base frame; no contact or spatial odometry.",
+    "switch": "Alternating excursions beyond +/-h mm, each sustained >=2 samples; initial sign does not count.",
+    "spectrum": "Welch after linear resampling at 50 Hz, up to 150 samples per window, linear detrend, maximum in 0.6-20 Hz. Frequency of a proxy is not a contact count.",
+    "pd": "90*(target-q)-3*dq hip/thigh/shank, 28*(target-q)-1.4*dq ankle. Drive feedback is estimated joint effort."
+  }
+}

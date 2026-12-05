@@ -152,3 +152,7 @@ sha256sum -c SHA256SUMS
 - 首次前进时转向指令为零，最大左倾 7.69°，机头净左转 15.10°。[16:44，02 版](experiments/leg/20261204-164414-biped-walking-left-lean-heading/README.md)
 
 [三轮对照报告](docs/reports/20261204-biped-walking-left-lean-heading/assessment.md) · [首次直行波形](docs/reports/20261204-biped-walking-left-lean-heading/comparison.png)
+
+## 2026-12-05 无支撑双足行走与小碎步
+
+20261205-01 本轮未见明显左倾或脚内收。两段前进均出现浅幅且间隔不均的足高交替，小腿目标快速变化，两次松杆约 3 秒后趋于安静。[17:17 场次与原始数据](experiments/leg/20261205-171740-biped-walking-rapid-shuffling/README.md) · [分析与波形](experiments/leg/20261205-171740-biped-walking-rapid-shuffling/analysis/assessment.md)
