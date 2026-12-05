@@ -1550,6 +1550,50 @@
         "documentation": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/exports/README.md",
         "validation": "experiments/leg/20261205-171740-biped-walking-rapid-shuffling/exports/validation.json"
       }
+    },
+    {
+      "id": "20261205-215406-biped-walking-left-hip-adduction",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_at_start_with_hip_adduction_and_observed_leftward_drift",
+      "reference_tag": "lw-release-20261205-02",
+      "reference_tag_commit": "7d1957085f41b5561aecc4c5048e352059e6cdad",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "复现左髋内收与左倾，起步容易左偏，有时向机器人自身左侧横移。",
+        "lateral_motion_phase": null,
+        "operator_reported_release": "20261205-02",
+        "confirmed_date": "2026-12-05"
+      },
+      "summary": {
+        "first_forward_min_roll_deg": -6.695009159060938,
+        "first_stop_min_roll_deg": -8.635531949231275,
+        "first_stop_max_left_hip_adduction_deg": 11.070534531296747,
+        "max_abs_lateral_command": 0.0,
+        "max_abs_yaw_command": 0.0
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction",
+      "readme": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/README.md",
+      "manifest": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/manifest.json",
+      "assessment": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/analysis/assessment.md",
+      "message_count": 4690,
+      "archived_file_count": 10,
+      "archived_bytes": 9594561,
+      "archive_date": "2026-12-05",
+      "full_csv": {
+        "path": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/exports/joint_states.csv",
+        "bytes": 5653882,
+        "sha256": "61ded402e17d806969e7b2ca5860b65236fe3fe677c7342a09086f7efa4c3335",
+        "rows": 4690,
+        "columns": 85,
+        "documentation": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/exports/README.md",
+        "validation": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/exports/validation.json"
+      }
     }
   ],
   "updated_at": "2026-12-05",

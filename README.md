@@ -156,3 +156,7 @@ sha256sum -c SHA256SUMS
 ## 2026-12-05 无支撑双足行走与小碎步
 
 20261205-01 本轮未见明显左倾或脚内收。两段前进均出现浅幅且间隔不均的足高交替，小腿目标快速变化，两次松杆约 3 秒后趋于安静。[17:17 场次与原始数据](experiments/leg/20261205-171740-biped-walking-rapid-shuffling/README.md) · [分析与波形](experiments/leg/20261205-171740-biped-walking-rapid-shuffling/analysis/assessment.md)
+
+## 2026-12-05 晚间双足测试中的起步左倾与左髋内收
+
+20261205-02 无支撑实测。现场观察到向左横移，两次推杆均只有前进指令。首次松杆后左髋内收达到 11.07°，随后机身最深左倾 8.64°。[21:54 场次与数据](experiments/leg/20261205-215406-biped-walking-left-hip-adduction/README.md) · [起步时序分析](experiments/leg/20261205-215406-biped-walking-left-hip-adduction/analysis/assessment.md)
