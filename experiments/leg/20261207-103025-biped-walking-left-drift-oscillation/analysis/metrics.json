@@ -1,0 +1,574 @@
+{
+  "release": "lw-release-20261207-01",
+  "tag_commit": "31dd01f35140496fdf9659fbe8d88f36ad09df63",
+  "deployment_hashes": {
+    "config.yaml": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+    "policy.onnx": "da144b95497d930d93500d571c342be168fedcc54cc0189084b3cf53c718fab0"
+  },
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261207-01",
+    "rope_provided_support": false,
+    "human_support": false,
+    "reported": "机身抖动、左倾，机头向自身左侧转，整机向自身左侧横移。",
+    "getdown_trigger": "因机身抖动主动 GetDown",
+    "confirmed_date": "2026-12-07"
+  },
+  "source": {
+    "bag": "/home/nvidia/debug_bags/lw_real_20261207-103025/lw_real_20261207-103025_0.db3",
+    "sha256": "45620624838bd1c176cd2c850e94911fb6ee728f9e2d2b21ca3435af789e59a4",
+    "metadata_sha256": "64cbc579a689b20cdcb09ca692007e85f57f5784d82fc7a4fa452de791a8fc61",
+    "decoded_sha256": "d8d40d30ddc4f24321b8026f295557b5ae93d74b5ec2a2e6178d037326c3c12d",
+    "start_ns": 1796610639590136782,
+    "end_ns": 1796610727589068151,
+    "duration_s": 87.998931369,
+    "start": "10:30:39.590",
+    "end": "10:32:07.589",
+    "count": 4401,
+    "topics": [
+      [
+        "/LW_joint_states",
+        "sensor_msgs/msg/JointState",
+        "cdr"
+      ]
+    ],
+    "metadata_matches": true,
+    "sqlite_quick_check": "ok",
+    "median_gap_ms": 19.99868,
+    "max_gap_ms": 27.357655,
+    "header_monotone": true
+  },
+  "walk_first": 2746,
+  "first_getdown": 3463,
+  "getdown_time": "10:31:48.849",
+  "all_cmd_abs_max": [
+    0.34999,
+    0.0,
+    0.0
+  ],
+  "segments": {
+    "fixed": {
+      "first": 2596,
+      "last": 2745,
+      "time": [
+        "10:31:31.509",
+        "10:31:34.489"
+      ],
+      "span_s": 2.9800262840000045,
+      "roll": [
+        0.05851,
+        0.12215,
+        0.17173
+      ],
+      "below_minus3_s": 0.0,
+      "yaw": -0.1301090939340881,
+      "yaw_gyro": 1.0204424974409516,
+      "gyro_rms": [
+        0.00921,
+        0.00438,
+        0.00602
+      ],
+      "gyro_peak_frac4to12": [
+        [
+          5.07812,
+          0.32391
+        ],
+        [
+          1.95312,
+          0.44963
+        ],
+        [
+          11.32812,
+          0.54315
+        ]
+      ],
+      "hip_speed_rms": [
+        0.01024,
+        0.01134
+      ],
+      "hip_target_diff_peak": [
+        [
+          1.17188,
+          0.0
+        ],
+        [
+          1.17188,
+          0.0
+        ]
+      ],
+      "hip_actual_vel_peak": [
+        [
+          15.625,
+          0.34793
+        ],
+        [
+          8.59375,
+          0.46419
+        ]
+      ],
+      "left_hip_over5": 0,
+      "over5_pd_out": 0,
+      "over5_drive_out": 0,
+      "max_hip": {
+        "index": 2596,
+        "time": "10:31:31.509",
+        "from_cmd_s": -7.66,
+        "roll": 0.12016638181915,
+        "heading_from_cmd": -3.517997250872426,
+        "hip_actual": 1.6501737034750807,
+        "hip_target": 0.0,
+        "P": -2.5920867919921875,
+        "D": 0.018316268920898438,
+        "pd": -2.573770523071289,
+        "drive": -4.8351593017578125
+      },
+      "min_roll": {
+        "index": 2693,
+        "time": "10:31:33.449",
+        "from_cmd_s": -5.72,
+        "roll": 0.05850668234294522,
+        "heading_from_cmd": -3.7016265257044907,
+        "hip_actual": 1.6501737034750807,
+        "hip_target": 0.0,
+        "P": -2.5920867919921875,
+        "D": 0.018316268920898438,
+        "pd": -2.573770523071289,
+        "drive": -4.8351593017578125
+      },
+      "mean_abs_shank_Nm": [
+        17.82661,
+        18.41336
+      ],
+      "narrowest_ankle": {
+        "event": {
+          "index": 2620,
+          "time": "10:31:31.989",
+          "from_cmd_s": -7.18,
+          "roll": 0.10551110500750528,
+          "heading_from_cmd": -3.588959049412054,
+          "hip_actual": 1.6501737034750807,
+          "hip_target": 0.0,
+          "P": -2.5920867919921875,
+          "D": 0.054943084716796875,
+          "pd": -2.5371437072753906,
+          "drive": -4.8351593017578125
+        },
+        "body_y_left_right_mm": [
+          195.92961,
+          -193.62316
+        ],
+        "width_mm": 389.552769703142
+      },
+      "width_p05_p50_p95": [
+        389.55277,
+        389.55508,
+        389.55711
+      ]
+    },
+    "entry": {
+      "first": 2746,
+      "last": 2978,
+      "time": [
+        "10:31:34.509",
+        "10:31:39.149"
+      ],
+      "span_s": 4.639940521999996,
+      "roll": [
+        0.09144,
+        0.26628,
+        0.47508
+      ],
+      "below_minus3_s": 0.0,
+      "yaw": 3.6444638887723713,
+      "yaw_gyro": 1.6942676800372538,
+      "gyro_rms": [
+        0.01179,
+        0.07168,
+        0.01133
+      ],
+      "gyro_peak_frac4to12": [
+        [
+          19.14062,
+          0.2154
+        ],
+        [
+          1.5625,
+          0.07101
+        ],
+        [
+          5.07812,
+          0.59364
+        ]
+      ],
+      "hip_speed_rms": [
+        0.03816,
+        0.03865
+      ],
+      "hip_target_diff_peak": [
+        [
+          1.17188,
+          0.4713
+        ],
+        [
+          1.17188,
+          0.28073
+        ]
+      ],
+      "hip_actual_vel_peak": [
+        [
+          15.23438,
+          0.36743
+        ],
+        [
+          12.89062,
+          0.35073
+        ]
+      ],
+      "left_hip_over5": 0,
+      "over5_pd_out": 0,
+      "over5_drive_out": 0,
+      "max_hip": {
+        "index": 2746,
+        "time": "10:31:34.509",
+        "from_cmd_s": -4.66,
+        "roll": 0.1559168781799794,
+        "heading_from_cmd": -3.64632922378086,
+        "hip_actual": 1.6501737034750807,
+        "hip_target": -4.25411886463215,
+        "P": -9.274441078305244,
+        "D": 0.054943084716796875,
+        "pd": -9.219497993588448,
+        "drive": -5.5189208984375
+      },
+      "min_roll": {
+        "index": 2750,
+        "time": "10:31:34.589",
+        "from_cmd_s": -4.58,
+        "roll": 0.09144443582598559,
+        "heading_from_cmd": -3.592731664515675,
+        "hip_actual": 0.6229132523051629,
+        "hip_target": -6.587070720940263,
+        "P": -11.325416341423988,
+        "D": -0.054943084716796875,
+        "pd": -11.380359426140785,
+        "drive": -11.868133544921875
+      },
+      "mean_abs_shank_Nm": [
+        15.94428,
+        17.53987
+      ],
+      "narrowest_ankle": {
+        "event": {
+          "index": 2746,
+          "time": "10:31:34.509",
+          "from_cmd_s": -4.66,
+          "roll": 0.1559168781799794,
+          "heading_from_cmd": -3.64632922378086,
+          "hip_actual": 1.6501737034750807,
+          "hip_target": -4.25411886463215,
+          "P": -9.274441078305244,
+          "D": 0.054943084716796875,
+          "pd": -9.219497993588448,
+          "drive": -5.5189208984375
+        },
+        "body_y_left_right_mm": [
+          195.92961,
+          -193.62547
+        ],
+        "width_mm": 389.5550812060068
+      },
+      "width_p05_p50_p95": [
+        410.3064,
+        411.09064,
+        411.47652
+      ]
+    },
+    "forward": {
+      "first": 2979,
+      "last": 3267,
+      "time": [
+        "10:31:39.169",
+        "10:31:44.929"
+      ],
+      "span_s": 5.7599528030000045,
+      "roll": [
+        -9.10593,
+        -1.98079,
+        8.63739
+      ],
+      "below_minus3_s": 2.219796996000035,
+      "yaw": 3.4957301874672027,
+      "yaw_gyro": 2.372141883046919,
+      "gyro_rms": [
+        0.90111,
+        0.77764,
+        0.74082
+      ],
+      "gyro_peak_frac4to12": [
+        [
+          6.64062,
+          0.73207
+        ],
+        [
+          3.90625,
+          0.57926
+        ],
+        [
+          9.375,
+          0.79297
+        ]
+      ],
+      "hip_speed_rms": [
+        1.29864,
+        1.27148
+      ],
+      "hip_target_diff_peak": [
+        [
+          5.85938,
+          0.68939
+        ],
+        [
+          8.20312,
+          0.64533
+        ]
+      ],
+      "hip_actual_vel_peak": [
+        [
+          5.46875,
+          0.75201
+        ],
+        [
+          9.375,
+          0.71034
+        ]
+      ],
+      "left_hip_over5": 180,
+      "over5_pd_out": 158,
+      "over5_drive_out": 156,
+      "max_hip": {
+        "index": 3249,
+        "time": "10:31:44.569",
+        "from_cmd_s": 5.4,
+        "roll": -4.507816600386231,
+        "heading_from_cmd": 3.861976719891487,
+        "hip_actual": 22.436133234738044,
+        "hip_target": -7.902854157463975,
+        "P": -47.65636995434761,
+        "D": 1.8131847381591797,
+        "pd": -45.84318521618843,
+        "drive": -40.19535827636719
+      },
+      "min_roll": {
+        "index": 3238,
+        "time": "10:31:44.349",
+        "from_cmd_s": 5.18,
+        "roll": -9.1059300429032,
+        "heading_from_cmd": 5.342990107239672,
+        "hip_actual": 7.573423034736859,
+        "hip_target": 8.153032033930494,
+        "P": 0.9104476869106293,
+        "D": -5.4395599365234375,
+        "pd": -4.529112249612808,
+        "drive": -15.189254760742188
+      },
+      "mean_abs_shank_Nm": [
+        21.09839,
+        36.39462
+      ],
+      "narrowest_ankle": {
+        "event": {
+          "index": 3247,
+          "time": "10:31:44.529",
+          "from_cmd_s": 5.36,
+          "roll": -6.82477722432859,
+          "heading_from_cmd": 4.934807710993397,
+          "hip_actual": 19.26687081833877,
+          "hip_target": 17.71680378243398,
+          "P": -2.434839606285095,
+          "D": -8.99267578125,
+          "pd": -11.427515387535095,
+          "drive": -0.634918212890625
+        },
+        "body_y_left_right_mm": [
+          47.69656,
+          -58.40428
+        ],
+        "width_mm": 106.10084570554369
+      },
+      "width_p05_p50_p95": [
+        258.58305,
+        372.23468,
+        410.94431
+      ]
+    },
+    "stop": {
+      "first": 3268,
+      "last": 3462,
+      "time": [
+        "10:31:44.949",
+        "10:31:48.829"
+      ],
+      "span_s": 3.8799280049999965,
+      "roll": [
+        -12.42946,
+        -1.32412,
+        2.4323
+      ],
+      "below_minus3_s": 0.8599701619999962,
+      "yaw": 24.65890660976025,
+      "yaw_gyro": 25.27325553114037,
+      "gyro_rms": [
+        1.03225,
+        0.82349,
+        1.44514
+      ],
+      "gyro_peak_frac4to12": [
+        [
+          9.375,
+          0.92172
+        ],
+        [
+          5.46875,
+          0.734
+        ],
+        [
+          9.375,
+          0.96786
+        ]
+      ],
+      "hip_speed_rms": [
+        1.75991,
+        2.34091
+      ],
+      "hip_target_diff_peak": [
+        [
+          19.14062,
+          0.46133
+        ],
+        [
+          9.375,
+          0.62228
+        ]
+      ],
+      "hip_actual_vel_peak": [
+        [
+          9.375,
+          0.91953
+        ],
+        [
+          9.375,
+          0.94748
+        ]
+      ],
+      "left_hip_over5": 39,
+      "over5_pd_out": 35,
+      "over5_drive_out": 32,
+      "max_hip": {
+        "index": 3279,
+        "time": "10:31:45.170",
+        "from_cmd_s": 6.001,
+        "roll": -5.528613506425412,
+        "heading_from_cmd": 0.32332760794389515,
+        "hip_actual": 15.004778134737451,
+        "hip_target": 3.2529343681660485,
+        "P": -18.459753021597862,
+        "D": 1.2271041870117188,
+        "pd": -17.232648834586143,
+        "drive": -16.459091186523438
+      },
+      "min_roll": {
+        "index": 3274,
+        "time": "10:31:45.069",
+        "from_cmd_s": 5.9,
+        "roll": -12.429459025947423,
+        "heading_from_cmd": 2.5274646320151106,
+        "hip_actual": 6.983294690447757,
+        "hip_target": 12.996739231020491,
+        "P": 9.445896595716476,
+        "D": -2.472524642944336,
+        "pd": 6.9733719527721405,
+        "drive": 3.4676361083984375
+      },
+      "mean_abs_shank_Nm": [
+        17.13284,
+        31.591
+      ],
+      "narrowest_ankle": {
+        "event": {
+          "index": 3442,
+          "time": "10:31:48.429",
+          "from_cmd_s": 9.26,
+          "roll": -1.6053112481043639,
+          "heading_from_cmd": 22.482149422024108,
+          "hip_actual": 6.26202671409441,
+          "hip_target": -4.995294707981968,
+          "P": -17.682959139347076,
+          "D": -4.230772018432617,
+          "pd": -21.913731157779694,
+          "drive": -7.374847412109375
+        },
+        "body_y_left_right_mm": [
+          157.21855,
+          -148.51744
+        ],
+        "width_mm": 305.73599211287
+      },
+      "width_p05_p50_p95": [
+        331.03377,
+        386.73073,
+        438.46583
+      ]
+    }
+  },
+  "prior_1205_02": {
+    "forward1": {
+      "roll": [
+        -6.69501,
+        -2.11484,
+        0.81299
+      ],
+      "heading": 1.7272903160287143,
+      "hip_max": 8.97230041826883,
+      "roll_gyro_rms": 0.4908422333279257
+    },
+    "forward2": {
+      "roll": [
+        -5.64385,
+        0.27248,
+        4.97669
+      ],
+      "heading": 5.188057774563518,
+      "hip_max": 7.027007901135838,
+      "roll_gyro_rms": 0.5508996070467225
+    },
+    "stop1": {
+      "roll": [
+        -8.63553,
+        0.08583,
+        1.8431
+      ],
+      "heading": 5.056907789325649,
+      "hip_max": 11.070534531296747,
+      "roll_gyro_rms": 0.2939009342035395
+    },
+    "stop2": {
+      "roll": [
+        -4.0403,
+        1.16959,
+        3.54679
+      ],
+      "heading": -20.532064880639503,
+      "hip_max": 5.846751212557635,
+      "roll_gyro_rms": 0.3852401028135549
+    }
+  },
+  "heading_forward_start_to_pre_getdown": 27.93065560267506,
+  "width_at_cmd_start_mm": 411.2923013336212,
+  "pd_debug_max_abs_error_Nm": 7.62939453125e-06,
+  "methods": {
+    "windows": "First non-default active target to first frame on final GetDown linear interpolation. Last 3 s of fixed target used for baseline. All times Asia/Shanghai.",
+    "roll": "Negative is left lean, heading positive left. Euler yaw cross-checked with time integral of (wy*sin(roll)+wz*cos(roll))/cos(pitch).",
+    "frequency": "Welch spectrum on 50 Hz linear resampling, linear detrend, up to 128 samples/window. [peak Hz, power fraction in 4-12 Hz of 1-20 Hz]. Interpret spectra only when amplitude is substantial.",
+    "hip": "Positive left hip angle/torque is inward. Position PD uses radians and measured speed. Drive torque independently estimated.",
+    "geometry": "Ankle centers reconstructed from release URDF in body frame. Without contact data and world pose there is no measurement of lateral translation or support force."
+  }
+}

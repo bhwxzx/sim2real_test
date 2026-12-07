@@ -1594,8 +1594,52 @@
         "documentation": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/exports/README.md",
         "validation": "experiments/leg/20261205-215406-biped-walking-left-hip-adduction/exports/validation.json"
       }
+    },
+    {
+      "id": "20261207-103025-biped-walking-left-drift-oscillation",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_leftward_drift_and_body_oscillation",
+      "reference_tag": "lw-release-20261207-01",
+      "reference_tag_commit": "31dd01f35140496fdf9659fbe8d88f36ad09df63",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "operator_reported_release": "20261207-01",
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "机身抖动、左倾，机头向自身左侧转，整机向自身左侧横移。",
+        "getdown_trigger": "因机身抖动主动 GetDown",
+        "confirmed_date": "2026-12-07"
+      },
+      "summary": {
+        "forward_min_roll_deg": -9.10593,
+        "stop_min_roll_deg": -12.42946,
+        "forward_max_left_hip_adduction_deg": 22.436133234738044,
+        "stop_yaw_change_deg": 24.65890660976025,
+        "stop_roll_rate_peak_Hz": 9.375
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation",
+      "readme": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/README.md",
+      "manifest": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/manifest.json",
+      "assessment": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/analysis/assessment.md",
+      "message_count": 4401,
+      "archived_file_count": 10,
+      "archived_bytes": 9010207,
+      "archive_date": "2026-12-07",
+      "full_csv": {
+        "path": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/exports/joint_states.csv",
+        "bytes": 5220399,
+        "sha256": "244154923d50f23c14745453d455fe719d81ed805619f51834bd7ef69199e874",
+        "rows": 4401,
+        "columns": 85,
+        "documentation": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/exports/README.md",
+        "validation": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-07",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }

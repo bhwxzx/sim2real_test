@@ -1,0 +1,36 @@
+{
+  "rows": 4401,
+  "columns": 85,
+  "numeric_channels": 78,
+  "numeric_values_compared": 343278,
+  "float64_bitwise_roundtrip_vs_existing_npz": true,
+  "negative_zero_values_preserved": 578,
+  "timestamps_exact_vs_bag": true,
+  "frame_ids_exact_vs_bag_header": true,
+  "sqlite_quick_check": "ok",
+  "metadata_message_count_matches": true,
+  "metadata_start_and_duration_match": true,
+  "numeric_payload_redecoded": false,
+  "inputs": {
+    "bag": {
+      "path": "raw/lw_real_20261207-103025/lw_real_20261207-103025_0.db3",
+      "bytes": 6127616,
+      "sha256": "45620624838bd1c176cd2c850e94911fb6ee728f9e2d2b21ca3435af789e59a4"
+    },
+    "npz": {
+      "path": "analysis/decoded.npz",
+      "bytes": 434604,
+      "sha256": "d8d40d30ddc4f24321b8026f295557b5ae93d74b5ec2a2e6178d037326c3c12d"
+    },
+    "metadata": {
+      "path": "raw/lw_real_20261207-103025/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "64cbc579a689b20cdcb09ca692007e85f57f5784d82fc7a4fa452de791a8fc61"
+    }
+  },
+  "output": {
+    "path": "exports/joint_states.csv",
+    "bytes": 5220399,
+    "sha256": "244154923d50f23c14745453d455fe719d81ed805619f51834bd7ef69199e874"
+  }
+}

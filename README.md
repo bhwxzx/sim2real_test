@@ -160,3 +160,7 @@ sha256sum -c SHA256SUMS
 ## 2026-12-05 晚间双足测试中的起步左倾与左髋内收
 
 20261205-02 无支撑实测。现场观察到向左横移，两次推杆均只有前进指令。首次松杆后左髋内收达到 11.07°，随后机身最深左倾 8.64°。[21:54 场次与数据](experiments/leg/20261205-215406-biped-walking-left-hip-adduction/README.md) · [起步时序分析](experiments/leg/20261205-215406-biped-walking-left-hip-adduction/analysis/assessment.md)
+
+## 2026-12-07 双足实测中的左倾、左偏与机身抖动
+
+20261207-01 无支撑行走。松杆后最深左倾 12.43°，主动 GetDown 前的零指令阶段机头净左转 24.66°，横滚角速度主峰约 9.38 Hz。[10:30 场次与数据](experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/README.md) · [位置 PD 和抖动分析](experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/analysis/assessment.md)
