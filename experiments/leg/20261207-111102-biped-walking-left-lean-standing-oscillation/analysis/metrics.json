@@ -1,0 +1,726 @@
+{
+  "release": "lw-release-20261207-02",
+  "tag_commit": "ff455b3e3d86ef4326d07f2fc5c968a62650797d",
+  "deployment_hashes": {
+    "config.yaml": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+    "policy.onnx": "e9f1aefcd4642640d900ce5bc9f64788b69ca54b48ac109eedf37a680bca261f"
+  },
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261207-02",
+    "rope_provided_support": false,
+    "human_support": false,
+    "reported": "双足行走左倾，机头左转、整机向自身左侧横移，站立不稳并抖动。",
+    "operator_recalled_standing_shake_phase": null,
+    "reason_for_ending": "因机身抖动结束。",
+    "confirmed_date": "2026-12-07"
+  },
+  "source": {
+    "bag": "/home/nvidia/debug_bags/lw_real_20261207-111102/lw_real_20261207-111102_0.db3",
+    "sha256": "8a7e186465021d72267bb98d20ad261571a36847943b1d34cbc35590151fefdb",
+    "metadata_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "metadata_bytes": 0,
+    "decoded_sha256": "1dab8e41113909f737b97a59f07011d8dbab57ad5f2bf0d7c1ef6094cacbf752",
+    "start_ns": 1796613081495537679,
+    "end_ns": 1796613182952185851,
+    "duration_s": 101.456648172,
+    "start": "11:11:21.495",
+    "end": "11:13:02.952",
+    "count": 5074,
+    "topics": [
+      [
+        "/LW_joint_states",
+        "sensor_msgs/msg/JointState",
+        "cdr"
+      ]
+    ],
+    "metadata_matches": null,
+    "sqlite_quick_check": "ok",
+    "median_gap_ms": 19.998662,
+    "max_gap_ms": 24.729317,
+    "header_monotone": true,
+    "reindexed_metadata_sha256": "903c0370768c7cfbef9ab8e761f3f4d780bac550eb8ed773e7408553a327fdc3"
+  },
+  "walk_first": 3811,
+  "first_getdown": 4428,
+  "getdown_time": "11:12:50.052",
+  "cmd_abs_max": [
+    0.20568,
+    0.0,
+    0.0
+  ],
+  "segments": {
+    "fixed": {
+      "first": 3661,
+      "last": 3810,
+      "start": "11:12:34.712",
+      "end": "11:12:37.692",
+      "span_s": 2.9799391699999944,
+      "roll_min_mean_max": [
+        0.31132,
+        0.41729,
+        0.50707
+      ],
+      "yaw_delta": 0.2840619337220623,
+      "gyro_yaw_delta": 1.0301220283543655,
+      "gyro_rms": [
+        0.00949,
+        0.00356,
+        0.0061
+      ],
+      "hip_speed_rms": [
+        0.01024,
+        0.01034
+      ],
+      "roll_rate_peak": 5.078,
+      "hip_vel_peaks": [
+        11.328,
+        16.016
+      ],
+      "hip_target_diff_peaks": [
+        1.172,
+        1.172
+      ],
+      "min_roll": {
+        "index": 3664,
+        "time": "11:12:34.772",
+        "from_cmd_s": -4.76,
+        "roll": 0.3113203028335882,
+        "yaw_from_cmd": -0.9075021432813083,
+        "hip_actual": 1.2348982019383055,
+        "hip_target": 0.0,
+        "P": -1.9397735595703125,
+        "D": 0.018316268920898438,
+        "pd": -1.921457290649414,
+        "drive": -3.6630096435546875
+      },
+      "max_left_hip": {
+        "index": 3661,
+        "time": "11:12:34.712",
+        "from_cmd_s": -4.82,
+        "roll": 0.3842172629662417,
+        "yaw_from_cmd": -0.9083245842714254,
+        "hip_actual": 1.2348982019383055,
+        "hip_target": 0.0,
+        "P": -1.9397735595703125,
+        "D": 0.018316268920898438,
+        "pd": -1.921457290649414,
+        "drive": -3.6630096435546875
+      },
+      "hip_over5": 0,
+      "hip_over5_outward_PD": 0,
+      "hip_over5_outward_drive": 0,
+      "gyro_peaks": [
+        5.078,
+        12.5,
+        7.422
+      ],
+      "yaw_from_cmd_min_max": [
+        -0.90832,
+        -0.62426
+      ],
+      "ankle_width_min_p05_median": [
+        398.14253,
+        398.14325,
+        398.14325
+      ],
+      "narrowest": {
+        "index": 3721,
+        "time": "11:12:35.912",
+        "from_cmd_s": -3.62,
+        "roll": 0.4374761948237961,
+        "yaw_from_cmd": -0.7940522991281854,
+        "hip_actual": 1.2348982019383055,
+        "hip_target": 0.0,
+        "P": -1.9397735595703125,
+        "D": 0.054943084716796875,
+        "pd": -1.8848304748535156,
+        "drive": -3.6630096435546875
+      }
+    },
+    "entry": {
+      "first": 3811,
+      "last": 3901,
+      "start": "11:12:37.712",
+      "end": "11:12:39.512",
+      "span_s": 1.7999615769999906,
+      "roll_min_mean_max": [
+        0.45001,
+        0.63047,
+        1.03937
+      ],
+      "yaw_delta": 0.3374752063946226,
+      "gyro_yaw_delta": 0.7165157300645737,
+      "gyro_rms": [
+        0.05384,
+        0.15459,
+        0.02582
+      ],
+      "hip_speed_rms": [
+        0.11299,
+        0.1504
+      ],
+      "roll_rate_peak": 15.0,
+      "hip_vel_peaks": [
+        5.556,
+        1.111
+      ],
+      "hip_target_diff_peaks": [
+        1.124,
+        1.124
+      ],
+      "min_roll": {
+        "index": 3823,
+        "time": "11:12:37.952",
+        "from_cmd_s": -1.58,
+        "roll": 0.45000792207027607,
+        "yaw_from_cmd": -0.5555819393562703,
+        "hip_actual": 0.22949435611242844,
+        "hip_target": -8.09950469517875,
+        "P": -13.083161115646362,
+        "D": 0.018316268920898438,
+        "pd": -13.064844846725464,
+        "drive": -12.649566650390625
+      },
+      "max_left_hip": {
+        "index": 3900,
+        "time": "11:12:39.492",
+        "from_cmd_s": -0.04,
+        "roll": 1.0393734391391898,
+        "yaw_from_cmd": -0.22619387039095695,
+        "hip_actual": 2.743058612190481,
+        "hip_target": -0.4587584067837805,
+        "P": -5.029402412474155,
+        "D": -2.5457897186279297,
+        "pd": -7.575192131102085,
+        "drive": -2.6862030029296875
+      },
+      "hip_over5": 0,
+      "hip_over5_outward_PD": 0,
+      "hip_over5_outward_drive": 0,
+      "gyro_peaks": [
+        15.0,
+        1.111,
+        1.111
+      ],
+      "yaw_from_cmd_min_max": [
+        -0.65168,
+        -0.03145
+      ],
+      "ankle_width_min_p05_median": [
+        398.14325,
+        409.1949,
+        416.73414
+      ],
+      "narrowest": {
+        "index": 3811,
+        "time": "11:12:37.712",
+        "from_cmd_s": -1.82,
+        "roll": 0.49914788877900723,
+        "yaw_from_cmd": -0.6220804133073022,
+        "hip_actual": 1.2348982019383055,
+        "hip_target": -2.7974081349635647,
+        "P": -6.333931982517242,
+        "D": 0.018316268920898438,
+        "pd": -6.315615713596344,
+        "drive": -3.6630096435546875
+      }
+    },
+    "forward": {
+      "first": 3902,
+      "last": 4025,
+      "start": "11:12:39.532",
+      "end": "11:12:41.992",
+      "span_s": 2.4599917679999947,
+      "roll_min_mean_max": [
+        -7.02144,
+        -1.16715,
+        3.9094
+      ],
+      "yaw_delta": -4.504749578243762,
+      "gyro_yaw_delta": -3.0425093209630885,
+      "gyro_rms": [
+        0.68921,
+        0.52868,
+        0.69421
+      ],
+      "hip_speed_rms": [
+        1.16157,
+        1.43678
+      ],
+      "roll_rate_peak": 3.659,
+      "hip_vel_peaks": [
+        7.317,
+        10.569
+      ],
+      "hip_target_diff_peaks": [
+        10.246,
+        11.475
+      ],
+      "min_roll": {
+        "index": 4008,
+        "time": "11:12:41.652",
+        "from_cmd_s": 2.12,
+        "roll": -7.021438333062412,
+        "yaw_from_cmd": -3.606716582309483,
+        "hip_actual": -1.3223246233144685,
+        "hip_target": 3.3427201930136277,
+        "P": 7.327835261821747,
+        "D": -2.362638473510742,
+        "pd": 4.965196788311005,
+        "drive": 11.868133544921875
+      },
+      "max_left_hip": {
+        "index": 4025,
+        "time": "11:12:41.992",
+        "from_cmd_s": 2.46,
+        "roll": -4.221687821080943,
+        "yaw_from_cmd": -4.504749578243762,
+        "hip_actual": 11.485810032833522,
+        "hip_target": -1.0193739305560803,
+        "P": -19.643097035586834,
+        "D": -5.329668045043945,
+        "pd": -24.97276508063078,
+        "drive": -15.677658081054688
+      },
+      "hip_over5": 47,
+      "hip_over5_outward_PD": 45,
+      "hip_over5_outward_drive": 44,
+      "gyro_peaks": [
+        3.659,
+        4.878,
+        8.943
+      ],
+      "yaw_from_cmd_min_max": [
+        -8.12683,
+        1.15195
+      ],
+      "ankle_width_min_p05_median": [
+        301.48036,
+        330.77183,
+        394.55565
+      ],
+      "narrowest": {
+        "index": 3989,
+        "time": "11:12:41.272",
+        "from_cmd_s": 1.74,
+        "roll": 3.9093952774499487,
+        "yaw_from_cmd": -4.528801346329098,
+        "hip_actual": 9.431289130493687,
+        "hip_target": -6.32366020673049,
+        "P": -24.747816547751427,
+        "D": 1.0439586639404297,
+        "pd": -23.703857883810997,
+        "drive": -27.399261474609375
+      }
+    },
+    "stop": {
+      "first": 4026,
+      "last": 4427,
+      "start": "11:12:42.012",
+      "end": "11:12:50.032",
+      "span_s": 8.01984637999999,
+      "roll_min_mean_max": [
+        -10.99093,
+        0.35557,
+        3.51992
+      ],
+      "yaw_delta": 3.455798939694429,
+      "gyro_yaw_delta": 2.458162482188686,
+      "gyro_rms": [
+        0.44893,
+        0.4517,
+        0.74486
+      ],
+      "hip_speed_rms": [
+        1.39895,
+        1.10164
+      ],
+      "roll_rate_peak": 4.297,
+      "hip_vel_peaks": [
+        8.984,
+        8.984
+      ],
+      "hip_target_diff_peaks": [
+        9.375,
+        8.984
+      ],
+      "min_roll": {
+        "index": 4045,
+        "time": "11:12:42.392",
+        "from_cmd_s": 2.86,
+        "roll": -10.990933001746392,
+        "yaw_from_cmd": -1.8490005908699683,
+        "hip_actual": 3.070907692351093,
+        "hip_target": -7.079039855346172,
+        "P": -15.943500325083733,
+        "D": -1.8498172760009766,
+        "pd": -17.79331760108471,
+        "drive": -17.24053955078125
+      },
+      "max_left_hip": {
+        "index": 4034,
+        "time": "11:12:42.172",
+        "from_cmd_s": 2.64,
+        "roll": -4.039152418090857,
+        "yaw_from_cmd": -6.58153232579152,
+        "hip_actual": 17.715051838911872,
+        "hip_target": -9.160794002567318,
+        "P": -42.21647992730141,
+        "D": -2.7289352416992188,
+        "pd": -44.945415169000626,
+        "drive": -34.04151916503906
+      },
+      "hip_over5": 26,
+      "hip_over5_outward_PD": 26,
+      "hip_over5_outward_drive": 26,
+      "gyro_peaks": [
+        4.297,
+        5.078,
+        8.984
+      ],
+      "yaw_from_cmd_min_max": [
+        -8.02089,
+        3.38124
+      ],
+      "ankle_width_min_p05_median": [
+        198.82316,
+        353.66649,
+        433.77682
+      ],
+      "narrowest": {
+        "index": 4032,
+        "time": "11:12:42.132",
+        "from_cmd_s": 2.6,
+        "roll": -2.438932303650311,
+        "yaw_from_cmd": -4.932938872138612,
+        "hip_actual": 16.163232859484975,
+        "hip_target": 6.822271700104237,
+        "P": -14.672747477889061,
+        "D": -2.838827133178711,
+        "pd": -17.511574611067772,
+        "drive": -17.72894287109375
+      }
+    },
+    "early_stop": {
+      "first": 4026,
+      "last": 4100,
+      "start": "11:12:42.012",
+      "end": "11:12:43.492",
+      "span_s": 1.4799511760000001,
+      "roll_min_mean_max": [
+        -10.99093,
+        -3.33979,
+        2.51165
+      ],
+      "yaw_delta": 5.39941154789298,
+      "gyro_yaw_delta": 5.429921041246335,
+      "gyro_rms": [
+        0.6063,
+        0.47498,
+        0.47626
+      ],
+      "hip_speed_rms": [
+        1.18821,
+        0.98207
+      ],
+      "roll_rate_peak": 5.405,
+      "hip_vel_peaks": [
+        7.432,
+        5.405
+      ],
+      "hip_target_diff_peaks": [
+        6.849,
+        6.164
+      ],
+      "min_roll": {
+        "index": 4045,
+        "time": "11:12:42.392",
+        "from_cmd_s": 2.86,
+        "roll": -10.990933001746392,
+        "yaw_from_cmd": -1.8490005908699683,
+        "hip_actual": 3.070907692351093,
+        "hip_target": -7.079039855346172,
+        "P": -15.943500325083733,
+        "D": -1.8498172760009766,
+        "pd": -17.79331760108471,
+        "drive": -17.24053955078125
+      },
+      "max_left_hip": {
+        "index": 4034,
+        "time": "11:12:42.172",
+        "from_cmd_s": 2.64,
+        "roll": -4.039152418090857,
+        "yaw_from_cmd": -6.58153232579152,
+        "hip_actual": 17.715051838911872,
+        "hip_target": -9.160794002567318,
+        "P": -42.21647992730141,
+        "D": -2.7289352416992188,
+        "pd": -44.945415169000626,
+        "drive": -34.04151916503906
+      },
+      "hip_over5": 26,
+      "hip_over5_outward_PD": 26,
+      "hip_over5_outward_drive": 26,
+      "gyro_peaks": [
+        5.405,
+        2.703,
+        5.405
+      ],
+      "yaw_from_cmd_min_max": [
+        -8.02089,
+        3.35395
+      ],
+      "ankle_width_min_p05_median": [
+        198.82316,
+        258.17298,
+        391.47621
+      ],
+      "narrowest": {
+        "index": 4032,
+        "time": "11:12:42.132",
+        "from_cmd_s": 2.6,
+        "roll": -2.438932303650311,
+        "yaw_from_cmd": -4.932938872138612,
+        "hip_actual": 16.163232859484975,
+        "hip_target": 6.822271700104237,
+        "P": -14.672747477889061,
+        "D": -2.838827133178711,
+        "pd": -17.511574611067772,
+        "drive": -17.72894287109375
+      }
+    },
+    "late_stop": {
+      "first": 4101,
+      "last": 4427,
+      "start": "11:12:43.512",
+      "end": "11:12:50.032",
+      "span_s": 6.519896928999998,
+      "roll_min_mean_max": [
+        -1.69947,
+        1.20313,
+        3.51992
+      ],
+      "yaw_delta": -1.914296460154288,
+      "gyro_yaw_delta": -2.944397873247497,
+      "gyro_rms": [
+        0.40429,
+        0.44619,
+        0.79375
+      ],
+      "hip_speed_rms": [
+        1.44295,
+        1.12727
+      ],
+      "roll_rate_peak": 8.984,
+      "hip_vel_peaks": [
+        8.984,
+        8.984
+      ],
+      "hip_target_diff_peaks": [
+        9.375,
+        8.984
+      ],
+      "min_roll": {
+        "index": 4261,
+        "time": "11:12:46.712",
+        "from_cmd_s": 7.18,
+        "roll": -1.699468688047922,
+        "yaw_from_cmd": 0.5618164996912087,
+        "hip_actual": -6.4805927675348185,
+        "hip_target": 3.52238789224399,
+        "P": 15.712645277380943,
+        "D": -3.9377288818359375,
+        "pd": 11.774916395545006,
+        "drive": -9.5238037109375
+      },
+      "max_left_hip": {
+        "index": 4135,
+        "time": "11:12:44.192",
+        "from_cmd_s": 4.66,
+        "roll": 1.5667744837172075,
+        "yaw_from_cmd": 0.028709858188040727,
+        "hip_actual": 4.316734196961419,
+        "hip_target": -0.7185766683769499,
+        "P": -7.9094478115439415,
+        "D": 1.1538448333740234,
+        "pd": -6.755602978169918,
+        "drive": -15.4822998046875
+      },
+      "hip_over5": 0,
+      "hip_over5_outward_PD": 0,
+      "hip_over5_outward_drive": 0,
+      "gyro_peaks": [
+        8.984,
+        5.078,
+        8.984
+      ],
+      "yaw_from_cmd_min_max": [
+        -2.5665,
+        3.38124
+      ],
+      "ankle_width_min_p05_median": [
+        373.87921,
+        406.15712,
+        436.13212
+      ],
+      "narrowest": {
+        "index": 4132,
+        "time": "11:12:44.132",
+        "from_cmd_s": 4.6,
+        "roll": -0.869504942102501,
+        "yaw_from_cmd": 2.6418375253945428,
+        "hip_actual": -0.054641513360102006,
+        "hip_target": 3.266384291302273,
+        "P": 5.216655135154724,
+        "D": -4.377290725708008,
+        "pd": 0.8393644094467163,
+        "drive": -0.9279632568359375
+      }
+    },
+    "last2s": {
+      "first": 4328,
+      "last": 4427,
+      "start": "11:12:48.052",
+      "end": "11:12:50.032",
+      "span_s": 1.9799478489999984,
+      "roll_min_mean_max": [
+        0.02461,
+        1.59731,
+        3.07227
+      ],
+      "yaw_delta": -2.65938072431278,
+      "gyro_yaw_delta": -2.636564754512237,
+      "gyro_rms": [
+        0.38694,
+        0.36157,
+        1.08237
+      ],
+      "hip_speed_rms": [
+        1.80262,
+        1.25101
+      ],
+      "roll_rate_peak": 9.091,
+      "hip_vel_peaks": [
+        9.091,
+        9.091
+      ],
+      "hip_target_diff_peaks": [
+        9.184,
+        8.673
+      ],
+      "min_roll": {
+        "index": 4399,
+        "time": "11:12:49.472",
+        "from_cmd_s": 9.94,
+        "roll": 0.024609514276846333,
+        "yaw_from_cmd": -0.7385133297831218,
+        "hip_actual": -3.9888851168008066,
+        "hip_target": 0.24932693094547115,
+        "P": 6.65736791677773,
+        "D": 3.168497085571289,
+        "pd": 9.825865002349019,
+        "drive": 3.6630096435546875
+      },
+      "max_left_hip": {
+        "index": 4363,
+        "time": "11:12:48.752",
+        "from_cmd_s": 9.22,
+        "roll": 2.1900223830652417,
+        "yaw_from_cmd": -1.7013782160259137,
+        "hip_actual": 0.9289057271217341,
+        "hip_target": 0.33421529671473993,
+        "P": -0.9341375436633825,
+        "D": -0.7875480651855469,
+        "pd": -1.7216856088489294,
+        "drive": 2.100128173828125
+      },
+      "hip_over5": 0,
+      "hip_over5_outward_PD": 0,
+      "hip_over5_outward_drive": 0,
+      "gyro_peaks": [
+        9.091,
+        6.566,
+        9.091
+      ],
+      "yaw_from_cmd_min_max": [
+        -2.5273,
+        2.12779
+      ],
+      "ankle_width_min_p05_median": [
+        420.75831,
+        425.72952,
+        438.20103
+      ],
+      "narrowest": {
+        "index": 4367,
+        "time": "11:12:48.832",
+        "from_cmd_s": 9.3,
+        "roll": 3.0722672623646337,
+        "yaw_from_cmd": 0.8347497996842004,
+        "hip_actual": -0.5136302255849589,
+        "hip_target": 2.6398136861399797,
+        "P": 4.953418113291264,
+        "D": -2.6556758880615234,
+        "pd": 2.29774222522974,
+        "drive": 2.00244140625
+      }
+    }
+  },
+  "net_yaw_from_start_to_pre_getdown": -1.199810704895445,
+  "local_left_turn": {
+    "first": {
+      "index": 4035,
+      "time": "11:12:42.192",
+      "from_cmd_s": 2.66,
+      "roll": -4.872229888713271,
+      "yaw_from_cmd": -8.020887369251026,
+      "hip_actual": 17.190493310654894,
+      "hip_target": -11.12263606805925,
+      "P": -44.47415962815285,
+      "D": 3.9743614196777344,
+      "pd": -40.49979820847511,
+      "drive": -36.67887878417969
+    },
+    "last": {
+      "index": 4130,
+      "time": "11:12:44.092",
+      "from_cmd_s": 4.56,
+      "roll": -0.8501114814736782,
+      "yaw_from_cmd": 3.3812368660244667,
+      "hip_actual": -2.7867718228785625,
+      "hip_target": -5.930647279906548,
+      "P": -4.938388019800186,
+      "D": -2.582416534423828,
+      "pd": -7.520804554224014,
+      "drive": -16.849822998046875
+    },
+    "delta_deg": 11.402124235275494
+  },
+  "pd_debug_max_abs_error_Nm": 3.814697265625e-06,
+  "prior_01": {
+    "forward": {
+      "roll": [
+        -9.10593,
+        -1.98079,
+        8.63739
+      ],
+      "yaw": 3.4957301874672027,
+      "roll_rate_rms": 0.90111
+    },
+    "stop": {
+      "roll": [
+        -12.42946,
+        -1.32412,
+        2.4323
+      ],
+      "yaw": 24.65890660976025,
+      "roll_rate_rms": 1.03225
+    }
+  },
+  "method": {
+    "roll": "negative left lean, positive yaw left turn; delta between first/last sample in each window. Projected Euler yaw rate integrated independently.",
+    "window": "From exit from fixed target through frame before GetDown interpolation; split nonzero forward and pre/post zero command. Late stop after first 1.5 s, with last 2 s as sensitivity check.",
+    "spectrum": "Welch after 50 Hz linear resampling, linear detrend, max 128 samples per window, max power in 1-20 Hz. Do not interpret peaks during a quiet baseline.",
+    "hip": "Left hip inward-positive. Hip nominal PD 90*(target-actual)-3*dq in radians. Ankle y/width from release URDF in body frame. No measured contact forces or ground-relative translation."
+  }
+}

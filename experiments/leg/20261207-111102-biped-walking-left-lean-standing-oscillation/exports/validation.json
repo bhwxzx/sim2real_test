@@ -1,0 +1,42 @@
+{
+  "rows": 5074,
+  "columns": 85,
+  "numeric_channels": 78,
+  "numeric_values_compared": 395772,
+  "float64_bitwise_roundtrip_vs_existing_npz": true,
+  "negative_zero_values_preserved": 248,
+  "timestamps_exact_vs_bag": true,
+  "frame_ids_exact_vs_bag_header": true,
+  "sqlite_quick_check": "ok",
+  "raw_metadata_status": "empty",
+  "reindexed_metadata_message_count_matches": true,
+  "reindexed_metadata_start_and_duration_match": true,
+  "numeric_payload_redecoded": false,
+  "inputs": {
+    "bag": {
+      "path": "raw/lw_real_20261207-111102/lw_real_20261207-111102_0.db3",
+      "bytes": 7065600,
+      "sha256": "8a7e186465021d72267bb98d20ad261571a36847943b1d34cbc35590151fefdb"
+    },
+    "npz": {
+      "path": "analysis/decoded.npz",
+      "bytes": 480622,
+      "sha256": "1dab8e41113909f737b97a59f07011d8dbab57ad5f2bf0d7c1ef6094cacbf752"
+    },
+    "metadata": {
+      "path": "raw/lw_real_20261207-111102/metadata.yaml",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reindexed_metadata": {
+      "path": "analysis/metadata.reindexed.yaml",
+      "bytes": 835,
+      "sha256": "903c0370768c7cfbef9ab8e761f3f4d780bac550eb8ed773e7408553a327fdc3"
+    }
+  },
+  "output": {
+    "path": "exports/joint_states.csv",
+    "bytes": 6062091,
+    "sha256": "00828ace517e6d2c42ab8b97ffa7ebd10fc6ce316282fa6ba7ff06cf94379984"
+  }
+}

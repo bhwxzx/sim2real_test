@@ -164,3 +164,7 @@ sha256sum -c SHA256SUMS
 ## 2026-12-07 双足实测中的左倾、左偏与机身抖动
 
 20261207-01 无支撑行走。松杆后最深左倾 12.43°，主动 GetDown 前的零指令阶段机头净左转 24.66°，横滚角速度主峰约 9.38 Hz。[10:30 场次与数据](experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/README.md) · [位置 PD 和抖动分析](experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/analysis/assessment.md)
+
+## 2026-12-07 02 版双足实测与站立抖动
+
+松杆后最深左倾 10.99°，零指令站立后段双髋及横滚角速度均有约 9 Hz 的振荡。原始 metadata 为空，场次中另附已校验的重建件。[11:11 场次与数据](experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/README.md) · [分析报告](experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/analysis/assessment.md)

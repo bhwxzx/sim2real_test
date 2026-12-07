@@ -1638,6 +1638,53 @@
         "documentation": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/exports/README.md",
         "validation": "experiments/leg/20261207-103025-biped-walking-left-drift-oscillation/exports/validation.json"
       }
+    },
+    {
+      "id": "20261207-111102-biped-walking-left-lean-standing-oscillation",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_and_zero_command_standing_oscillation",
+      "reference_tag": "lw-release-20261207-02",
+      "reference_tag_commit": "ff455b3e3d86ef4326d07f2fc5c968a62650797d",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "operator_reported_release": "20261207-02",
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "双足行走左倾，机头左转、整机向自身左侧横移，站立不稳并抖动。",
+        "operator_recalled_standing_shake_phase": null,
+        "reason_for_ending": "因机身抖动结束。",
+        "confirmed_date": "2026-12-07"
+      },
+      "summary": {
+        "forward_min_roll_deg": -7.02144,
+        "stop_min_roll_deg": -10.99093,
+        "stop_max_left_hip_adduction_deg": 17.715051838911872,
+        "forward_yaw_change_deg": -4.504749578243762,
+        "stop_yaw_change_deg": 3.455798939694429,
+        "late_stop_roll_rate_peak_Hz": 8.984
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 0,
+      "raw_metadata_status": "empty",
+      "reindexed_metadata": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/analysis/metadata.reindexed.yaml",
+      "path": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation",
+      "readme": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/README.md",
+      "manifest": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/manifest.json",
+      "assessment": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/analysis/assessment.md",
+      "message_count": 5074,
+      "archived_file_count": 11,
+      "archived_bytes": 10008553,
+      "archive_date": "2026-12-07",
+      "full_csv": {
+        "path": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/exports/joint_states.csv",
+        "bytes": 6062091,
+        "sha256": "00828ace517e6d2c42ab8b97ffa7ebd10fc6ce316282fa6ba7ff06cf94379984",
+        "rows": 5074,
+        "columns": 85,
+        "documentation": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/exports/README.md",
+        "validation": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/exports/validation.json"
+      }
     }
   ],
   "updated_at": "2026-12-07",
