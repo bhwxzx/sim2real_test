@@ -1685,6 +1685,51 @@
         "documentation": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/exports/README.md",
         "validation": "experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/exports/validation.json"
       }
+    },
+    {
+      "id": "20261207-141843-biped-walking-left-turn-and-lean",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_left_turn_and_observed_leftward_drift",
+      "reference_tag": "lw-release-20261207-03",
+      "reference_tag_commit": "d807132f6111402e0152a6a289914e089d62a691",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "operator_reported_release": "20261207-03",
+        "rope_provided_support": false,
+        "human_support": false,
+        "reported": "左倾、机头向自身左侧转、整机向自身左侧横移。",
+        "reason_for_ending": "正常结束",
+        "confirmed_date": "2026-12-07"
+      },
+      "summary": {
+        "forward_min_roll_deg": -6.77466,
+        "stop_min_roll_deg": -11.03543,
+        "stop_max_left_hip_adduction_deg": 13.409245944622473,
+        "forward_yaw_change_deg": 4.647117799831008,
+        "stop_yaw_change_deg": 7.4301729405373145,
+        "forward_start_to_pre_getdown_yaw_change_deg": 12.111828422947838
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean",
+      "readme": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/README.md",
+      "manifest": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/manifest.json",
+      "assessment": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/analysis/assessment.md",
+      "message_count": 3788,
+      "archived_file_count": 10,
+      "archived_bytes": 8032759,
+      "archive_date": "2026-12-07",
+      "full_csv": {
+        "path": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/exports/joint_states.csv",
+        "bytes": 4514078,
+        "sha256": "03099d31eb576d57edcc8a6dcca16d41771d29d32a36ad3eb6457341a08a3c79",
+        "rows": 3788,
+        "columns": 85,
+        "documentation": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/exports/README.md",
+        "validation": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/exports/validation.json"
+      }
     }
   ],
   "updated_at": "2026-12-07",

@@ -168,3 +168,7 @@ sha256sum -c SHA256SUMS
 ## 2026-12-07 02 版双足实测与站立抖动
 
 松杆后最深左倾 10.99°，零指令站立后段双髋及横滚角速度均有约 9 Hz 的振荡。原始 metadata 为空，场次中另附已校验的重建件。[11:11 场次与数据](experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/README.md) · [分析报告](experiments/leg/20261207-111102-biped-walking-left-lean-standing-oscillation/analysis/assessment.md)
+
+## 2026-12-07 03 版双足实测中的收步左倾和左转
+
+从低速前进开始到结束动作前机头净左转 12.11°，松杆后最深左倾 11.04°，随后站姿趋于平静。[14:18 录制场次](experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/README.md) · [分析报告与波形](experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/analysis/assessment.md)

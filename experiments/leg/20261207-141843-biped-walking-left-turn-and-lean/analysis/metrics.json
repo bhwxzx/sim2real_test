@@ -1,0 +1,722 @@
+{
+  "release": "lw-release-20261207-03",
+  "tag_commit": "d807132f6111402e0152a6a289914e089d62a691",
+  "deployment_hashes": {
+    "config.yaml": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+    "policy.onnx": "b21191f003a08ba2856839e806be04b219d9a9ec15c112da9661b17ff9277adc"
+  },
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261207-03",
+    "rope_provided_support": false,
+    "human_support": false,
+    "reported": "左倾、机头向自身左侧转、整机向自身左侧横移。",
+    "reason_for_ending": "正常结束",
+    "confirmed_date": "2026-12-07"
+  },
+  "source": {
+    "bag": "/home/nvidia/debug_bags/lw_real_20261207-141843/lw_real_20261207-141843_0.db3",
+    "sha256": "2d1fde99898a2fadf3401e9f007473fe699af565017aa57810f57c83c6805b41",
+    "metadata_sha256": "eae344219fbb02383f73c7d052adcffff4d341b069fbfe82eeadab4ebeab0c50",
+    "decoded_sha256": "68c380ffc098b0c08ea8b7cc4191946a21dcef312aabf0626632455baacc11bf",
+    "start_ns": 1796624370820304463,
+    "end_ns": 1796624446562548831,
+    "duration_s": 75.742244368,
+    "start": "14:19:30.820",
+    "end": "14:20:46.562",
+    "count": 3788,
+    "topics": [
+      [
+        "/LW_joint_states",
+        "sensor_msgs/msg/JointState",
+        "cdr"
+      ]
+    ],
+    "metadata_matches": true,
+    "sqlite_quick_check": "ok",
+    "median_gap_ms": 19.999871,
+    "max_gap_ms": 20.857761,
+    "header_monotone": true
+  },
+  "walk_first": 1651,
+  "first_getdown": 2118,
+  "getdown_time": "14:20:13.181",
+  "cmd_abs_max": [
+    0.15876,
+    0.0,
+    0.0
+  ],
+  "segments": {
+    "fixed": {
+      "first": 1501,
+      "last": 1650,
+      "start": "14:20:00.841",
+      "end": "14:20:03.821",
+      "span_s": 2.980119816000002,
+      "roll_min_mean_max": [
+        0.65476,
+        0.71083,
+        0.77328
+      ],
+      "yaw_change": -0.01854311800397923,
+      "gyro_yaw": 0.9836049330410465,
+      "gyro_rms": [
+        0.00962,
+        0.00249,
+        0.00583
+      ],
+      "hip_vel_rms": [
+        0.0109,
+        0.01004
+      ],
+      "gyro_peaks": [
+        1.953,
+        10.938,
+        5.469
+      ],
+      "hip_vel_peaks": [
+        7.031,
+        10.938
+      ],
+      "min_roll": {
+        "index": 1570,
+        "time": "14:20:02.221",
+        "from_cmd_s": -4.06,
+        "roll": 0.6547589091983022,
+        "yaw_from_cmd": 3.5151722270969543,
+        "hip_actual": 0.9726189378098158,
+        "hip_target": 0.0,
+        "P": -1.5277862548828125,
+        "D": -0.018316268920898438,
+        "pd": -1.546102523803711,
+        "drive": -2.881561279296875,
+        "body_L_R_ankle_y_mm": [
+          201.69326,
+          -198.38206
+        ],
+        "width": 400.0753209656891,
+        "left_minus_right_sole_height_mm": 4.241684512909501
+      },
+      "max_hip": {
+        "index": 1501,
+        "time": "14:20:00.841",
+        "from_cmd_s": -5.44,
+        "roll": 0.7028929113063734,
+        "yaw_from_cmd": 3.5483006993383626,
+        "hip_actual": 0.9726189378098158,
+        "hip_target": 0.0,
+        "P": -1.5277862548828125,
+        "D": 0.018316268920898438,
+        "pd": -1.509469985961914,
+        "drive": -2.881561279296875,
+        "body_L_R_ankle_y_mm": [
+          201.69326,
+          -198.38206
+        ],
+        "width": 400.0753209656891,
+        "left_minus_right_sole_height_mm": 4.606461383781834
+      },
+      "narrowest": {
+        "index": 1534,
+        "time": "14:20:01.501",
+        "from_cmd_s": -4.78,
+        "roll": 0.7209343027299904,
+        "yaw_from_cmd": 3.5583631631262733,
+        "hip_actual": 0.9726189378098158,
+        "hip_target": 0.0,
+        "P": -1.5277862548828125,
+        "D": 0.018316268920898438,
+        "pd": -1.509469985961914,
+        "drive": -2.881561279296875,
+        "body_L_R_ankle_y_mm": [
+          201.69326,
+          -198.1956
+        ],
+        "width": 399.8888692867316,
+        "left_minus_right_sole_height_mm": 4.805202540067057
+      },
+      "width_5_50_95": [
+        400.07532,
+        400.07532,
+        400.07532
+      ],
+      "hip_over5": 0,
+      "hip_over5_out_PD": 0,
+      "hip_over5_out_drive": 0
+    },
+    "entry": {
+      "first": 1651,
+      "last": 1772,
+      "start": "14:20:03.841",
+      "end": "14:20:06.261",
+      "span_s": 2.420021627000004,
+      "roll_min_mean_max": [
+        -3.14372,
+        0.42573,
+        2.58441
+      ],
+      "yaw_change": -2.811554987740571,
+      "gyro_yaw": -1.1832352975711435,
+      "gyro_rms": [
+        0.35121,
+        0.37941,
+        0.46485
+      ],
+      "hip_vel_rms": [
+        0.97228,
+        0.89176
+      ],
+      "gyro_peaks": [
+        5.328,
+        4.508,
+        5.328
+      ],
+      "hip_vel_peaks": [
+        5.328,
+        5.328
+      ],
+      "min_roll": {
+        "index": 1724,
+        "time": "14:20:05.301",
+        "from_cmd_s": -0.98,
+        "roll": -3.143722277073134,
+        "yaw_from_cmd": 7.378000347265683,
+        "hip_actual": -3.5736096152640315,
+        "hip_target": -4.220402062681205,
+        "P": -1.0159792006015778,
+        "D": -2.032968521118164,
+        "pd": -3.048947721719742,
+        "drive": -5.9096527099609375,
+        "body_L_R_ankle_y_mm": [
+          239.80953,
+          -168.28221
+        ],
+        "width": 408.0917435299109,
+        "left_minus_right_sole_height_mm": -2.508011483876885
+      },
+      "max_hip": {
+        "index": 1749,
+        "time": "14:20:05.801",
+        "from_cmd_s": -0.48,
+        "roll": 1.5107796138133636,
+        "yaw_from_cmd": 2.381113433919225,
+        "hip_actual": 4.753866303842234,
+        "hip_target": 3.9117453872015058,
+        "P": -1.3228004425764084,
+        "D": -2.619049072265625,
+        "pd": -3.9418495148420334,
+        "drive": -2.7838897705078125,
+        "body_L_R_ankle_y_mm": [
+          169.36801,
+          -248.8715
+        ],
+        "width": 418.23951014805175,
+        "left_minus_right_sole_height_mm": 12.469596894885854
+      },
+      "narrowest": {
+        "index": 1735,
+        "time": "14:20:05.521",
+        "from_cmd_s": -0.76,
+        "roll": -1.157558004383558,
+        "yaw_from_cmd": 5.752219080864428,
+        "hip_actual": 1.038188753841938,
+        "hip_target": -2.0632475362215845,
+        "P": -4.871724732220173,
+        "D": -5.366300582885742,
+        "pd": -10.238025315105915,
+        "drive": -7.5702056884765625,
+        "body_L_R_ankle_y_mm": [
+          201.3465,
+          -186.07095
+        ],
+        "width": 387.417448591632,
+        "left_minus_right_sole_height_mm": -1.347020715673466
+      },
+      "width_5_50_95": [
+        394.0276,
+        414.1556,
+        428.66377
+      ],
+      "hip_over5": 0,
+      "hip_over5_out_PD": 0,
+      "hip_over5_out_drive": 0
+    },
+    "forward": {
+      "first": 1773,
+      "last": 1914,
+      "start": "14:20:06.281",
+      "end": "14:20:09.101",
+      "span_s": 2.8201052600000054,
+      "roll_min_mean_max": [
+        -6.77466,
+        -0.70546,
+        4.47784
+      ],
+      "yaw_change": 4.647117799831008,
+      "gyro_yaw": 6.675197192540102,
+      "gyro_rms": [
+        0.5462,
+        0.48547,
+        0.49909
+      ],
+      "hip_vel_rms": [
+        1.05796,
+        0.89495
+      ],
+      "gyro_peaks": [
+        5.469,
+        3.516,
+        3.906
+      ],
+      "hip_vel_peaks": [
+        6.641,
+        6.641
+      ],
+      "min_roll": {
+        "index": 1881,
+        "time": "14:20:08.441",
+        "from_cmd_s": 2.16,
+        "roll": -6.774660272762829,
+        "yaw_from_cmd": 8.03002307758009,
+        "hip_actual": -4.535300250401827,
+        "hip_target": 1.0886779390734955,
+        "P": 8.834124282002449,
+        "D": -0.9340667724609375,
+        "pd": 7.9000575095415115,
+        "drive": 5.8119659423828125,
+        "body_L_R_ankle_y_mm": [
+          245.26645,
+          -135.27733
+        ],
+        "width": 380.54378113255814,
+        "left_minus_right_sole_height_mm": 12.367336922906361
+      },
+      "max_hip": {
+        "index": 1914,
+        "time": "14:20:09.101",
+        "from_cmd_s": 2.82,
+        "roll": -6.548840260146923,
+        "yaw_from_cmd": 4.647117799831008,
+        "hip_actual": 11.857372323682217,
+        "hip_target": 5.632600876415641,
+        "P": -9.77784812450409,
+        "D": -4.670328140258789,
+        "pd": -14.448176264762878,
+        "drive": -15.677658081054688,
+        "body_L_R_ankle_y_mm": [
+          116.92125,
+          -164.13129
+        ],
+        "width": 281.0525359248771,
+        "left_minus_right_sole_height_mm": 13.742077201034135
+      },
+      "narrowest": {
+        "index": 1912,
+        "time": "14:20:09.061",
+        "from_cmd_s": 2.78,
+        "roll": -4.118511204040819,
+        "yaw_from_cmd": 8.498270755005258,
+        "hip_actual": 10.371123160287441,
+        "hip_target": 2.364818317324219,
+        "P": -12.576274238526821,
+        "D": 1.0073261260986328,
+        "pd": -11.568948112428188,
+        "drive": -13.137969970703125,
+        "body_L_R_ankle_y_mm": [
+          125.55991,
+          -105.53427
+        ],
+        "width": 231.09417238995223,
+        "left_minus_right_sole_height_mm": -2.563441881488643
+      },
+      "width_5_50_95": [
+        339.299,
+        400.91991,
+        433.06664
+      ],
+      "hip_over5": 33,
+      "hip_over5_out_PD": 32,
+      "hip_over5_out_drive": 31
+    },
+    "stop": {
+      "first": 1915,
+      "last": 2117,
+      "start": "14:20:09.121",
+      "end": "14:20:13.161",
+      "span_s": 4.040129190000002,
+      "roll_min_mean_max": [
+        -11.03543,
+        -0.15531,
+        2.69674
+      ],
+      "yaw_change": 7.4301729405373145,
+      "gyro_yaw": 7.526309080292969,
+      "gyro_rms": [
+        0.448,
+        0.41757,
+        0.4205
+      ],
+      "hip_vel_rms": [
+        0.88427,
+        0.96412
+      ],
+      "gyro_peaks": [
+        6.25,
+        7.031,
+        8.594
+      ],
+      "hip_vel_peaks": [
+        7.422,
+        8.984
+      ],
+      "min_roll": {
+        "index": 1923,
+        "time": "14:20:09.281",
+        "from_cmd_s": 3.0,
+        "roll": -11.035428726589105,
+        "yaw_from_cmd": 11.08878230078766,
+        "hip_actual": -6.065317265998043,
+        "hip_target": -12.400753999518104,
+        "P": -9.95168074965477,
+        "D": 3.205129623413086,
+        "pd": -6.746551126241684,
+        "drive": -10.5006103515625,
+        "body_L_R_ankle_y_mm": [
+          250.95915,
+          -160.22844
+        ],
+        "width": 411.1875818290118,
+        "left_minus_right_sole_height_mm": 3.538678827549802
+      },
+      "max_hip": {
+        "index": 1915,
+        "time": "14:20:09.121",
+        "from_cmd_s": 2.84,
+        "roll": -6.15756014739349,
+        "yaw_from_cmd": 4.681655482410523,
+        "hip_actual": 13.409245944622473,
+        "hip_target": 4.620068447530386,
+        "P": -13.806007727980614,
+        "D": -2.3260059356689453,
+        "pd": -16.13201366364956,
+        "drive": -13.919418334960938,
+        "body_L_R_ankle_y_mm": [
+          106.4487,
+          -191.09311
+        ],
+        "width": 297.54180490591494,
+        "left_minus_right_sole_height_mm": 17.611602449058637
+      },
+      "narrowest": {
+        "index": 1915,
+        "time": "14:20:09.121",
+        "from_cmd_s": 2.84,
+        "roll": -6.15756014739349,
+        "yaw_from_cmd": 4.681655482410523,
+        "hip_actual": 13.409245944622473,
+        "hip_target": 4.620068447530386,
+        "P": -13.806007727980614,
+        "D": -2.3260059356689453,
+        "pd": -16.13201366364956,
+        "drive": -13.919418334960938,
+        "body_L_R_ankle_y_mm": [
+          106.4487,
+          -191.09311
+        ],
+        "width": 297.54180490591494,
+        "left_minus_right_sole_height_mm": 17.611602449058637
+      },
+      "width_5_50_95": [
+        374.24999,
+        423.86328,
+        433.46634
+      ],
+      "hip_over5": 8,
+      "hip_over5_out_PD": 8,
+      "hip_over5_out_drive": 8
+    },
+    "late_stop": {
+      "first": 1990,
+      "last": 2117,
+      "start": "14:20:10.621",
+      "end": "14:20:13.161",
+      "span_s": 2.5400839800000057,
+      "roll_min_mean_max": [
+        0.03992,
+        1.17492,
+        2.39053
+      ],
+      "yaw_change": 0.9420416801193596,
+      "gyro_yaw": 0.7775990283464063,
+      "gyro_rms": [
+        0.03326,
+        0.03716,
+        0.02192
+      ],
+      "hip_vel_rms": [
+        0.08551,
+        0.05342
+      ],
+      "gyro_peaks": [
+        1.172,
+        1.562,
+        11.328
+      ],
+      "hip_vel_peaks": [
+        8.594,
+        2.344
+      ],
+      "min_roll": {
+        "index": 2099,
+        "time": "14:20:12.801",
+        "from_cmd_s": 6.52,
+        "roll": 0.039918410369133295,
+        "yaw_from_cmd": 12.032895923127864,
+        "hip_actual": -1.038188753841938,
+        "hip_target": -5.430678286435261,
+        "P": -6.899706423282623,
+        "D": 0.018316268920898438,
+        "pd": -6.881390154361725,
+        "drive": -7.0818023681640625,
+        "body_L_R_ankle_y_mm": [
+          219.09216,
+          -205.83383
+        ],
+        "width": 424.92598160271586,
+        "left_minus_right_sole_height_mm": 8.073303388044906
+      },
+      "max_hip": {
+        "index": 1990,
+        "time": "14:20:10.621",
+        "from_cmd_s": 4.34,
+        "roll": 2.3905332774432626,
+        "yaw_from_cmd": 11.169786742828478,
+        "hip_actual": 0.9070491217776934,
+        "hip_target": -2.4110697970626065,
+        "P": -5.212089009582996,
+        "D": -0.23809432983398438,
+        "pd": -5.450183339416981,
+        "drive": -4.5421295166015625,
+        "body_L_R_ankle_y_mm": [
+          202.07841,
+          -212.60025
+        ],
+        "width": 414.678661555163,
+        "left_minus_right_sole_height_mm": 20.762545999769486
+      },
+      "narrowest": {
+        "index": 1990,
+        "time": "14:20:10.621",
+        "from_cmd_s": 4.34,
+        "roll": 2.3905332774432626,
+        "yaw_from_cmd": 11.169786742828478,
+        "hip_actual": 0.9070491217776934,
+        "hip_target": -2.4110697970626065,
+        "P": -5.212089009582996,
+        "D": -0.23809432983398438,
+        "pd": -5.450183339416981,
+        "drive": -4.5421295166015625,
+        "body_L_R_ankle_y_mm": [
+          202.07841,
+          -212.60025
+        ],
+        "width": 414.678661555163,
+        "left_minus_right_sole_height_mm": 20.762545999769486
+      },
+      "width_5_50_95": [
+        419.89378,
+        424.56421,
+        425.38824
+      ],
+      "hip_over5": 0,
+      "hip_over5_out_PD": 0,
+      "hip_over5_out_drive": 0
+    },
+    "last1s": {
+      "first": 2068,
+      "last": 2117,
+      "start": "14:20:12.181",
+      "end": "14:20:13.161",
+      "span_s": 0.9800613060000032,
+      "roll_min_mean_max": [
+        0.03992,
+        0.52151,
+        1.42528
+      ],
+      "yaw_change": 0.4945088757546081,
+      "gyro_yaw": 0.361857686602579,
+      "gyro_rms": [
+        0.02299,
+        0.01699,
+        0.01535
+      ],
+      "hip_vel_rms": [
+        0.03641,
+        0.03549
+      ],
+      "gyro_peaks": [
+        2.0,
+        2.0,
+        5.0
+      ],
+      "hip_vel_peaks": [
+        8.0,
+        1.0
+      ],
+      "min_roll": {
+        "index": 2099,
+        "time": "14:20:12.801",
+        "from_cmd_s": 6.52,
+        "roll": 0.039918410369133295,
+        "yaw_from_cmd": 12.032895923127864,
+        "hip_actual": -1.038188753841938,
+        "hip_target": -5.430678286435261,
+        "P": -6.899706423282623,
+        "D": 0.018316268920898438,
+        "pd": -6.881390154361725,
+        "drive": -7.0818023681640625,
+        "body_L_R_ankle_y_mm": [
+          219.09216,
+          -205.83383
+        ],
+        "width": 424.92598160271586,
+        "left_minus_right_sole_height_mm": 8.073303388044906
+      },
+      "max_hip": {
+        "index": 2068,
+        "time": "14:20:12.181",
+        "from_cmd_s": 5.9,
+        "roll": 1.4252777754126917,
+        "yaw_from_cmd": 11.61731954719323,
+        "hip_actual": -0.3387773828326324,
+        "hip_target": -5.005415767671457,
+        "P": -7.330338433384895,
+        "D": -0.018316268920898438,
+        "pd": -7.348654702305794,
+        "drive": -7.5702056884765625,
+        "body_L_R_ankle_y_mm": [
+          212.97242,
+          -212.41174
+        ],
+        "width": 425.3841647919944,
+        "left_minus_right_sole_height_mm": 13.500157427032264
+      },
+      "narrowest": {
+        "index": 2080,
+        "time": "14:20:12.421",
+        "from_cmd_s": 6.14,
+        "roll": 1.0920590336233345,
+        "yaw_from_cmd": 11.767982430892179,
+        "hip_actual": -0.36063398817667325,
+        "hip_target": -5.194886922794904,
+        "P": -7.593626752495766,
+        "D": 0.1282024383544922,
+        "pd": -7.4654243141412735,
+        "drive": -7.6678924560546875,
+        "body_L_R_ankle_y_mm": [
+          213.16296,
+          -210.67617
+        ],
+        "width": 423.8391263813087,
+        "left_minus_right_sole_height_mm": 12.277713554014895
+      },
+      "width_5_50_95": [
+        424.01973,
+        424.80029,
+        425.26347
+      ],
+      "hip_over5": 0,
+      "hip_over5_out_PD": 0,
+      "hip_over5_out_drive": 0
+    }
+  },
+  "start_event": {
+    "index": 1773,
+    "time": "14:20:06.281",
+    "from_cmd_s": 0.0,
+    "roll": 2.8045031905723325,
+    "yaw_from_cmd": 0.0,
+    "hip_actual": 0.31692077748859165,
+    "hip_target": -1.3243072991644764,
+    "P": -2.578035034239292,
+    "D": -0.6043968200683594,
+    "pd": -3.1824318543076515,
+    "drive": -4.0537261962890625,
+    "body_L_R_ankle_y_mm": [
+      207.22778,
+      -225.93098
+    ],
+    "width": 433.1587662624132,
+    "left_minus_right_sole_height_mm": 9.692437877615816
+  },
+  "yaw_total": 12.111828422947838,
+  "gyro_yaw_total": 14.216701326076478,
+  "left_lower_and_hip_inward": {
+    "frames": 19,
+    "nominal_outward": 19,
+    "drive_outward": 19,
+    "example": {
+      "index": 1866,
+      "time": "14:20:08.141",
+      "from_cmd_s": 1.86,
+      "roll": 3.0389718602093874,
+      "yaw_from_cmd": 5.293881591973289,
+      "hip_actual": 6.677302215631186,
+      "hip_target": -12.312431115813377,
+      "P": -29.829003363847733,
+      "D": -0.75091552734375,
+      "pd": -30.579918891191483,
+      "drive": -30.329666137695312,
+      "body_L_R_ankle_y_mm": [
+        152.95559,
+        -235.70456
+      ],
+      "width": 388.66014778589295,
+      "left_minus_right_sole_height_mm": -45.89742069194244
+    }
+  },
+  "pd_max_error": 3.337860107421875e-06,
+  "prev_02": {
+    "entry": {
+      "roll": [
+        0.45001,
+        0.63047,
+        1.03937
+      ],
+      "yaw": 0.3374752063946226,
+      "roll_rate_rms": 0.05384
+    },
+    "forward": {
+      "roll": [
+        -7.02144,
+        -1.16715,
+        3.9094
+      ],
+      "yaw": -4.504749578243762,
+      "roll_rate_rms": 0.68921
+    },
+    "stop": {
+      "roll": [
+        -10.99093,
+        0.35557,
+        3.51992
+      ],
+      "yaw": 3.455798939694429,
+      "roll_rate_rms": 0.44893
+    },
+    "late_stop": {
+      "roll": [
+        -1.69947,
+        1.20313,
+        3.51992
+      ],
+      "yaw": -1.914296460154288,
+      "roll_rate_rms": 0.40429
+    }
+  },
+  "method": {
+    "timing": "Active non-wheel targets leave fixed default through frame before final GetDown interpolation. Local Asia/Shanghai times. Delta uses segment endpoints.",
+    "sign": "Negative roll = left lean. Positive yaw = left turn. Positive left hip = inward. Euler yaw cross-check integrates (wy*sin(roll)+wz*cos(roll))/cos(pitch).",
+    "fk": "Release URDF and collision mesh, measured joint positions; width in body frame, sole gap projected along gravity. No ground pose or force.",
+    "freq": "Welch after 50 Hz linear resampling, linear detrend, up to 128 samples/window, select peak 1-20 Hz; low amplitude peaks not interpreted."
+  }
+}
