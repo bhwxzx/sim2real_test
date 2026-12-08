@@ -172,3 +172,8 @@ sha256sum -c SHA256SUMS
 ## 2026-12-07 03 版双足实测中的收步左倾和左转
 
 从低速前进开始到结束动作前机头净左转 12.11°，松杆后最深左倾 11.04°，随后站姿趋于平静。[14:18 录制场次](experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/README.md) · [分析报告与波形](experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/analysis/assessment.md)
+
+## 2026-12-08 两轮无支撑双足实机测试
+
+- 推杆期间机头净左转 13.06°，松杆后又左转 16.77°。松杆后 0.30 秒机身最深左倾 10.65°，操作者因左倾严重主动 GetDown。[11:22，20261208-02](experiments/leg/20261208-112233-biped-walking-left-lean-release-02/README.md)
+- 推杆前较静，松杆后横滚角速度 RMS 升至 1.27 rad/s，最深左倾 6.68°。操作者因松杆后抖动主动 GetDown。[11:39，20261208-01](experiments/leg/20261208-113916-biped-walking-left-lean-release-01/README.md)

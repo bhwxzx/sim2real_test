@@ -1730,8 +1730,96 @@
         "documentation": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/exports/README.md",
         "validation": "experiments/leg/20261207-141843-biped-walking-left-turn-and-lean/exports/validation.json"
       }
+    },
+    {
+      "id": "20261208-112233-biped-walking-left-lean-release-02",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_leftward_drift_and_standing_oscillation",
+      "reference_tag": "lw-release-20261208-02",
+      "reference_tag_commit": "a99638bd1a53ab48883c81e9755ca25479ea326f",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "operator_reported_release": "20261208-02",
+        "rope_provided_support": false,
+        "human_support": false,
+        "observed": "机身左倾，机头左转、整机向自身左侧横移，站立时抖动。",
+        "reason_for_ending": "左倾严重，主动 GetDown。",
+        "confirmed_date": "2026-12-08",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "forward_min_roll_deg": -7.19239,
+        "stop_min_roll_deg": -10.65322,
+        "stop_roll_rate_rms_rad_s": 0.84072,
+        "yaw_from_forward_to_pre_getdown_deg": 30.08927018811613
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1025,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02",
+      "readme": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/README.md",
+      "manifest": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/manifest.json",
+      "assessment": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/analysis/assessment.md",
+      "message_count": 5041,
+      "archived_file_count": 11,
+      "archived_bytes": 9995156,
+      "archive_date": "2026-12-08",
+      "full_csv": {
+        "path": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/exports/joint_states.csv",
+        "bytes": 5959642,
+        "sha256": "ce6ebf80f01c6e27537fe8d1b23aad9270441afa2d13632ea473fb4ed830d52f",
+        "rows": 5041,
+        "columns": 85,
+        "documentation": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/exports/README.md",
+        "validation": "experiments/leg/20261208-112233-biped-walking-left-lean-release-02/exports/validation.json"
+      }
+    },
+    {
+      "id": "20261208-113916-biped-walking-left-lean-release-01",
+      "mode": "leg",
+      "scenario": "biped_walking",
+      "outcome": "left_lean_leftward_drift_and_standing_oscillation",
+      "reference_tag": "lw-release-20261208-01",
+      "reference_tag_commit": "314798851df80514ffcaeed0a20a7971e1d34e07",
+      "test_time_binary_independently_verified": false,
+      "operator_and_recording_conditions": {
+        "operator_reported_release": "20261208-01",
+        "rope_provided_support": false,
+        "human_support": false,
+        "observed": "机身左倾，机头左转、整机向自身左侧横移，站立时抖动。",
+        "reason_for_ending": "松开摇杆后抖动，主动 GetDown。",
+        "confirmed_date": "2026-12-08",
+        "marker": "context/operator-marker.txt"
+      },
+      "summary": {
+        "forward_min_roll_deg": -4.49525,
+        "stop_min_roll_deg": -6.68221,
+        "stop_roll_rate_rms_rad_s": 1.27054,
+        "yaw_from_forward_to_pre_getdown_deg": 3.7542493567568833
+      },
+      "raw_metadata_present": true,
+      "raw_metadata_bytes": 1023,
+      "raw_metadata_status": "verified",
+      "path": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01",
+      "readme": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/README.md",
+      "manifest": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/manifest.json",
+      "assessment": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/analysis/assessment.md",
+      "message_count": 2972,
+      "archived_file_count": 11,
+      "archived_bytes": 6852969,
+      "archive_date": "2026-12-08",
+      "full_csv": {
+        "path": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/exports/joint_states.csv",
+        "bytes": 3552512,
+        "sha256": "7a3b076847fe32381277c0d29993189671cf6129fc43cb4cde3d0b1a1c35ed19",
+        "rows": 2972,
+        "columns": 85,
+        "documentation": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/exports/README.md",
+        "validation": "experiments/leg/20261208-113916-biped-walking-left-lean-release-01/exports/validation.json"
+      }
     }
   ],
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "initial_archive_metadata_scope": "Top-level archive_date/source_repository_head_at_archive/test_time_source_revision_verified describe the initial 2026-09-19 archive; later experiment provenance is recorded per entry."
 }
