@@ -1,0 +1,370 @@
+{
+  "release": "20261209-02",
+  "ref_commit": "4caff1ce665ad0dc30443f511bf68e13303c6a6c",
+  "model_sha256": "70e5bfc0092acd60d74a53e274760e9902420f1d5c07639db4b414403cc8773b",
+  "config_sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+  "assets_match_tag": true,
+  "runtime_verified": false,
+  "units": "0-based frames, exclusive end. Angles deg, angular velocity rad/s, gyro integral deg, torque N m. Left lean negative, left turn and left hip adduction positive. PD for policy only.",
+  "policy_start": 2093,
+  "first_command": 2207,
+  "first_zero": 2261,
+  "last_zero": 2261,
+  "getdown": 2334,
+  "policy_pd_max_diff_Nm": 3.337860107421875e-06,
+  "stages": {
+    "fixed": {
+      "first": 1943,
+      "exclusive_end": 2093,
+      "begin": "15:31:00.757",
+      "last": "15:31:03.737",
+      "duration_s": 3.0003959769999966,
+      "frames": 150,
+      "vx_max": 0.0,
+      "vx_mean": 0.0,
+      "turn_min": 0.0,
+      "turn_max": 0.0,
+      "roll_min": 0.6267864836878575,
+      "roll_mean": 0.6905991271284747,
+      "roll_max": 0.7412884743991565,
+      "left_gt5_s": 0.0,
+      "yaw_delta": 1.9290727712285083,
+      "yaw_min": 0.0,
+      "yaw_max": 1.9290727712285083,
+      "yaw_gyro": 1.059193613674378,
+      "roll_rate_rms": 0.010148160018506444,
+      "last_half_rms": 0.009981098712100532,
+      "pitch_rate_rms": 0.0041667657878541545,
+      "right_hip_rate_rms": 0.010526979784412688,
+      "left_hip_rate_rms": 0.010239849138497065,
+      "right_hip_rms_error_deg": 1.693886914163162,
+      "left_hip_rms_error_deg": 1.5408906767548767,
+      "left_hip_gt5_frames": 0,
+      "outward_pd_frames": 0,
+      "outward_feedback_frames": 0,
+      "both_outward_frames": 0,
+      "max_adduction": {
+        "index": 1943,
+        "time": "15:31:00.757",
+        "roll": 0.6615548425373271,
+        "yaw_rel_first": 2.2741415441810418,
+        "left_hip": 1.5408906767548767,
+        "target": 0.0,
+        "p_Nm": -2.4204254150390625,
+        "d_Nm": -0.018316268920898438,
+        "pd_Nm": -2.438741683959961,
+        "feedback_Nm": -4.5421295166015625
+      },
+      "min_roll_event": {
+        "index": 1944,
+        "time": "15:31:00.777",
+        "roll": 0.6267864836878575,
+        "yaw_rel_first": 2.2978548596462076,
+        "left_hip": 1.5408906767548767,
+        "target": 0.0,
+        "p_Nm": -2.4204254150390625,
+        "d_Nm": 0.018316268920898438,
+        "pd_Nm": -2.402109146118164,
+        "feedback_Nm": -4.5421295166015625
+      },
+      "spectrum": {
+        "roll": {
+          "peak_hz": 7.32421875,
+          "power_frac_6_12": 0.2721004792219511
+        },
+        "right_hip": {
+          "peak_hz": 5.56640625,
+          "power_frac_6_12": 0.19486451904610802
+        },
+        "left_hip": {
+          "peak_hz": 16.015625,
+          "power_frac_6_12": 0.2518764598030738
+        }
+      }
+    },
+    "ready": {
+      "first": 2093,
+      "exclusive_end": 2207,
+      "begin": "15:31:03.757",
+      "last": "15:31:06.018",
+      "duration_s": 2.2802757830000004,
+      "frames": 114,
+      "vx_max": 0.0,
+      "vx_mean": 0.0,
+      "turn_min": 0.0,
+      "turn_max": 0.0,
+      "roll_min": -4.587034285718484,
+      "roll_mean": 0.09705468537052017,
+      "roll_max": 4.483892000251017,
+      "left_gt5_s": 0.0,
+      "yaw_delta": -3.997500100271342,
+      "yaw_min": -7.495989274463285,
+      "yaw_max": 3.147282390113096,
+      "yaw_gyro": -4.419504019214228,
+      "roll_rate_rms": 0.7108402849506337,
+      "last_half_rms": 0.33284113607948357,
+      "pitch_rate_rms": 0.5148694564601523,
+      "right_hip_rate_rms": 1.7725765541826726,
+      "left_hip_rate_rms": 1.3941074731116376,
+      "right_hip_rms_error_deg": 7.424079379544557,
+      "left_hip_rms_error_deg": 7.381526982411435,
+      "left_hip_gt5_frames": 21,
+      "outward_pd_frames": 11,
+      "outward_feedback_frames": 11,
+      "both_outward_frames": 9,
+      "max_adduction": {
+        "index": 2160,
+        "time": "15:31:05.098",
+        "roll": 4.224830832646932,
+        "yaw_rel_first": 2.924188512699418,
+        "left_hip": 10.677115635104013,
+        "target": 2.277249742635955,
+        "p_Nm": -13.194478489458561,
+        "d_Nm": 0.45787811279296875,
+        "pd_Nm": -12.736600376665592,
+        "feedback_Nm": -5.9096527099609375
+      },
+      "min_roll_event": {
+        "index": 2154,
+        "time": "15:31:04.978",
+        "roll": -4.587034285718484,
+        "yaw_rel_first": 4.988393868219006,
+        "left_hip": -2.17478687324542,
+        "target": 17.495970106189127,
+        "p_Nm": 30.898752808570862,
+        "d_Nm": -9.652015686035156,
+        "pd_Nm": 21.246737122535706,
+        "feedback_Nm": 9.71917724609375
+      },
+      "spectrum": {
+        "roll": {
+          "peak_hz": 4.1015625,
+          "power_frac_6_12": 0.3828567725641457
+        },
+        "right_hip": {
+          "peak_hz": 9.47265625,
+          "power_frac_6_12": 0.8079993734319891
+        },
+        "left_hip": {
+          "peak_hz": 9.1796875,
+          "power_frac_6_12": 0.5537766848793202
+        }
+      }
+    },
+    "drive1": {
+      "first": 2207,
+      "exclusive_end": 2261,
+      "begin": "15:31:06.038",
+      "last": "15:31:07.098",
+      "duration_s": 1.0801295879999984,
+      "frames": 54,
+      "vx_max": 0.3355697691440582,
+      "vx_mean": 0.20774564146995544,
+      "turn_min": -0.0,
+      "turn_max": -0.0,
+      "roll_min": -4.352317069414285,
+      "roll_mean": -1.3242858550690886,
+      "roll_max": 3.4541591808256236,
+      "left_gt5_s": 0.0,
+      "yaw_delta": 1.7704021914422459,
+      "yaw_min": -1.9249458851350596,
+      "yaw_max": 4.424643463894974,
+      "yaw_gyro": 0.4905071748641643,
+      "roll_rate_rms": 0.7720247546783564,
+      "last_half_rms": 0.693223305973457,
+      "pitch_rate_rms": 0.6074466146801708,
+      "right_hip_rate_rms": 2.195405063971432,
+      "left_hip_rate_rms": 1.895413047400731,
+      "right_hip_rms_error_deg": 9.97487202022062,
+      "left_hip_rms_error_deg": 9.247261498192396,
+      "left_hip_gt5_frames": 13,
+      "outward_pd_frames": 12,
+      "outward_feedback_frames": 11,
+      "both_outward_frames": 10,
+      "max_adduction": {
+        "index": 2224,
+        "time": "15:31:06.378",
+        "roll": 1.3778101017168731,
+        "yaw_rel_first": -1.0840557800850323,
+        "left_hip": 9.584285367901973,
+        "target": 3.012422063148743,
+        "p_Nm": -10.323058739304543,
+        "d_Nm": 1.1904773712158203,
+        "pd_Nm": -9.132581368088722,
+        "feedback_Nm": -2.2954864501953125
+      },
+      "min_roll_event": {
+        "index": 2259,
+        "time": "15:31:07.078",
+        "roll": -4.352317069414285,
+        "yaw_rel_first": 0.07591238754769059,
+        "left_hip": 1.4534642553787134,
+        "target": -3.1008363006336195,
+        "p_Nm": -7.1538785845041275,
+        "d_Nm": 6.135532379150391,
+        "pd_Nm": -1.0183462053537369,
+        "feedback_Nm": -17.142852783203125
+      },
+      "spectrum": {
+        "roll": {
+          "peak_hz": 5.17578125,
+          "power_frac_6_12": 0.41111243142311205
+        },
+        "right_hip": {
+          "peak_hz": 9.1796875,
+          "power_frac_6_12": 0.957553996091089
+        },
+        "left_hip": {
+          "peak_hz": 8.984375,
+          "power_frac_6_12": 0.5851522938199989
+        }
+      }
+    },
+    "stop1": {
+      "first": 2261,
+      "exclusive_end": 2334,
+      "begin": "15:31:07.118",
+      "last": "15:31:08.558",
+      "duration_s": 1.4601795410000022,
+      "frames": 73,
+      "vx_max": 0.0,
+      "vx_mean": 0.0,
+      "turn_min": 0.0,
+      "turn_max": 0.0,
+      "roll_min": -14.214774221593123,
+      "roll_mean": -2.273507165300564,
+      "roll_max": 3.5262150058238726,
+      "left_gt5_s": 0.4600624540000027,
+      "yaw_delta": 17.666123758610233,
+      "yaw_min": -0.6140376794233191,
+      "yaw_max": 17.75702768323402,
+      "yaw_gyro": 18.51112790507022,
+      "roll_rate_rms": 1.284486737295575,
+      "last_half_rms": 0.5978790431054333,
+      "pitch_rate_rms": 0.7923682011768918,
+      "right_hip_rate_rms": 2.04981714381982,
+      "left_hip_rate_rms": 2.1868501402864875,
+      "right_hip_rms_error_deg": 12.75119742317425,
+      "left_hip_rms_error_deg": 11.767349531195286,
+      "left_hip_gt5_frames": 23,
+      "outward_pd_frames": 22,
+      "outward_feedback_frames": 22,
+      "both_outward_frames": 21,
+      "max_adduction": {
+        "index": 2264,
+        "time": "15:31:07.178",
+        "roll": -4.72275692814322,
+        "yaw_rel_first": 0.6618220778489778,
+        "left_hip": 11.310957190081195,
+        "target": -11.640911676053465,
+        "p_Nm": -36.05271130800247,
+        "d_Nm": 1.5201473236083984,
+        "pd_Nm": -34.53256398439407,
+        "feedback_Nm": -17.631256103515625
+      },
+      "min_roll_event": {
+        "index": 2282,
+        "time": "15:31:07.538",
+        "roll": -14.214774221593123,
+        "yaw_rel_first": 10.83408411996384,
+        "left_hip": -8.928532566067389,
+        "target": -4.855181061121972,
+        "p_Nm": 6.398405581712723,
+        "d_Nm": 6.611721038818359,
+        "pd_Nm": 13.010126620531082,
+        "feedback_Nm": 29.059829711914062
+      },
+      "spectrum": {
+        "roll": {
+          "peak_hz": 7.71484375,
+          "power_frac_6_12": 0.8076497243093571
+        },
+        "right_hip": {
+          "peak_hz": 8.69140625,
+          "power_frac_6_12": 0.7711173285273124
+        },
+        "left_hip": {
+          "peak_hz": 8.984375,
+          "power_frac_6_12": 0.8121796977500434
+        }
+      }
+    }
+  },
+  "motion": {
+    "first": 2207,
+    "exclusive_end": 2334,
+    "begin": "15:31:06.038",
+    "last": "15:31:08.558",
+    "duration_s": 2.5403091290000006,
+    "frames": 127,
+    "vx_max": 0.3355697691440582,
+    "vx_mean": 0.08833279243604404,
+    "turn_min": -0.0,
+    "turn_max": -0.0,
+    "roll_min": -14.214774221593123,
+    "roll_mean": -1.8699012538635584,
+    "roll_max": 3.5262150058238726,
+    "left_gt5_s": 0.4600624540000027,
+    "yaw_delta": 18.93439044479385,
+    "yaw_min": -1.9249458851350596,
+    "yaw_max": 19.02529436941764,
+    "yaw_gyro": 18.542730417457147,
+    "roll_rate_rms": 1.0962654967316838,
+    "last_half_rms": 0.5978790431054333,
+    "pitch_rate_rms": 0.7195711363733948,
+    "right_hip_rate_rms": 2.112946885893966,
+    "left_hip_rate_rms": 2.0679572286257915,
+    "right_hip_rms_error_deg": 11.651834868236918,
+    "left_hip_rms_error_deg": 10.768131472109946,
+    "left_hip_gt5_frames": 36,
+    "outward_pd_frames": 34,
+    "outward_feedback_frames": 33,
+    "both_outward_frames": 31,
+    "max_adduction": {
+      "index": 2264,
+      "time": "15:31:07.178",
+      "roll": -4.72275692814322,
+      "yaw_rel_first": 0.6618220778489778,
+      "left_hip": 11.310957190081195,
+      "target": -11.640911676053465,
+      "p_Nm": -36.05271130800247,
+      "d_Nm": 1.5201473236083984,
+      "pd_Nm": -34.53256398439407,
+      "feedback_Nm": -17.631256103515625
+    },
+    "min_roll_event": {
+      "index": 2282,
+      "time": "15:31:07.538",
+      "roll": -14.214774221593123,
+      "yaw_rel_first": 10.83408411996384,
+      "left_hip": -8.928532566067389,
+      "target": -4.855181061121972,
+      "p_Nm": 6.398405581712723,
+      "d_Nm": 6.611721038818359,
+      "pd_Nm": 13.010126620531082,
+      "feedback_Nm": 29.059829711914062
+    },
+    "spectrum": {
+      "roll": {
+        "peak_hz": 7.12890625,
+        "power_frac_6_12": 0.6446781234757327
+      },
+      "right_hip": {
+        "peak_hz": 8.59375,
+        "power_frac_6_12": 0.5442247960979854
+      },
+      "left_hip": {
+        "peak_hz": 8.59375,
+        "power_frac_6_12": 0.5106943726504889
+      }
+    }
+  },
+  "post_1p5s": null,
+  "gyro_fixed_bias_deg_s": 0.35557246344609034,
+  "getdown_first3s_min_roll": 1.7441010868804878,
+  "command_peaks_abs": [
+    0.3355697691440582,
+    0.0,
+    0.0
+  ]
+}

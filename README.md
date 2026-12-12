@@ -177,3 +177,7 @@ sha256sum -c SHA256SUMS
 
 - 推杆期间机头净左转 13.06°，松杆后又左转 16.77°。松杆后 0.30 秒机身最深左倾 10.65°，操作者因左倾严重主动 GetDown。[11:22，20261208-02](experiments/leg/20261208-112233-biped-walking-left-lean-release-02/README.md)
 - 推杆前较静，松杆后横滚角速度 RMS 升至 1.27 rad/s，最深左倾 6.68°。操作者因松杆后抖动主动 GetDown。[11:39，20261208-01](experiments/leg/20261208-113916-biped-walking-left-lean-release-01/README.md)
+
+## 2026-12-12 八轮无支撑双足实测
+
+四轮在首次推杆前已明显抖动。1209-02 松杆后左倾达到 14.21°，1201-01 第二次收步达到 16.90°。1209-04、05、06 收步时机身和双髋都出现约 9 Hz 的振荡。[八轮指标、分析报告与原始数据入口](docs/reports/20261212-biped-walking/README.md)

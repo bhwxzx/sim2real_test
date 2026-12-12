@@ -1,0 +1,130 @@
+{
+  "experiment_id": "20261212-152405-biped-walking-20261209-01",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "pre_motion_oscillation_and_left_turn",
+  "reference_tag": "lw-release-20261209-01",
+  "reference_tag_commit": "61dcaf190f2d237492fd3945ebca65dc380ea2c8",
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261209-01",
+    "rope_provided_support": false,
+    "human_support": false,
+    "observed": "操作者对本批的总体描述为站立不稳、抖动或迈步左偏。未逐场指定现象。",
+    "reason_for_ending": null,
+    "confirmed_date": "2026-12-12",
+    "marker": "context/operator-marker.txt"
+  },
+  "summary": {
+    "ready_roll_rate_rms_rad_s": 0.477131395410931,
+    "first_forward_min_roll_deg": -5.246748909844587,
+    "final_stop_roll_rate_rms_rad_s": 0.6650233118386428,
+    "first_command_to_pre_getdown_min_roll_deg": -5.350413843877585,
+    "yaw_from_first_command_to_pre_getdown_deg": 23.627756823071664,
+    "max_left_hip_adduction_after_first_command_deg": 19.485436871779175,
+    "turn_input_present": false
+  },
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "archived_at": "2026-12-12",
+  "original_message_count": 3040,
+  "bag_start_ns": 1797060255831370925,
+  "bag_end_ns": 1797060316618593712,
+  "bag_duration_ns": 60787222787,
+  "test_time_source_commit": null,
+  "hardware_firmware_version": null,
+  "files": [
+    {
+      "path": "raw/lw_real_20261212-152405/lw_real_20261212-152405_0.db3",
+      "bytes": 4243456,
+      "sha256": "4a0237a4fdabf94e249add9941b6dc150bf3db910f2c9e4ac8c5c79fc5082c98",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-152405/lw_real_20261212-152405_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261212-152405/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "b74e8cb9e8dc8c212c33c2e45424252a40c5863589cddfda2ab587aa27269fb2",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-152405/metadata.yaml"
+    },
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 4044,
+      "sha256": "d98f494e46addf84ce32c02948f1f1b39e562a37a74aa44fcd96d767f59e0ed0",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/assessment.md"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 316232,
+      "sha256": "2b909a7e6669cf64f132e82cbc853c68a71144d8b9a367a13a3e43b6f6953564",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/hip_detail.png",
+      "bytes": 294946,
+      "sha256": "a4c65f900abdc140dba538dcc44c2a17953302a129e6b5652a5ad3639f6b2103",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/hip_detail.png"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 13842,
+      "sha256": "a7c80b9d0d641551ddf9a47da3f727f66895a2e5d160310e233cc11e6599fd6a",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 298133,
+      "sha256": "3cbd2d89bc3d76fae9ff425fafb44cb7761a4464b30ce241fd8869c55d11c287",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/overview.png"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 786,
+      "sha256": "8672e3a6899c4175cfd0bf5c922b7aab831b239cde11eb2aea8219ff179f9d1b",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-152405-readonly/source.json"
+    },
+    {
+      "path": "context/operator-marker.txt",
+      "bytes": 365,
+      "sha256": "ebe764f38b6bb647803b17b57b67b96c9042c25db56aff2c0e2f17ca14493d0a",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-152405-release-20261209-01.md"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/61dcaf190f2d/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1757881,
+      "sha256": "f6741d2d23c4e9bd03037ff85a4bfe76b757f5165fbce5ef04c1f07b5362ae56",
+      "source_path": "/home/nvidia/rl_sar/build/lw_deployments/61dcaf190f2d/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1721,
+      "sha256": "2bec080ec6db9107833d8cadd186371ba41024af586bd411da775c00df3bc7dd"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 3648203,
+      "sha256": "63843c330e349239d0a37dd2b5c9717f7634ae7a74c8b66aa66e338386aa78be"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1158,
+      "sha256": "fb1fd417bd0829add12e73eb22208f7104e8266fd4e694148f0cb8d2eb143aba"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "README.md",
+      "bytes": 957,
+      "sha256": "95519ee92a70e933ba814dd80e5c6929bb5201e869b9ceebb31b8d468fef4f9c"
+    }
+  ],
+  "assessment": "analysis/assessment.md"
+}
