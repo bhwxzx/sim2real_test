@@ -1,0 +1,170 @@
+{
+  "experiment_id": "20261212-164906-biped-walking-1130-02-a-hip-zero",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "left_lean_drift_and_reported_backward_motion",
+  "reference_tag": "lw-release-20261130-02",
+  "reference_tag_commit": "53c9a90b1904f42e400a2cf046f1cc9cbff445ba",
+  "experiment_branch": "experiment/1130-02-left-hip",
+  "experiment_commit": "f9df49fd23bdf3c0d6b00ae832ab21e5a843e538",
+  "group": "A",
+  "left_hip_zero_offset_deg": 0.0,
+  "imu_roll_offset_deg": 0.0,
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261130-02",
+    "group": "A",
+    "rope_provided_support": false,
+    "human_support": false,
+    "observed": "仍左偏、左倾，甚至无法前进并出现后退。",
+    "reason_for_ending": null,
+    "confirmed_date": "2026-12-12",
+    "marker": "context/operator-marker.txt"
+  },
+  "summary": {
+    "ready_roll_rate_rms_rad_s": 0.019351262633614613,
+    "first_forward_min_roll_deg": -6.9403537805800495,
+    "first_command_to_pre_getdown_min_roll_deg": -6.9403537805800495,
+    "max_left_hip_adduction_after_first_command_deg": 29.539639254578027,
+    "turn_input_present": false,
+    "lateral_input_present": false,
+    "hip_coordinates": "motor",
+    "segments": [
+      {
+        "segment": "A1",
+        "start_local": "16:50:24.419",
+        "release_local": "16:50:26.299",
+        "duration_s": 1.880071448,
+        "peak_hip_motor_deg": 29.539639254578027,
+        "stop_082_hip_peak_motor_deg": 28.905797699600843,
+        "stop_082_roll_rate_rms_rad_s": 0.6276761610659446
+      },
+      {
+        "segment": "A2",
+        "start_local": "16:50:28.959",
+        "release_local": "16:50:31.419",
+        "duration_s": 2.460100196,
+        "peak_hip_motor_deg": 9.933991053406626,
+        "stop_082_hip_peak_motor_deg": 15.900898953843125,
+        "stop_082_roll_rate_rms_rad_s": 0.7080112683667549
+      }
+    ],
+    "inferred_getdown_local": "16:50:32.239"
+  },
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "archived_at": "2026-12-12",
+  "original_message_count": 4115,
+  "bag_start_ns": 1797065365237192379,
+  "bag_end_ns": 1797065447519914620,
+  "bag_duration_ns": 82282722241,
+  "test_time_source_commit": "f9df49fd23bdf3c0d6b00ae832ab21e5a843e538",
+  "version_evidence": "Operator-confirmed experiment group, matching deployment manifest and offline policy replay. No process hash in the bag.",
+  "hardware_firmware_version": null,
+  "files": [
+    {
+      "path": "context/deployment-manifest.yaml",
+      "bytes": 4156,
+      "sha256": "13deac348409436be3c75d571682b4d520fbab1839a58f3f5cf125bbb709c317",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/f9df49fd23bd/share/rl_sar/deployment/LW/manifest.yaml"
+    },
+    {
+      "path": "context/operator-marker.txt",
+      "bytes": 833,
+      "sha256": "0000a238b3e382fb68c8bf2f79896fbf1759263cd6a5c57b792abeab49d60536",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-164906-release-20261130-02-left-hip-zero.md"
+    },
+    {
+      "path": "context/policy/LW/base.yaml",
+      "bytes": 4665,
+      "sha256": "6236bc9149eea9c79b5d0f0331f187e770e0475cac42835c721368bc15da4910",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/f9df49fd23bd/share/rl_sar/deployment/LW/policy/LW/base.yaml"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/f9df49fd23bd/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1505336,
+      "sha256": "275bd5d96338890004ca8c9dbc9af49f89e3be2b945287af820015265cdfaf71",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/f9df49fd23bd/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx"
+    },
+    {
+      "path": "raw/lw_real_20261212-164906/lw_real_20261212-164906_0.db3",
+      "bytes": 5730304,
+      "sha256": "6503b8d903da751ae4e9e182633f67514a5e83c223e13153eda6f9b67b90b86e",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-164906/lw_real_20261212-164906_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261212-164906/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "b62f988edc1ad66989eab9914d3846c66ee8b4340e29e235feb0d455dd2a8330",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-164906/metadata.yaml"
+    },
+    {
+      "path": "analysis/report-revisions/assessment-original.txt",
+      "bytes": 733,
+      "sha256": "e6a6dd0bd27fcd970a1f1fa21e5fb11c67c37edc60e379279060ab6b14820a00",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-164906-readonly/assessment.md"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 409707,
+      "sha256": "c1398c92b63922f32b4b598a9e1a777776a0d7f24ec9211a8cf6213b1979491e",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-164906-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 40984,
+      "sha256": "44cfad6591eb9a229f2d68e1cb2df24b2c0cd5df63e004afcde956c1e308d698",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-164906-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/overview.png",
+      "bytes": 323196,
+      "sha256": "df3b05fc3e0be76a532665527b1b790d051447bcead05bd865d8b22e95b81e6b",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-164906-readonly/overview.png"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 787,
+      "sha256": "f16b70a9a72440c69e0f07c185113e3b91b6df46834c269b3d806d27f7d77865",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/leg-walking-20261212-164906-readonly/source.json"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1798,
+      "sha256": "d89709ecf6531b88c8f34487fe941580017ac83908bce92e8940c7127d8399f5"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 4984214,
+      "sha256": "603288385e094c29322afc51a6f17545325bf6b5babb2ae2d21488b18346eddb"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1158,
+      "sha256": "4582b8b22efb94781e1614e0c13d6e527819546cecc6d2c6c8e32ee45b9e60b2"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 747,
+      "sha256": "341618d12c0aeadc01d7cfcf67b2fdff5401506456860fdb688d5b0c8d1a6de0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1894,
+      "sha256": "6f76243f5dc3038d425a7b2017fbb9bc030b78ee7749c3de26dff12a15bcce2d"
+    }
+  ],
+  "assessment": "analysis/assessment.md",
+  "comparison": "../../../docs/reports/20261212-1130-02-hip-roll/README.md"
+}

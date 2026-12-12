@@ -1,0 +1,16 @@
+{
+  "bag": "/home/nvidia/debug_bags/lw_real_20261212-172924/lw_real_20261212-172924_0.db3",
+  "sha256": "f1d7ae538944143d23e28f3652b266757049b354daebe1ca454123cdf7709e78",
+  "metadata_sha256": "b33ae9eddb239ab6dfefaa9665c52f4e720f52e9d063d3604b58b7d6c3d8285c",
+  "decoded_sha256": "93547d5238ec988493352d47775b4658ac5c435c59cc5d168fa9f795420536ca",
+  "start": "17:29:35.450",
+  "end": "17:30:26.152",
+  "count": 2536,
+  "median_gap_ms": 19.999902,
+  "max_gap_ms": 20.680894,
+  "max_header_gap_ms": 20.088516,
+  "metadata_matches": true,
+  "all_finite": true,
+  "sqlite_quick_check": "ok",
+  "header_monotone": true
+}

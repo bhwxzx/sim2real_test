@@ -1,0 +1,32 @@
+{
+  "ready": {
+    "average_delta_Nm": -1.3420707927705613,
+    "proportion_outward": 1.0,
+    "direct_delta_Nm": -0.7853981633974483,
+    "original_PD_abs_avg": 10.447484322665435
+  },
+  "drive": {
+    "average_delta_Nm": -1.0669572461242542,
+    "proportion_outward": 1.0,
+    "direct_delta_Nm": -0.7853981633974483,
+    "original_PD_abs_avg": 13.695637504017707
+  },
+  "stop_1s": {
+    "average_delta_Nm": -0.8699534480763842,
+    "proportion_outward": 0.98,
+    "direct_delta_Nm": -0.7853981633974483,
+    "original_PD_abs_avg": 19.076594940125943
+  },
+  "hip_peak": {
+    "average_delta_Nm": -0.7773756762339019,
+    "proportion_outward": 1.0,
+    "direct_delta_Nm": -0.7853981633974483,
+    "original_PD_abs_avg": 56.73480463027954
+  },
+  "min_roll": {
+    "average_delta_Nm": -1.0769888167573378,
+    "proportion_outward": 1.0,
+    "direct_delta_Nm": -0.7853981633974483,
+    "original_PD_abs_avg": 3.62411230802536
+  }
+}

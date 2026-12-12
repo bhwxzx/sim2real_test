@@ -1,0 +1,60 @@
+{
+  "archived_at": "2026-12-12",
+  "experiments": [
+    "20261212-163855-biped-walking-1130-02-b-hip-plus05",
+    "20261212-164906-biped-walking-1130-02-a-hip-zero",
+    "20261212-170452-biped-walking-1130-02-c-hip-plus10",
+    "20261212-172924-biped-walking-1130-02-d-roll-minus05"
+  ],
+  "message_count": 11779,
+  "files": [
+    {
+      "path": "AB/A_geometry.npz",
+      "bytes": 35622,
+      "sha256": "f7c3d9fc20a9960b9c74d3cd591b1035487b67fa21e9e3ee71a6d40882317543",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/A_geometry.npz"
+    },
+    {
+      "path": "AB/B_geometry.npz",
+      "bytes": 36360,
+      "sha256": "83d2d75e8fa38d6cc0851a8f38a8e41f04bdc6b3a251c120de6165d524b6c68e",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/B_geometry.npz"
+    },
+    {
+      "path": "AB/report-revisions/assessment-original.txt",
+      "bytes": 6315,
+      "sha256": "30b491625f6439e415d25b00bf8d88e4fbdb6e2379431ba19ab791010bbe678e",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/assessment.md"
+    },
+    {
+      "path": "AB/comparison.png",
+      "bytes": 268665,
+      "sha256": "f57e82e5f11890454bd756b59d275a7a577a5eb8d4ad2dc69957e9c900c4416c",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/comparison.png"
+    },
+    {
+      "path": "AB/metrics.json",
+      "bytes": 69594,
+      "sha256": "d815341adb51acc4373d0e7034a986eea094275af88071108d79747fb82287f4",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/metrics.json"
+    },
+    {
+      "path": "AB/sensitivity.json",
+      "bytes": 1289,
+      "sha256": "bad8f792b0da9b705a7d033098f100792c9b9cb52eeb5488332ce32dee5ba46a",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/left-hip-ab-20261212-164906-readonly/sensitivity.json"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "AB/assessment.md",
+      "bytes": 6409,
+      "sha256": "6f9b0587d00576f605ceb8b7545c81f45a2044903111347dd12946123bd93ee5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4019,
+      "sha256": "57c6ed91522a6ce6872f99bbb9a327f57fe4a98309ce765369e91751c09f41ae"
+    }
+  ]
+}

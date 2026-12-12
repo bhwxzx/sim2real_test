@@ -1,0 +1,221 @@
+{
+  "experiment_id": "20261212-172924-biped-walking-1130-02-d-roll-minus05",
+  "mode": "leg",
+  "scenario": "biped_walking",
+  "outcome": "foot_adduction_and_post_stop_left_turn",
+  "reference_tag": "lw-release-20261130-02",
+  "reference_tag_commit": "53c9a90b1904f42e400a2cf046f1cc9cbff445ba",
+  "experiment_branch": "experiment/1130-02-roll-minus05",
+  "experiment_commit": "49d99f1e56595ce3a783cb57c9fd31c4b8d435b4",
+  "group": "D",
+  "left_hip_zero_offset_deg": 0.0,
+  "imu_roll_offset_deg": -0.5,
+  "test_time_binary_independently_verified": false,
+  "operator_and_recording_conditions": {
+    "operator_reported_release": "20261130-02",
+    "group": "D",
+    "rope_provided_support": false,
+    "human_support": false,
+    "observed": "左脚仍有内收。",
+    "reason_for_ending": "主动 GetDown",
+    "confirmed_date": "2026-12-12",
+    "marker": null
+  },
+  "summary": {
+    "ready_roll_rate_rms_rad_s": 0.020679859760868065,
+    "first_forward_min_roll_deg": -7.3139824148854,
+    "first_command_to_pre_getdown_min_roll_deg": -11.708794642696631,
+    "max_left_hip_adduction_after_first_command_deg": 31.00408645414212,
+    "turn_input_present": false,
+    "lateral_input_present": false,
+    "hip_coordinates": "motor",
+    "segments": [
+      {
+        "segment": "D",
+        "start_local": "17:30:05.311",
+        "release_local": "17:30:10.912",
+        "duration_s": 5.600200767,
+        "peak_hip_motor_deg": 14.327223369072186,
+        "stop_082_hip_peak_motor_deg": 31.00408645414212,
+        "stop_082_roll_rate_rms_rad_s": 1.5118754857752603
+      }
+    ],
+    "inferred_getdown_local": "17:30:13.772"
+  },
+  "raw_metadata_present": true,
+  "raw_metadata_bytes": 1023,
+  "raw_metadata_status": "verified",
+  "archived_at": "2026-12-12",
+  "original_message_count": 2536,
+  "bag_start_ns": 1797067775450880958,
+  "bag_end_ns": 1797067826152678159,
+  "bag_duration_ns": 50701797201,
+  "test_time_source_commit": "49d99f1e56595ce3a783cb57c9fd31c4b8d435b4",
+  "version_evidence": "Operator-confirmed experiment group, matching deployment manifest and offline policy replay. No process hash in the bag.",
+  "hardware_firmware_version": null,
+  "files": [
+    {
+      "path": "context/deployment-manifest.yaml",
+      "bytes": 4156,
+      "sha256": "84c27e534f4e32fbd5ee69c2218569f58c64d039338b7f50197155350343e0e4",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/49d99f1e5659/share/rl_sar/deployment/LW/manifest.yaml"
+    },
+    {
+      "path": "context/policy/LW/base.yaml",
+      "bytes": 4807,
+      "sha256": "db67367c6d74638dd91e844b98f956c53325e59437ae2aced751f83565661c65",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/49d99f1e5659/share/rl_sar/deployment/LW/policy/LW/base.yaml"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/config.yaml",
+      "bytes": 2301,
+      "sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/49d99f1e5659/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/config.yaml"
+    },
+    {
+      "path": "context/policy/LW/robot_lab/leg_loco/policy.onnx",
+      "bytes": 1505336,
+      "sha256": "275bd5d96338890004ca8c9dbc9af49f89e3be2b945287af820015265cdfaf71",
+      "source_path": "/home/nvidia/rl_sar-1130-left-hip/build/lw_deployments/49d99f1e5659/share/rl_sar/deployment/LW/policy/LW/robot_lab/leg_loco/policy.onnx"
+    },
+    {
+      "path": "raw/lw_real_20261212-172924/lw_real_20261212-172924_0.db3",
+      "bytes": 3543040,
+      "sha256": "f1d7ae538944143d23e28f3652b266757049b354daebe1ca454123cdf7709e78",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-172924/lw_real_20261212-172924_0.db3"
+    },
+    {
+      "path": "raw/lw_real_20261212-172924/metadata.yaml",
+      "bytes": 1023,
+      "sha256": "b33ae9eddb239ab6dfefaa9665c52f4e720f52e9d063d3604b58b7d6c3d8285c",
+      "source_path": "/home/nvidia/debug_bags/lw_real_20261212-172924/metadata.yaml"
+    },
+    {
+      "path": "analysis/AD_windows.png",
+      "bytes": 333222,
+      "sha256": "d690541bd5cd344f2519dbc81f4bbdf4ffffc4900f9dd50272832fa56ab57a0a",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/AD_windows.png"
+    },
+    {
+      "path": "analysis/D_feet.png",
+      "bytes": 445164,
+      "sha256": "78bfb91caf170c98a09a9866e85fa8c52f46ab07248290ef834551ee0d55386a",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/D_feet.png"
+    },
+    {
+      "path": "analysis/D_timeline.png",
+      "bytes": 426808,
+      "sha256": "ba0214d8d8009a42b4fba28d6118f07e551fb8e45f5b1b4b07cc7803004878d2",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/D_timeline.png"
+    },
+    {
+      "path": "analysis/report-revisions/assessment-original.txt",
+      "bytes": 9303,
+      "sha256": "245b0219ec84d72f92ed1d9010daf61f97a3006b44af40c6de285cc2605f7f0e",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/assessment.md"
+    },
+    {
+      "path": "analysis/decoded.npz",
+      "bytes": 298463,
+      "sha256": "93547d5238ec988493352d47775b4658ac5c435c59cc5d168fa9f795420536ca",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/decoded.npz"
+    },
+    {
+      "path": "analysis/foot_geometry.png",
+      "bytes": 403536,
+      "sha256": "7e22e135817cbd47002dbe5e93c10a3e14834c1a99878fbe04b844a97d273df6",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/foot_geometry.png"
+    },
+    {
+      "path": "analysis/geometry.npz",
+      "bytes": 33494,
+      "sha256": "f4701833daeb5e9c9f9031ba0eef4572fe407044b16db063c46a80ec4d4cf7a9",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/geometry.npz"
+    },
+    {
+      "path": "analysis/highpass.json",
+      "bytes": 1586,
+      "sha256": "99be8b9643f0b034a72f1d4432f9918cbc2a12eeb4bdd396b06d349cab24bef8",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/highpass.json"
+    },
+    {
+      "path": "analysis/hulls.json",
+      "bytes": 1015,
+      "sha256": "a5374dbbc6098924fde4a410b4937fd944248b15bc507bc97035232431562e53",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/hulls.json"
+    },
+    {
+      "path": "analysis/mesh_check.json",
+      "bytes": 3687,
+      "sha256": "6c2c5cdca341c7debfa272ab57c79478ad5fcff7d3f88ea2dbf6d2c41a855aec",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/mesh_check.json"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 159067,
+      "sha256": "3f8f2b33473970a8b3afcd32a47f50a50d578e5c8b6a12e1075a29ecd19a1518",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/metrics.json"
+    },
+    {
+      "path": "analysis/replay.json",
+      "bytes": 1053,
+      "sha256": "863bda830879a631307de8c5691241b76c3ddecb8be282836a372edfc7c90787",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/replay.json"
+    },
+    {
+      "path": "analysis/replay.npz",
+      "bytes": 38078,
+      "sha256": "a44695abcf56a8a3b5af1e7b5a1965eaa38b64f049422a167a933ac4d4f3b844",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/replay.npz"
+    },
+    {
+      "path": "analysis/same_state.json",
+      "bytes": 2735,
+      "sha256": "fe6c4601c15eea0f754270628ae172fe377cff80d5a0ad683aa990c8ecf822f4",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/same_state.json"
+    },
+    {
+      "path": "analysis/source.json",
+      "bytes": 616,
+      "sha256": "ea4f758c5e2da18d627c54941daad60e2ea776c0f66ff57e05bc9ad82aca9bd2",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/source.json"
+    },
+    {
+      "path": "analysis/supplement.json",
+      "bytes": 2135,
+      "sha256": "ed1dd4f05946b31a03659cc8a50ca8891eed3e9d6eb0d207d6787df0af2b28e1",
+      "source_path": "/home/nvidia/rl_sar/build/lw_diagnostics/roll-D-20261212-172924-readonly/supplement.json"
+    }
+  ],
+  "derived_exports": [
+    {
+      "path": "exports/README.md",
+      "bytes": 1856,
+      "sha256": "e84a4dc17b53330c41a89aa2557547fbbfe8ffe8232c68e5124d1cee588c751b"
+    },
+    {
+      "path": "exports/joint_states.csv",
+      "bytes": 3065194,
+      "sha256": "5cda007041b8ae8a509acac8687a4e370c87763ad093e112f0c5188dfd454061"
+    },
+    {
+      "path": "exports/validation.json",
+      "bytes": 1158,
+      "sha256": "65ef11a003fd1a96ba964bcb7c3f8352a80a02d93cd273b858e1e02da8773ffe"
+    }
+  ],
+  "generated_documents": [
+    {
+      "path": "analysis/assessment.md",
+      "bytes": 9328,
+      "sha256": "4e07f92ba57b8cd574e1fdecf2374d7247d468c5be4143d22490978d531100ea"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1858,
+      "sha256": "2f31d86932beea8fda8c3c5c6cc2ddfc57860c4f70561e4809b2092d54a374aa"
+    }
+  ],
+  "assessment": "analysis/assessment.md",
+  "comparison": "../../../docs/reports/20261212-1130-02-hip-roll/README.md"
+}
