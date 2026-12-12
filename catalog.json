@@ -1961,15 +1961,15 @@
       }
     },
     {
-      "id": "20261212-153516-biped-walking-20261209-03",
+      "id": "20261212-153516-biped-walking-20261209-02",
       "mode": "leg",
       "scenario": "biped_walking",
       "outcome": "left_lean_and_left_turn_during_motion",
-      "reference_tag": "lw-release-20261209-03",
-      "reference_tag_commit": "893c477b4a9cb942c21701be434bd5220596ed5b",
+      "reference_tag": "lw-release-20261209-02",
+      "reference_tag_commit": "4caff1ce665ad0dc30443f511bf68e13303c6a6c",
       "test_time_binary_independently_verified": false,
       "operator_and_recording_conditions": {
-        "operator_reported_release": "20261209-03",
+        "operator_reported_release": "20261209-02",
         "rope_provided_support": false,
         "human_support": false,
         "observed": "操作者对本批的总体描述为站立不稳、抖动或迈步左偏。未逐场指定现象。",
@@ -1989,22 +1989,22 @@
       "raw_metadata_present": true,
       "raw_metadata_bytes": 1023,
       "raw_metadata_status": "verified",
-      "path": "experiments/leg/20261212-153516-biped-walking-20261209-03",
-      "readme": "experiments/leg/20261212-153516-biped-walking-20261209-03/README.md",
-      "manifest": "experiments/leg/20261212-153516-biped-walking-20261209-03/manifest.json",
-      "assessment": "experiments/leg/20261212-153516-biped-walking-20261209-03/analysis/assessment.md",
+      "path": "experiments/leg/20261212-153516-biped-walking-20261209-02",
+      "readme": "experiments/leg/20261212-153516-biped-walking-20261209-02/README.md",
+      "manifest": "experiments/leg/20261212-153516-biped-walking-20261209-02/manifest.json",
+      "assessment": "experiments/leg/20261212-153516-biped-walking-20261209-02/analysis/assessment.md",
       "message_count": 4934,
       "archived_file_count": 11,
-      "archived_bytes": 9580390,
+      "archived_bytes": 9579434,
       "archive_date": "2026-12-12",
       "full_csv": {
-        "path": "experiments/leg/20261212-153516-biped-walking-20261209-03/exports/joint_states.csv",
+        "path": "experiments/leg/20261212-153516-biped-walking-20261209-02/exports/joint_states.csv",
         "bytes": 5851990,
         "sha256": "3a88bb2c58b625f311bef8c626b475bded0c05daff041f104c77df555c06ae0f",
         "rows": 4934,
         "columns": 85,
-        "documentation": "experiments/leg/20261212-153516-biped-walking-20261209-03/exports/README.md",
-        "validation": "experiments/leg/20261212-153516-biped-walking-20261209-03/exports/validation.json"
+        "documentation": "experiments/leg/20261212-153516-biped-walking-20261209-02/exports/README.md",
+        "validation": "experiments/leg/20261212-153516-biped-walking-20261209-02/exports/validation.json"
       }
     },
     {

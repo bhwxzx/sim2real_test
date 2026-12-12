@@ -1,7 +1,7 @@
 {
-  "release": "20261209-03",
-  "ref_commit": "893c477b4a9cb942c21701be434bd5220596ed5b",
-  "model_sha256": "b5a48ba446fa1500e9026809554b6568fa6c1da2bc46b8a8a39f8b1c18816690",
+  "release": "20261209-02",
+  "ref_commit": "4caff1ce665ad0dc30443f511bf68e13303c6a6c",
+  "model_sha256": "70e5bfc0092acd60d74a53e274760e9902420f1d5c07639db4b414403cc8773b",
   "config_sha256": "e830b23907291fc5eb63da6a16aed4dd93fb09485211a2afd0d235bad8360d49",
   "assets_match_tag": true,
   "runtime_verified": false,
